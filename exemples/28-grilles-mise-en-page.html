@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Grilles de mise en page</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.row > div {
+    height:250px;
+    background-color: #f00;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    float: left;
+    margin: 5px; /*pour marge on ajoute margin mais elle seule ne va pas car ca destructure la grille*/
+}
+
+.row {
+    overflow: hidden;
+}
+.row .col-6{
+    width:calc(600px - 10px); /*on supprime sur chaque colonnes 10px (margin left margin right)*/
+}
+.row .col-5{
+    width:calc(500px - 10px); 
+}
+.row .col-4{
+    width:calc(400px - 10px); 
+}
+.row .col-3{
+    width:calc(300px - 10px); 
+}
+.row .col-2{
+    width:calc(200px - 10px); 
+}
+.row .col-1{
+    width:calc(100px - 10px); 
+}
+
+
+
+.row .push5 {
+    margin-left: 505px;
+}
+.row .push4 {
+    margin-left: 405px;
+}
+.row .push3 {
+    margin-left: 305px;
+}
+.row .push2 {
+    margin-left: 205px;
+}
+.row .push1 {
+    margin-left: 105px;
+}
+
+.row .pull5 {
+    margin-right: 505px;
+}
+.row .pull4 {
+    margin-right: 405px;
+}
+.row .pull3 {
+    margin-right: 305px;
+}
+.row .pull2 {
+    margin-right: 205px;
+}
+.row .pull1 {
+    margin-right: 105px;
+    }
+
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+<h1> Les grilles de mise en page </h1>
+
+<h2> structuration html </h2>
+
+ Pour que les colonnes soient correctement placées sur la page, le nombre d'unités sur une rangée doit correspondre au nombre de divisions de la grille.
+
+
+    <div id="base-12" class="row">
+        <div class="col-6">
+            <h3>colonne de 6 unités</h3>
+        </div>
+        <div class="col-6">
+            <h3>colonne de 6 unités</h3>
+        </div>
+    </div>
+  
+    <div id="base-12" class="row">
+        <div class="col-3">
+            <h3>colonne de 3 unités</h3>
+        </div>
+        <div class="col-3">
+            <h3>colonne de 3 unités</h3>
+        </div>
+        <div class="col-3">
+            <h3>colonne de 4 unités</h3>
+        </div>
+        <div class="col-3">
+            <h3>colonne de 2 unités</h3>
+        </div>
+    </div>
+
+   
+
+    
+
+<hr>
+<hr>
+<hr>
+<h2>grille simple</h2>
+Si on veut des gouttières, on peut rajouter une marge à la règle des largeurs mais on doit modifier la largeur du bloc qui augmente de la marge ajoutée. 
+Heureusement, pour simplifier tout ça, on peut utiliser la fonction calc.
+<div id="grille">
+    <h2>grilles</h2>
+    <div class="row">
+        <div class="col-3">
+            <h3>boite 1</h3>
+        </div>
+        <div class="col-3">
+            <h3>boite 2</h3>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-1">
+            <h3>boite 3</h3>
+        </div>
+        <div class="col-1">
+            <h3>boite 4</h3>
+        </div>
+        <div class="col-3">
+            <h3>boite 5</h3>
+        </div>
+        <div class="col-1">
+            <h3>boite 6</h3>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-3">
+            <h3>boite 7</h3>
+        </div>
+        <div class="col-2">
+            <h3>boite 8</h3>
+        </div>
+        <div class="col-1">
+            <h3>boite 9</h3>
+        </div>
+    </div>
+</div>
+<h2>decalage push et pull</h2>
+Si l’on veut par exemple placer du blanc en lieu et place de la boîte 4, on va utiliser un margin (gauche ou droite) sur les boîtes concernées. 
+Attention, il faut également ajouter les 5px de margin gauche ou droite que l’on retire, soit :
+<div id="grille">
+    <h2>grilles</h2>
+    <div class="row">
+        <div class="col-3">
+            <h3>boite 1</h3>
+        </div>
+        <div class="col-3">
+            <h3>boite 2</h3>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-1">
+            <h3>boite 3</h3>
+        </div>
+        <!--<div class="col-1"> 
+            <h3>boite 4</h3>
+        </div>--> <!--on met en commentaire les col quʼon veut plus-->
+        <div class="col-3 push1 pull1"> <!-- on place les class avec les "margin" une class pour le margin left une classe pour le margin right-->
+            <h3>boite 5</h3>
+        </div>
+        <!--<div class="col-1">
+            <h3>boite 6</h3>
+        </div>-->
+    </div>
+    <div class="row">
+        <div class="col-3">
+            <h3>boite 7</h3>
+        </div>
+        <div class="col-2">
+            <h3>boite 8</h3>
+        </div>
+        <div class="col-1">
+            <h3>boite 9</h3>
+        </div>
+    </div>
+</div>
+
+<hr>
+<hr>
+<hr>
+
+
+
+
+</body>
+
+</html>

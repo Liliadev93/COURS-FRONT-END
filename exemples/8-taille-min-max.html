@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>taille min et max</title>
+
+  <!--mes metas-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Description de la page">
+  <meta name="keywords" content="mot-clé,">
+  <meta name="author" content="nom">
+  <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+  <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+  <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+  <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+  <style>
+.rouge {
+      background-color:red;
+    }
+.vert {
+      background-color:green;
+    }
+
+.yellow  {
+      background-color:yellow;
+    }
+.main {
+    width: 50%; /*50% de mon body*/
+    
+}
+.contenu {
+    min-width: 300px; max-width: 600px; /*a rajouter : bordure de 5px et padding de 10px car le box sizing est par defaut en content box*/
+}
+.bordure{
+border: 5px solid black;
+}
+.padding{  
+padding: 10px;
+}
+.box {
+    box-sizing: border-box; /*à ce moment là, l'élement fait bien les px du min widht et max width*/
+}
+.hauteur {
+    height: 15vh;
+    min-height: 100px;
+    max-height: 125px;
+}
+
+    </style>
+
+    </head>
+
+    <body>
+  
+<div class="main">
+<div class="contenu rouge">
+      Lorem ipsum dolor sit amet,  Sed do eiusmod incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div class="contenu vert">
+        Lorem ipsum dolor sit amet, Sed do eiuss incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div class="contenu yellow">
+    Lorem ipsum dolor sit amet, consectetur adit ut labore et dolore magna aliqua. 
+</div>
+</div>
+
+<div class="main">
+<div class="contenu bordure padding">
+      Lorem ipsum dolor sit amet,  Sed do eiusmod incididunt ut labore et dolore magna aliqua. 
+</div>
+<div class="contenu bordure padding box">
+      Lorem ipsum dolor sit amet,  Sed do eiusmod incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div class="main">
+<div class="contenu rouge hauteur">
+      Lorem ipsum dolor sit amet,  Sed do eiusmod incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div class="contenu vert hauteur">
+        Lorem ipsum dolor sit amet, Sed do eiuss incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div class="contenu yellow hauteur">
+    Lorem ipsum dolor sit amet, consectetur adit ut labore et dolore magna aliqua. 
+</div>
+</div>
+
+    </body>
+
+    </html>

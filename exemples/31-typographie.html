@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Typographie</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+    <!--googlefont-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&display=swap" rel="stylesheet">
+
+  <!--mes styles-->
+    <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Updock&display=swap'); /*attention doit se mettre en premier dans le css sinon marche pas cʼest la regle avec les @import ou @charset*/
+
+.updock-regular {
+  font-family: "Updock";
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/*______________*/
+
+@font-face {
+    font-family: "Robotoitalic";
+    src: url("../font/Roboto_Condensed/Robotoitalic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: normal;
+}
+
+/*ou au choix = mettre en commentaire lʼun ou lʼautre mais la dans cet exemple jʼai besqoin des deux et je fais appel aux deux*/  
+
+@font-face {
+    font-family: "Robotoregular";
+    src: url("../font/Roboto_Condensed/Robotoregular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+.container {
+    border : 1px solid #222;
+    text-align : center ;
+}
+.container > h1 {
+    
+    font-family : "Robotoregular";
+}
+
+.container > h2 {
+    
+    font-family : "Robotoitalic";
+}
+
+pre {
+    font-family: "kalnia Glaze", serif;
+}
+
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+  <h1>typographie</h1>
+
+  <h2>formats les plus utilisés</h2>
+
+  <ul class="updock-regular">
+<li>ttf / otf : true type font / open type font = fonctionne sur de nbrx nav , le + souvent on trouve jeu de police .ttf;</li>
+<li>woff / woff2 : Web Open Font Format, beaucoup plus léger que le précédent (woff2 étant encore plus léger que .woff mais réservé aux navigateurs les plus récents) ;</li>
+<li>svg : version vectorisée, spécifique aux versions Apple, ce format n'est plus d'actualité ;</li>
+<li>eot : format spécifique aux anciennes versions de IE, ce format n'est plus d'actualité.</li>
+  </ul>
+  
+  <h2>declaration de police @fontface</h2>
+ne fonctionne que si lʼurl indique directement la police.ttf a la fin (par exemple google font comme dans  style ca marche pas) ou si la police est dans le fichier racine 
+<pre>
+    @fontface {
+        font-family: "mygreatfont";
+        src: url("lien-vers-police/police.ttf");
+        src: url("lien-vers-police/police.woff2");
+        src: url("lien-vers-police/police.woff");
+    }
+
+    ou 
+
+    @fontface {
+        font-family: "mygreatfont";
+        src: url("../ font /police.ttf");
+        src: url("../ font /police.woff2");
+        src: url("../ font /police.woff");
+    }
+    
+
+    ensuite appeler : 
+
+    h2 {
+        font-family: "mygreatfont", arial , sans-serif;
+    }
+
+    et si on veut tout le jeu de police (gras regular italic...) :  il faut le préciser en multipliant les importations pour expliquer au navigateur comment tout cela fonctionne.
+
+    @fontface {
+        font-family: "Ubuntu";
+        src: url("../ font /Ubuntu-Regular.ttf") format("truetype");
+        font-style: :normal;
+        font-weight : normal;
+    }
+    @fontface {
+        font-family: "Ubuntu";
+        src: url("../ font /Ubuntu-italic.ttf") format("truetype");
+        font-style: :italic;
+        font-weight : normal;
+    }
+
+    par exemple : si lʼon a :
+_____
+    h1 ca dechire/h1
+    h2 cʼest de la balle/h2
+
+    p Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi cumque harum laboriosam? 
+        Necessitatibus cumque quod sequi ea praesentium provident rerum, officia, corrupti, 
+        magnam ipsam nostrum ipsa? Quis quas sint illo!/p
+______
+        il faut mettre les balises quʼon veut dans une div 
+_____       
+    div class="container"
+        h1  ca dechire /h1
+        h2 cʼest de la balle/h2
+    
+    /div
+
+    p Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi cumque harum laboriosam? 
+        Necessitatibus cumque quod sequi ea praesentium provident rerum, officia, corrupti, 
+        magnam ipsam nostrum ipsa? Quis quas sint illo!/p
+
+puis dans css : 
+
+body {
+    font-family: serif;
+}
+
+.container {
+    border : 1px solid #222;
+    text align : center ;
+    font family : "Ubuntu";
+}
+h2 {
+    font style: italic;
+}
+______
+</pre>
+
+<div class="container">
+        <h1>  ca dechire </h1>
+        <h2> cʼest de la balle</h2>    
+</div>
+
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi cumque harum laboriosam? 
+        Necessitatibus cumque quod sequi ea praesentium provident rerum, officia, corrupti, 
+        magnam ipsam nostrum ipsa? Quis quas sint illo!</p>
+
+
+
+
+
+
+<h2> google font avec les link</h2>
+On peut également trouver une police stockée en ligne, par exemple les Google Fonts
+
+<h2>Equivalence em et pixel </h2>
+
+On peut tenter de réaliser une équivalence entre les em et les pixels, ces derniers sont en effet plus simples à manipuler. <br>
+Pour cela, on joue sur le font-size de body, afin qu'à 1em corresponde 10px. Il suffit en effet d'indiquer une valeur <br>
+de 62,5 % au font-size de la balise body. Pour comprendre cette correspondance de valeur il faut se souvenir qu'une police à 100 % de sa taille fait 16px.<br><br>
+
+Pour connaître la valeur en em de 10px, on divise 10 par 16. En faisant ce calcul on tombe sur 10 / 16 = 0,625. On retombe donc sur nos pieds.<br>
+
+Ainsi, il suffit d'écrire :<br>
+
+<pre> body {
+    font-size:62.5%;
+}
+Désormais, si on écrit font-size:1.2em, on aura l'équivalent de 12px, à 0.8em on aura 8px. Il faudra cependant faire attention à la cascade CSS, <br>
+c'est-à-dire l'héritage. Pour conserver la correspondance px/em quelle que soit l'imbrication, il faudrait être certain de se référer <br>
+à la taille de police définie à la racine, qui peut être différente de celle du parent direct. Notre premier exemple nous le montre : <br>
+0.85em de la classe petit-em se réfère à la définition de police du parent em et non de body.<br>
+</pre>
+
+<h2> unité de police</h2> 
+mieux dʼutiliser les em ou rem pour le responsive , px aussi mais moins fiable , vw avec prudence car pas responsive
+
+
+
+
+
+</body>
+
+</html>
+

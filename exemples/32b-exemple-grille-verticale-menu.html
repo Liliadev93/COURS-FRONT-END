@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Autre exemple grille verticale avec menu</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  
+}
+html {
+ font-size: 62.5%;
+}
+body {
+/* background-image: linear-gradient(to bottom, #a9b6f0 .1rem, transparent .1rem);
+ background-size: 100% 3rem;*/
+ font-size:1.5rem;
+ line-height: 3rem;
+ font-family:arial, sans-serif;
+ background: linear-gradient(#300000a2 1%, rgba(255, 247, 246, 0.842) 100%);
+/* font-family = 15px (62.5% sur html permet d’avoir un rapport 1rem=10px, 1.5rem fait donc 15px), d’où line-height = 15*2 = 30px (unité de référence) */
+}
+
+
+h2 {
+  font-size: calc(58rem / 10);
+  line-height: calc(60rem / 10); /*2 unité*/
+  margin-top: calc(30rem / 10); /*1 unité*/
+  margin-bottom: calc(30rem / 10); /*1 unité*/
+  color:#250404;
+}
+h3 {
+  font-size: calc(42rem / 10);
+  line-height: calc(30rem / 10); /*1 unités*/
+  margin-top: calc(15rem / 10); /*0.5 unité*/
+  margin-bottom: calc(15rem / 10);/*0.5 unités */
+}
+h4 {
+  font-size:calc( 32rem / 10);
+  line-height: calc(30rem / 10);/*1 unité*/
+  margin-top: calc(15rem / 10); /*0.5 unité*/
+  margin-bottom: calc(15rem / 10); /*0.5 unité*/
+}
+p, ul, ol, pre, table, blockquote {
+  margin-top: 0px;
+  margin-bottom: calc(30rem / 10); /*1 unité*/
+}
+/*fin grille typo verticale générique*/
+.slogan {
+    margin-top:0px;
+    /*border: 1px solid black;*/
+}
+.slogan h1{
+    font-size:calc( 72rem / 10);
+    line-height: calc(90rem / 10); /*3 unités*/
+    /*le calcul est facile 9rem, mais pour la démonstration
+    on garde l'usage de cacl*/
+    margin-top: calc(30rem/ 10 ); /*1 unité*/
+    margin-bottom: calc(30rem/ 10 ); /*2 unités*/
+    color:#250404;
+    
+    /*border: 1px solid black;*/
+}
+.logo img {
+    display: block;
+    margin-top: 0;
+    height: 154px;
+    /*border: 1px solid black;*/
+    
+  
+  /*pour forcer la taille précise en hauteur */
+}
+header {
+    /*border: 1px solid black;*/
+    padding-bottom: 0px;
+}
+.article {
+  width: 31%;
+}
+#wrapper {
+  width:80%;
+  margin: 0 auto;
+  /*max-width: 780px;*/
+}
+.main-header {
+  display: flex;
+}
+.main-nav ul {
+  background-color:#250404;
+  outline: 1px solid #2e0606;
+  border-radius: 10px;
+  margin-bottom: calc(90rem / 10); /*3 unité*/
+  margin-top: calc(18rem / 10); /*3 unité*/
+  line-height: calc(60rem / 10); /*2 unités*/
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+.menu-item a{
+  display: block;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  color:#ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.3em;
+}
+.menu-item a:hover {
+  color:rgb(172, 125, 125);
+}
+.flex-container {
+  display: flex;
+}
+.space-bet {
+  justify-content: space-between;
+}
+.space-a {
+  justify-content: space-around;
+}
+.space-center {
+  justify-content: center;
+}
+.article-content {
+  padding-left:0.2rem;
+  padding-right:0.2rem;
+  text-align: justify;
+}
+
+    </style>
+
+</head>
+
+<body>
+  <div id="wrapper">
+          <header id="header" class="main-header flex-container space-bet">
+               <div class="logo"><img src="../img/logovache (2).png"></div>
+               <div class="slogan"><h1>Mon Slogan</h1></div>
+          </header>
+          <nav class="main-nav">
+               <ul class="flex-container space-center">
+                    <li class="menu-item"> <a href="#">accueil </a> </li>
+                    <li class="menu-item"> <a href="#">rubrique </a> </li>
+                    <li class="menu-item"> <a href="#">section </a> </li>
+                    <li class="menu-item"> <a href="#">item </a> </li>
+                    <li class="menu-item"> <a href="#">blues </a> </li>
+               </ul>
+          </nav>
+          <main class="main">
+               <section class="article-content flex-container space-bet">
+                    <article class="article">
+                    <h2 classe="article-title"> </h2>
+                    <p class="article-content">
+                              Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, quis egestas diam laoreet 
+                              rutrum. Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim ipsum, id varius turpis nisi vel arcu. 
+                              Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                              Cras cursus eget. Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, 
+                              quis egestas diam laoreet rutrum. Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim ipsum, 
+                              id varius turpis nisi vel arcu. Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                       </p>
+               </article>
+               <article class="article">
+                    <h2 classe="article-title"> </h2>
+                     <p class="article-content">
+                              Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, quis egestas diam laoreet 
+                              rutrum. Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim ipsum, id varius turpis nisi vel arcu. 
+                              Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                              Cras cursus eget. Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, quis 
+                              egestas diam laoreet rutrum. Donec feugiat, sapien ut consectetur pellentesque, <em>magna mi dignissim ipsum, </em> id 
+                              varius turpis nisi vel arcu. Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                           </p>
+                    </article>
+                     <article class="article">
+                          <h2 classe="article-title"> </h2>
+                          <p class="article-content">
+                              Cras cursus eget libero id fermentum. Ut vel <strong>lobortis</strong> quam. Donec venenatis porttitor sem, 
+                              quis egestas diam laoreet rutrum. Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim 
+                              ipsum, id varius turpis nisi vel arcu. Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                              Cras cursus eget. Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor 
+                              sem, quis egestas diam laoreet rutrum. Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim 
+                              ipsum, id varius turpis nisi vel arcu. Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                         </p>
+                    </article>
+                </section>
+                <aside class="article-content">
+                    <h2>Donec venenatis porttitor </h2>
+                    <p>
+                         Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, quis egestas diam laoreet rutrum. 
+                         Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim ipsum, id varius turpis nisi vel arcu. 
+                         Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum. Cras cursus eget.
+                         Cras cursus eget libero id fermentum. Ut vel lobortis quam. Donec venenatis porttitor sem, quis egestas diam laoreet rutrum. 
+                         Donec feugiat, sapien ut consectetur pellentesque, magna mi dignissim ipsum, id varius turpis nisi vel arcu. 
+                         Proin malesuada lacus faucibus tellus auctor, ac commodo dolor bibendum.
+                    </p>
+               </aside>
+          </main>
+     </div>
+  
+  
+
+</body>
+
+</html>

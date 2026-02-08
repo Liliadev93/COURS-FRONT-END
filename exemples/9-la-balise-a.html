@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>la balise <a></title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+a {
+  display: block; /*pour que les liens se comportent en block et non en inline par defaut, donc passage a la ligne avec display block*/
+}
+.lien1 {
+  font-size: 2em;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  color: rgb(71, 175, 113);
+  font-variant: small-caps;
+}
+.lien2 {
+  text-decoration-line: overline underline line-through;
+}
+.lien3 {
+  text-decoration-color: red;
+  text-decoration-line: overline underline line-through;
+}
+.lien4 {
+  text-decoration-color: red;
+  text-decoration-thickness: 5px;
+  text-decoration-line: underline ;
+}
+.lien5 {
+  text-decoration-color: red;
+  text-decoration-thickness: 5px;
+  text-decoration-line: underline ;
+  text-decoration-style: dotted;
+}
+.lien6 {
+  text-decoration: dashed 5px red underline overline line-through; /*propriété raccourcie*/
+}
+.lien7 {
+  cursor:progress; /*le pointeur change en un pointeur de chargement*/
+}
+
+.lien8:link {
+  color: rgb(97, 53, 0); 
+}
+.lien8:visited {
+  color: chartreuse;
+}
+.lien8:hover {
+  color: cornflowerblue;
+}
+.lien8:focus {
+  color: darkorchid;
+}
+.lien8:visited:active {
+  color: rgb(6, 88, 143);
+}
+.lien8:link:active {
+  color: rgb(255, 225, 0); 
+}
+
+#menu {
+
+  margin: 20px;
+}
+#contenu {
+  border: 2px solid black;
+  width: 200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+#p1:target, #p2:target, #p3:target, #p4:target {
+  border-bottom: red solid 1px;
+}
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+  
+  <h2>La balise &lt;a&gt;</h2>
+  
+  <a href="#">Texte qui fait lien</a>
+  <br>
+  <a href="../index.html">Lien vers mon index</a> <!--quand on survole le lien on voir apparaitre en bas du nav le lien hypertext vers mon index-->
+  <br>
+  <a href="http://localhost/sandbox/index.html">Lien avec chemin absolu vers mon index</a>
+  <br>
+  <a href="https://www.google.com">Lien vers google</a> <!--lien exerne à mon site-->
+  <br>
+  <a href="https://www.google.com" target="_self">Lien vers google - target _self</a> <!--par defaut le target="_self" remplace la page existante par celle du lien-->
+  <br>
+  <a href="https://www.google.com" target="_blank">Lien vers google - target _blank</a> <!--ouvre le lien dans un nouvel onglet-->
+  <br>
+  <a href="https://www.google.com" title="lien google">Lien vers google avec infobulle</a>
+  <br>
+  <a href="mailto: lilia.chahed@gmail.com" >Lien vers email</a> <!--va me renvoyer vers une messagerie par defaut, ici gmail pour moi-->
+<br>
+
+<h2> Faire 1 lien vers 1 document ou le telecharger</h2>
+
+<h3>lien vers doc interpretable par le navigateur</h3>
+
+<a target="_blank" href="../documents/image.png"> Lien vers une image</a>
+<br>
+<a target="_blank" href="../documents/pdf.pdf"> Lien vers un doc pdf</a>
+<br>
+<a target="_blank" href="../documents/text.txt"> Lien vers un doc txt</a> <!--meme chose pour un fichier .css ou .js, le nev va ouvrir en format text-->
+<br>
+
+<h3>lien vers doc proposé en telechargement</h3>
+
+<a target="_blank" href="../documents/word.docx"> Lien vers un doc word</a> <!--soit il telecharge directement soit il ouvre la boite de dialogue pour telecharger , tout ça sur la meme page, il nouvre pas de nouvel onglet malgré le target:_blanc-->
+<br>
+<a target="_blank" href="../documents/excel.xlsx"> Lien vers un doc excel</a>
+<br>
+<a target="_blank" href="../documents/zip.zip"> Lien vers un zip </a>
+
+<h3>forcer le telechargement d'un document ouvrable par le navigateur</h3>
+
+<a href="../documents/pdf.pdf" download="pdf.pdf"> Lien vers un doc pdf</a> <!--bon bah ça ne force pas le telechargement chez moi, en attente d'une reponse d'un prof-->
+
+<h2> mise en forme des liens</h2>
+
+<a class="lien1" href="https://www.google.com" >Lien vers google avec modif des font</a>
+<br>
+<a class="lien2" href="https://www.google.com" >Lien vers google avec modif des text-decoration-line</a>
+<br>
+<a class="lien3" href="https://www.google.com" >Lien vers google avec text-decoration-color</a>
+<br>
+<a class="lien4" href="https://www.google.com" >Lien vers google avec text-decoration-thickness</a>
+<br>
+<a class="lien5" href="https://www.google.com" >Lien vers google avec text-decoration-thickness</a>
+<br>
+<a class="lien6" href="https://www.google.com" >Lien vers google avec text-decoration-thickness</a>
+
+<h3> Modifier le CURSOR de ma souri</h3>
+
+<a class="lien7" href="https://www.google.com">Lien vers google avec modif du cursor</a>
+
+<h3> les pseudo class pour la mise en forme</h3>
+
+<a href="http://www.youtube.com">Lien avec le style par defaut</a> <!--ce lien apparait en bleu puis si on clique dessus ou on a deja cliqué dessus il apparait en violet-->
+<br>
+<a class="lien8" href="#">Lien avec le style par defaut</a> 
+<br>
+
+<h2>Les liens ancrés</h2>
+
+<div id="menu">
+  <div><a href="#p1">Chapitre 1</a></div>
+  <div><a href="#p2">Chapitre 2</a></div>
+  <div><a href="#p3">Chapitre 3</a></div>
+  <div><a href="#p4">Chapitre 4</a></div>
+</div>
+
+  <div id="contenu">
+    <div id="p1">Chapitre 1</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu">Menu</a></p>
+    
+    <div id="p2">Chapitre 2</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu">Menu</a></p>
+    
+    <div id="p3">Chapitre 3</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu">Menu</a></p>
+   
+    <div id="p4">Chapitre 4</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu">Menu</a></p>
+  </div>
+
+
+
+
+
+<footer>
+  .<br>
+   .<br>
+    .<br>
+     .<br>
+      .<br>
+      .<br>
+   .<br>
+    .<br>
+     .<br>
+      .<br>
+</footer>
+
+</body>
+
+</html>

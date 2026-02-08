@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Position absolue</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+        .p1 {
+            background-color: aqua;
+           
+        }
+        .div1 {
+            background-color: rgb(219, 182, 253);
+            position:absolute; /*retire mon element du flux normal de ma page, il va se placer au dessus de mon paragraphe , comme un CALQUE, il survolle le flux normal de la page | 
+            amene 2 consequences : - changement de taille de lʼelement , tout a lheure mon element allait dʼun bout a lʼautre de la page, mais comme il fait plus parti du flux normal
+            il ne prend plus de place sur la page et ne pousse plus les elements.
+            - reorganisation des elements qui font parti du flux normal sans tenir compte de lʼelement qui est en position absolue | mon element p du dessous est venu se positionner \
+            juste en dessous du 1er p comme si la div nʼexistait pas
+
+            AVANTAGE : je peux la positionner nʼimporte ou sur ma page avec top left right bottom*/
+
+            top: 50px;
+            left: 50px; 
+            /* exemple 2 bottom:25%;
+            right: 25%;*/
+
+            /*pour lui donner une taille et etirer lʼelement: 
+            top: 100px;
+            bottom: 100px;
+            left: 100px;
+            right: 100px;*/
+
+            /*si je veux que mon element occupe totalement mon ecran :
+            top:0;
+            bottom:0;
+            right: 0;
+            left: 0;*/
+        }
+        /*.p1 { width: 15px;} /*si je met une width a mes elements p qui necessite quʼil y ai un ascenseur , la div reste positionné par rapport a mon body meme si il y a un assenceur dans la page : le positionnement absolu nʼest pas 
+        positionné par rapport a lʼécran*/
+        .div2 {
+            background-color: gold; /*ne sert a rien*/
+        }
+        .div3 {
+            background-color: red;
+        }
+        .div4 {
+            background-color: greenyellow;
+        }
+
+
+        /*.div3 {
+            position: static; par defaut
+            top: 200px; /*ne sert a rien si static
+        }*/
+        .div3 { /*enfant*/
+            position: absolute; /*se positionne toujours par rapport au body meme si mon element qui se trouve dans ma div 2 est apres mes paragraphe car on ne lui a pas indiqué dʼélément parent*/
+            top: 300px; 
+            left: 50px; /*avec lʼelement parent il se positionne a 50px de la div2 maintenant*/
+            /*pour etirer la div 3 par rapport a mon parent div 2 : il est venu sʼétaller completement dans ma div2 element parent, jusquʼa en faire disparaitre les div4 qui sont en dessous en flux normal
+            puisquʼil prend toute la taille | uniquement si mon element parent est en position absolute lui aussi*/
+            top:0;  
+            bottom:0;
+            right: 0;
+            left: 0;
+        }
+        .div2 { /*parent*/
+            position: absolute; /* vu quʼon a positionné notre element pere qui est div 2 = la div 3 se positionne maintenant avec la .div2*/
+            top: 350px;
+            left: 50px;
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+    <p class="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. 
+    </p>
+    <div class="div1">Position Absolu</div>
+    <p class="p1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. 
+    <div class="div2">
+        <div class="div4">Lorem ipsum dolor sit amet</div>
+        <div class="div3">Position absolu DIV3</div>
+        <div class="div4">Lorem ipsum dolor sit amet</div>
+    </div>
+  
+
+</body>
+
+</html>

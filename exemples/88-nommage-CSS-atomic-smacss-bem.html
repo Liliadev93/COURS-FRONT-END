@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nommage CSS: SMACSS, BEM, Atomic CSS</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Nommage CSS: SMACSS, BEM, Atomic CSS</h1>
+  
+  <p>Construire un fichier CSS et nommer correctement les ciblages que l'on peut effectuer est une tâche beaucoup moins anodine qu'il peut sembler au premier abord. 
+    En effet, un code mal construit est compliqué à maintenir. Des noms de classes fantaisistes et non maîtrisés font perdre beaucoup de temps. 
+    Une réflexion préalable concernant les règles de nommage, sinon rigide, au moins assez rigoureuse pour que l'on s'y retrouve, doit être effectuée.</p>
+  
+<h2>Les selecteurs courants</h2>
+
+<h3>Ciblage CSS</h3>
+
+<img src="../img/cours-css.jpeg">
+<img src="../img/cours-css2.jpeg">
+
+<p>
+    En CSS, quand plusieurs règles s’appliquent au même élément, on parle de surcharge : une règle en « écrase » une autre.
+    Le choix dépend de la spécificité du sélecteur, c’est-à-dire son poids.
+    
+    Ordre d’importance des sélecteurs :
+    ID > Classe > Élément (balise).
+    Exemple :
+    #main h3 → contient un ID (#main) → poids fort.
+    .article .jaune → contient deux classes → poids moins fort qu’un ID.
+    Résultat : tous les < h3> deviennent verts, même celui avec .jaune.
+    Règles à retenir
+    Surcharge CSS = quand deux règles visent le même élément, la plus forte « écrase » l’autre.
+    Spécificité :
+    ID (#) a plus de poids qu’une classe (.).
+    Classe (.) a plus de poids qu’un élément (ex : h3).
+    Si le poids est égal, c’est la dernière règle écrite dans le CSS qui l’emporte.
+</p>
+
+<h3>Poids des selecteurs</h3>
+
+Voici le classement des sélecteurs par poids croissant : <br>
+pour info : Une déclaration inline veut dire que tu écris directement le CSS dans la balise HTML grâce à l’attribut style. <br>
+
+<img src="../img/cours-css3.png">
+<br><img src="../img/cours-css5.png">
+
+<h3>Surqualification</h3>
+
+La surqualification arrive quand on met trop de sélecteurs pour cibler un élément alors qu’un seul suffirait.
+Cela alourdit le code, ralentit le navigateur et complique la lecture du CSS, sans vraiment donner plus de puissance au ciblage.
+
+Il est préférable d’utiliser un id avec une classe ou une balise seulement, car c’est suffisant et beaucoup plus lisible.
+Par exemple, #content a est plus clair et aussi efficace que html body .main #content a.
+
+En organisant les règles par zones (comme #header …, #content …), on rend le CSS plus facile à comprendre.
+Enfin, comme les id ont un poids très fort, il vaut mieux privilégier les classes dans le CSS pour que les styles soient réutilisables.
+
+
+<h2>Les principales Methodologies</h2>
+
+<p>La tendance actuelle est donc de bannir les identifiants, mais également les balises HTML natives (sauf pour les styles de base) dans les CSS.
+
+On va passer en revue certaines des méthodes les plus populaires et qui ont des noms barbares, tels que « OOCSS », « SMACSS » ou « Atomic CSS ». 
+Il est intéressant d’être à l’affût de ces tendances et de commencer à élaborer une réflexion sur la manière d’organiser et d’optimiser les fichiers CSS.</p>
+
+Voir methode cours
+
+ 
+
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Width et Height</title>
+
+  <!--mes metas-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Description de la page">
+  <meta name="keywords" content="mot-clé,">
+  <meta name="author" content="nom">
+  <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+  <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+  <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+  <link rel="icon" type="image/x-icon" href="../img/icones/icone.png">
+
+  <!--mes styles-->
+  <style>
+    #div1 {
+      width: 150px;
+      height: 150px;
+      background-color: rgb(85, 85, 223);
+     }
+    #span1 {
+      width: 150px;
+      height: 150px;/* le width et le height ne sont pas respectés car ces 2 propriétés sont pour des blocks*/
+      background-color: rgb(23, 23, 94); 
+     }
+     #span2 {
+      width: 200px;
+      height: 200px;
+      background-color: rgb(179, 179, 242); 
+      display: block; /* le display: block permet de forcer le span en  block*/
+     }
+     #div2 {
+      width: 1200px;
+      height: 200px;
+      background-color: rgb(244, 45, 45);
+     }
+     #div3 {
+      width: 20%; /*20% de la largeur de mon pere donc de la div2 dans ce cas*/
+      height: 80px;
+      background-color: rgb(244, 106, 106);
+     }
+     #div4 {
+      width: 100%; 
+      height: 100px;
+      background-color: rgb(179, 166, 166);
+     }
+     #div5 {
+          width: 100vw; /*unité view widht, la largeur d'affichage de l'écran / les marges ne seront pas prises en compte*/
+      height: 60%;
+      background-color: rgb(81, 41, 41);
+     }
+     #div6 {
+      width: 100vw;
+      height: 2em; /*base la taille par rapport à la taille de ma police de caractère*/
+      background-color: rgb(120, 140, 67);
+      font-size: 0.5em;
+     }
+   
+  </style>
+
+</head>
+
+
+<body>
+
+
+<div id="div1">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+   </div>
+
+<span id="span1">
+     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+</span>
+
+<span id="span2">
+     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+</span>
+
+<div id="div2">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+    <div id="div3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.</div>
+    <div id="div3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.</div>
+</div>
+<br>
+<br>
+<div id="div4">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+    <div id="div3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.</div>
+    
+</div>
+<br>
+<br>
+<div id="div5">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+    <div id="div3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.</div>
+    
+</div>
+<br>
+<br>
+<div id="div6">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut.
+   </div>
+
+</body>
+
+</html>

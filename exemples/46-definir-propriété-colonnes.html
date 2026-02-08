@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>definir les propriétés des colonnes</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+/* .t1 colgroup:nth-child(1){
+    background-color: red;
+}
+.t1 colgroup:nth-child(2){
+    background-color: rgb(255, 238, 0);
+}
+.t1 colgroup:nth-child(3){
+    background-color: rgb(0, 132, 255);
+} */
+
+.t1 colgroup:nth-child(odd) {
+    background-color: red;
+}
+.t1 colgroup:nth-child(even) {
+    background-color: rgb(255, 208, 0);
+}
+
+    </style>
+
+</head>
+
+<body>
+  <table class="t1" border="1">
+    <colgroup span="2"></colgroup>
+    <colgroup span="3"></colgroup>
+    <colgroup span="1"></colgroup>
+    <caption>Titre</caption>
+    <thead> 
+        <tr><th>TH1</th><th>TH2</th><th>TH3</th><th>TH4</th><th>TH5</th><th>TH6</th></tr>
+    </thead>
+    <tfoot>
+        <tr><th>TF1</th><th>TF2</th><th>TF3</th><th>TF4</th><th>TF5</th><th>TF6</th></tr>
+    </tfoot>
+    <tbody>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+    </tbody>
+</table>
+<br>
+<br>
+<br>
+  <table class="t2" border="1">
+    <colgroup>
+        <col style="width: 50px; background-color: aqua;"/> 
+        <col style="width: 100px; background-color: rgb(0, 110, 255);"/> 
+        <col style="width: 150px; background-color: rgb(143, 240, 240);"/> 
+        <col span="3" style="width: 200px; background-color: rgb(127, 81, 233);"/> 
+        
+    </colgroup>
+    <caption>Titre</caption>
+    <thead> 
+        <tr><th>TH1</th><th>TH2</th><th>TH3</th><th>TH4</th><th>TH5</th><th>TH6</th></tr>
+    </thead>
+    <tfoot>
+        <tr><th>TF1</th><th>TF2</th><th>TF3</th><th>TF4</th><th>TF5</th><th>TF6</th></tr>
+    </tfoot>
+    <tbody>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+        <tr><td>ABC</td><td>123</td><td>123</td><td>ABC</td><td>123</td><td>123</td></tr>
+    </tbody>
+  </table>
+  
+  
+
+</body>
+
+</html>

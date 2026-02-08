@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Initiation aux flexbox |Les regles des flex-items</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+ .flex-container { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: flex-end; /*elements placés en bas de bloc sur lʼaxe secondaire*/
+            margin: 0 auto;
+            width: 30vw;
+            height: 30vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+         .flex-item{
+            list-style-type:none;
+            border:1px solid #625b48;
+            padding: 5px 15px;
+            background-color: #ae8964;
+        }
+        .flex-item a {
+            display:block;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+        }
+        .flex-item a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+        }
+        .big {
+            padding:8px 20px;
+            height: 25px;
+            
+        }
+        .bigger {
+            padding:32px 24px;
+            height: 50px;
+            
+        }
+        /*________________________________*/
+
+        .big1 {
+            padding:8px 20px;
+            height: 25px;
+            align-self: flex-start;
+        }
+        .bigger1 {
+            padding:32px 24px;
+            height: 50px;
+            align-self: center;
+        }
+/*________________________________*/
+        .flex-container2 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: space-between; 
+            align-items: flex-end; /*elements placés en bas de bloc sur lʼaxe secondaire*/
+            margin: 0 auto;
+            width: 30vw;
+            height: 30vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        .big2 {
+            padding:8px 20px;
+            height: 25px;
+            align-self: stretch;
+        }
+        .bigger2 {
+            padding:32px 24px;
+            height: 50px;
+            align-self: center;
+        }
+        
+/*________________________________*/
+        .flex-container3 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: flex-end; /*elements placés en bas de bloc sur lʼaxe secondaire*/
+            margin: 0 auto;
+            width: 40vw;
+            height: 30vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        .big3 {
+            padding:8px 20px;
+            height: 25px;
+            
+        }
+        .bigger3 {
+            flex-basis: 210px;
+        }
+/*________________________________*/
+        .bigger4 {
+            flex-basis: 210px;
+            min-width: 210px;
+        }
+
+/*________________________________*/
+    .flex-container4 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: flex-end; /*elements placés en bas de bloc sur lʼaxe secondaire*/
+            margin: 0 auto;
+            width: 50vw;
+            height: 30vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        .big5 {
+            flex-grow: 2;
+        }
+        .bigger5 {
+            flex-grow: 4;
+        }
+        /*________________________________*/
+        .flex-item2 {
+            list-style-type:none;
+            border:1px solid #625b48;
+            padding: 5px 15px;
+            background-color: #ae8964;
+            flex-grow: 1;
+        }
+        .flex-item2 a {
+            display:block;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+            
+        }
+        .flex-item2 a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+            
+        }
+        .big6 {
+            flex-grow: 2;
+        }
+        .bigger6 {
+            flex-grow: 4;
+        }
+        /*________________________________*/
+        .big7 {
+            flex-grow: 1;
+        }
+        .bigger7 {
+            flex-grow: 1;
+        }
+        /*________________________________*/
+        .flex-item3 {
+            list-style-type:none;
+            border:1px solid #625b48;
+            padding: 5px 15px;
+            background-color: #ae8964;
+            flex-grow: 0;
+        }
+        .flex-item3 a {
+            display:block;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+            
+        }
+        .flex-item3 a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+            
+        }
+        .big8 {
+            flex-grow: 0;
+        }
+        .bigger8 {
+            flex-grow: 0;
+        }
+        /*________________________________*/
+        .flex-item4 {
+            list-style-type:none;
+            border:1px solid #625b48;
+            padding: 5px 15px;
+            background-color: #ae8964;
+            flex-shrink: 3;
+        }
+        .flex-item4 a {
+            display:block;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+            
+        }
+        .flex-item4 a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+            
+        }
+        .bigger9 {
+            flex-shrink: 0;
+            flex-basis: 50%;
+        }
+        /*________________________________*/
+        .flex-item5 {
+            list-style-type:none;
+            border:1px solid #625b48;
+            padding: 5px 15px;
+            background-color: #ae8964;
+            flex : 0 2 auto;
+        }
+        .flex-item5 a {
+            display:block;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+            
+        }
+        .flex-item5 a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+            
+        }
+        .big10{
+            flex: 3 1 auto;
+        }
+        .bigger10 {
+            flex: 4 1 40%;
+        }
+
+        /*________________________________*/
+    .flex-container5 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: flex-start; 
+            align-items: flex-end; /*elements placés en bas de bloc sur lʼaxe secondaire*/
+            margin: 0 auto;
+            min-width: 30vw;
+            max-width: 30vw;
+            height: 10vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+
+        .un {order: 2;}
+        .deux{order:1;}
+        .trois{order:4;}
+        .quatre{order:3;}
+        
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+  <h1> Les regles des flex-items</h1>
+  L'une des particularités du modèle flexbox est que les règles peuvent entrer en conflit les unes avec les autres ou ne pas fonctionner dans certains cas. 
+  Il faut donc procéder par ordre, d'abord s'intéresser au flex-container, puis à l'alignement sur l'axe principal(flex direction row ou column), ensuite sur l'axe secondaire (avec align item align content), 
+  et si celui-ci contient plus d'une rangée ou plus d'une colonne aux comportements de ces rangées ou colonnes. Ensuite seulement, on va s'intéresser aux flex-items.
+  <br>trois principales familles de règles des flex-items : la distribution différentielle, les tailles, les agrandissements-réductions, et enfin l'ordonnancement.
+
+  <h2>Distribution différentielle des flex-items</h2>
+  <br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item big"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+Grâce aux deux classes .big1 et .bigger1 placées sur les flex-items 2 et 3, on va pouvoir modifier leur comportement, par exemple :
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item big1"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger1"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+Si on modifie l'axe principal et secondaire en demandant des colonnes avec flex-flow:column nowrap 
+et que l'on demande de passer la valeur d'align-self sur stretch, le résultat est le suivant :
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container2">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item big2"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger2"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<b>Récapitulatif :
+
+align-self: auto | flex-start | flex-end | center | baseline | stretch;</b>
+
+<h2>Taille des flex-items</h2>
+
+Le modèle flexbox permet non seulement d'indiquer la taille par défaut d'un flex-item mais également de piloter leur rétrécissement ou leur agrandissement selon la taille disponible.
+
+<h3>Taille par defaut</h3>
+
+On utilise flex-basis (valeur par defaut auto) pour indiquer la taille par défaut. Par exemple :
+Ici, je demande que la taille par défaut de mon troisième flex-item ait une largeur par défaut de 210px.
+mais <b>si je réduis la fenêtre</b> : flex-items s'adapte à la place qu'il dispose donc les hauteur des autres flex item ( a part le item 3) vont changer et la largeur de bigger 3 va reduire.<br>
+width ne modifiera pas ce comportement, contrairement à min-width qui est prioritaire sur flex-basis . (mais ca va depasser du flex-container)
+
+  <br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container3">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger3"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+  <br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container3">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger4"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+
+<h3> Agrandissement</h3>
+
+Lorsque tous les flex-items ont plus de place qu'ils en ont besoin, on peut piloter un ratio d'agrandissement.
+
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item big5"><a href="#"> Item 2 </a></li>
+        <li class="flex-item bigger5"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+Ici on remarque que le flex-item 3 (avec la class .bigger) est plus grand que le le flex-item 2 (avec la class .bigger),
+lui-même plus grand que les 2 autres. Comme il s'agit d'un ratio d'agrandissement (dont les caculs sont complexes), il fonctionne relativement aux autres.  
+ Si on indique un flex-grow de 1 pour les autres flex-items en mettant un flex grow a 1 sur la class flex item2 
+ (Parce que flex-grow:1 autorise le flex-item à prendre toute la place qu'il peut.): 
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big6"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger6"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+si on met tous les flex-grow a 1: 
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big7"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger7"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+si on met tous les flex-grow a 0: En effet, flex-grow:0 est la valeur par défaut.
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item3"><a href="#"> Item 1 </a></li>
+        <li class="flex-item3 big8"><a href="#"> Item 2 </a></li>
+        <li class="flex-item3 bigger8"><a href="#"> Item 3 </a></li>
+        <li class="flex-item3"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+
+<h3>Retrecissement</h3>
+
+On observe peu ou prou la même chose s'agissant du rétrécissement. On va indiquer tout de même une valeur de base pour visualiser le ratio de réduction.
+On fait en sorte que flex-item.bigger soit bien plus grand que les autres. 
+avec flex-shrink (valeur par defaut 1)
+
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item4"><a href="#"> Item 1 </a></li>
+        <li class="flex-item4"><a href="#"> Item 2 </a></li>
+        <li class="flex-item4 bigger9"><a href="#"> Item 3 </a></li>
+        <li class="flex-item4"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+quand on reduit la fenetre : les flex item 4 ( pas bigger9) se retrecissent jusqua ce que le chiffre fasse un retour a la ligne 
+et que la hauteur du bloc soit plus grande, apres ca sort du container.
+
+<h3> propriété raccourcis </h3>
+
+Il est plus intéressant de travailler avec le raccourci regroupant les trois valeurs (taille, agrandissement et réduction) tant elles sont liées dans le calcul de l'espace occupé.
+avec la propriété flex : flex-grow flex shrink flex basis ( valeur par defaut 0 1 auto)
+<br> <b>Pour rappel : </b> <br>
+<b>flex grow</b> : definit le facteur dʼexpanson dʼun element flexible selon sa dimension principale<br>
+<b> flex shrink</b> : definit le facteur de retrecissement dʼun element flexible<br>
+<b>flex basis</b> : determine la base de flexibilité utilisée comme taille initiale principale pour un element flexible<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item5"><a href="#"> Item 1 </a></li>
+        <li class="flex-item5 big10"><a href="#"> Item 2 </a></li>
+        <li class="flex-item5 bigger10"><a href="#"> Item 3 </a></li>
+        <li class="flex-item5"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+
+<h2> Lʼordre des elements</h2>
+
+Une dernière propriété du modèle flexbox, très à simple à appréhender, concerne l'ordre des éléments. 
+Nous avons déjà observé qu'il était possible d'inverser l'ordre des flex-items à partir du flex-container en utilisant flex-direction:row-reverse (inversion du flux horizontal), 
+flex-direction:column-reverse (inversion du flux vertical) ou flex-wrap:wrap-reverse (inversion des rangées lorsqu'on en a plus d'une).
+<br>
+Mais flexbox nous permet également de piloter beaucoup plus finement l'ordre via la propriété order ( chiffre positif ou negatif , valeur par defaut 0). 
+Pour simplifier la démonstration, on va ajouter des classes au HTML pour expliciter l'ordonnancement :<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container5">
+        <li class="flex-item5 un"><a href="#"> Item 1 </a></li>
+        <li class="flex-item5 deux"><a href="#"> Item 2 </a></li>
+        <li class="flex-item5 trois"><a href="#"> Item 3 </a></li>
+        <li class="flex-item5 quatre"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+Par défaut, la valeur ordre d'un flex-item est égale à zéro. Plus le chiffre est petit, plus l'élément se trouve disposé sur la gauche 
+(si les diverses règles d'inversion vues en début de cette section ne sont pas utilisées), 
+plus le chiffre est élevé et plus l'élément se trouve déplacé vers la droite. Bien sûr, cela fonctionne également pour une présentation en colonnes. 
+(flex-containe flex flox : column no wrap + align item center)
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

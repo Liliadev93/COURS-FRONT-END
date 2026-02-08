@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mettre en forme un tableau avec css</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+.t1 {
+    border: 2px solid black; /*bordures externes*/
+}
+.t1 td, .t1 th {
+    border : 1px solid rgb(238, 29, 29); /*bordures internes autour de chacun de mes td et th*/
+}
+
+
+.t2 {
+    background-color: cadetblue;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2em;
+    box-shadow: 0px 0px 10px rgb(0, 255, 55);
+}
+
+.t2 .c4 { /*on peut utiliser css uniquement sur un td*/
+    background-color: blueviolet;
+    box-shadow: 0px 0px 20px red;
+    border: 1px solid rgb(160, 250, 160)
+}
+
+.tr1 { /*sur une ligne entiere*/
+    background-color: blue;
+}
+
+.t3 {
+    border: 1px solid black;
+    margin-left : 50px;
+    margin-top: 100px;
+    padding: 10px; /*ne marche que sur la marge du table mais pas des cellules*/
+    background-color: pink;
+    /*width: 200px;
+    height: 150px;*/
+}
+
+.t3 td, .t3 th {
+    border: 1px solid black;
+    padding : 20px; /*le padding du contenu td th*/
+    width:200px; /*ne fontionne que si ma balise table nʼa pas de width et de height de definis*/
+    height:100px;
+    vertical-align: top; /*contenu de la cellule alignement vertical*/
+    text-align: right;
+    
+}
+
+.t4 {
+    background-color: cornflowerblue;
+    border-collapse: separate; /* par defaut = separate ; on peut mettre collapse : jʼai regroupé les lignes ensemble : je nʼai plus de double bordure entre td th */
+    border-spacing: 20px; /*il faut que border-collapse soit en separate*/
+    empty-cells: hide; /*par defaut = show ;  pour cacher les cellules vides avec hide; mais si je lui rajoute un caractere elle repasse en cellule normale ou si cʼest un caractrere espace elle sera en show automatiquement*/
+}
+
+
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+<br>
+<br>
+<br>  
+<table class="t1">
+    <tr>
+        <td></td><th>C1</th><th>C2</th>
+    </tr>
+    <tr>
+        <th>C3</th><td>C4</td><td>C5</td>
+    </tr>
+    <tr>
+        <th>C6</th><td>C7</td><td>C8</td>
+    </tr>
+</table>
+<br>
+<br>
+<br>
+<table class="t2" border="1">
+    <tr>
+        <td></td><th>C1</th><th>C2</th>
+    </tr>
+    <tr>
+        <th>C3</th><td class="c4">C4</td><td>C5</td>
+    </tr>
+    <tr class="tr1">
+        <th>C6</th><td>C7</td><td>C8</td>
+    </tr>
+</table>
+<br>
+<br>
+<br>  
+<table class="t3">
+    <tr>
+        <td></td><th>C1</th><th>C2</th>
+    </tr>
+    <tr>
+        <th>C3</th><td>C4</td><td>C5</td>
+    </tr>
+    <tr>
+        <th>C6</th><td>C7</td><td>C8</td>
+    </tr>
+</table>
+<br>
+<br>
+<br>  
+<table class="t4" border="1">
+    <tr>
+        <td></td><th>C1</th><th>C2</th>
+    </tr>
+    <tr>
+        <th>C3</th><td>C4</td><td>C5</td>
+    </tr>
+    <tr>
+        <th>C6</th><td>C7</td><td>C8</td>
+    </tr>
+</table>
+
+
+
+
+</body>
+
+</html>

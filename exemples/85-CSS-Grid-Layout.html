@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Grid Layout</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 50vh;
+            grid-column-gap: 1em ;
+        }
+        
+        .grid-item {
+            background-color: rgba(193, 231, 233, 0.637);
+            border: 1px black solid;
+        }
+
+        .grid-container2 {
+            max-width: 1240px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr; /*indique la taille de chacune des cellules en largeur| ici on a 3 colonnes de 1fr chacune*/
+            grid-template-rows: 40vh 40vh; /*indique la taille de chacune des cellules en hauteur | ici on a 2 rangées de 40vh de hauteur chacune*/
+            /* grid-column-gap: 1em; gap vertical
+            grid-row-gap: 1em; gap horizontal */
+            grid-gap : 1em; /* raccourci reunissant les 2 valeurs*/
+        }
+        .grid-container3 {
+            max-width: 1240px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr; 
+            grid-template-rows: 40vh minmax(40vh, auto); 
+            grid-gap : 1em; 
+        }
+
+        .grid-container4 {
+            max-width: 1240px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-gap: 1em;
+        }
+        .exemple2 {
+             background-color: rgba(193, 231, 233, 0.637);
+            border: 1px black solid;
+            text-align: center;
+            min-height: 30vh;
+        }
+
+        /**************************/
+
+        .grid-container5 {
+             max-width: 1240px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 10vh 20vh 5vh;
+            grid-gap: 1em;
+        }
+
+        .exemple-un {
+            grid-column: 1 / 2;
+            grid-row: 1;
+        }
+        .exemple-deux {
+            grid-column: 2 / 3;
+            grid-row: 1;
+        }
+        .exemple-trois {
+            grid-column: 3 / 4;
+            grid-row: 1;
+        }
+        .exemple-quatre {
+            grid-column: 2 / span 2;
+            grid-row: 2 / span 2;
+        }
+        .exemple-cinq {
+            grid-column: 1 / 2;
+            grid-row: 3;
+        }
+        .exemple-six {
+            grid-column: 1 / 2;
+            grid-row: 2;
+        }
+
+
+/**********/
+/*grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end;*/
+.exemple-1 {
+    grid-area: 1 / 1 / 2 / 2;
+}
+.exemple-2 {
+    grid-area: 1 / 2 / 2 / 3;
+}
+.exemple-3 {
+    grid-area: 1 / 3 / 2 / 4;
+}
+.exemple-4 {
+    grid-area: 2 / 1 / 4 / 3;
+}
+.exemple-5 {
+    grid-area: 2 / 3 / 3 / 4;
+}
+.exemple-6 {
+    grid-area: 3 / 3 / 4 / 4;
+}
+
+/**************/
+.grid-container6 {
+    max-width: 1240px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 20vh 20vh 20vh;
+    grid-gap: 1em;
+    grid-template-areas: "exemple-11 exemple-22 exemple-33"
+                         "exemple-55 . exemple-44"
+                         " . exemple-66 exemple-44";
+}
+
+.exemple-11 {
+    grid-area: exemple-11;
+}
+.exemple-22 {
+    grid-area: exemple-22;
+}
+.exemple-33 {
+    grid-area: exemple-33;
+}
+.exemple-44 {
+    grid-area: exemple-44;
+}
+.exemple-55 {
+    grid-area: exemple-55;
+}
+.exemple-66 {
+    grid-area: exemple-66;
+}
+
+/*****************************/
+.grid-container7 {
+    max-width: 1240px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 15vh 15vh 15vh;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: 15vh;
+    grid-gap: 20px;
+}
+
+.ex1 {
+    grid-column: 1/2;
+    grid-row: 1;
+}
+.ex2 {
+    grid-column: 2/3;
+    grid-row: 1;
+}
+.ex3 {
+    grid-column: 3/4;
+    grid-row: 1;
+}
+.ex4 {
+    grid-column: 1/ span 2;
+    grid-row: 2;
+}
+.ex5 {
+    grid-column: 3/4;
+    grid-row: 2;
+}
+.ex6 {
+    grid-column: 5/6;
+    grid-row: 4;
+}
+
+/***************/
+.grid-container8 {
+    max-width: 1240px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 15vh 15vh 15vh;
+    grid-auto-columns: 1fr;
+    grid-auto-rows: minmax(15vh, auto);
+    grid-auto-flow: column;
+    grid-gap: 20px;
+}
+/************************/
+.grid-container9 {
+    display: grid;
+    grid-auto-rows: minmax(80px, 100px);
+    grid-auto-columns: minmax(200px, 250px);
+    grid-gap: 1em;
+    grid-template-areas: "ex11"
+    "ex22"
+    "ex33"
+    "ex44"
+    "ex55"
+    "ex66";
+}
+
+.ex11 {
+    grid-area: ex11;
+}
+.ex22 {
+    grid-area: ex22;
+}
+.ex33 {
+    grid-area: ex33;
+}
+.ex44 {
+    grid-area: ex44;
+}
+.ex55 {
+    grid-area: ex55;
+}
+.ex66 {
+    grid-area: ex66;
+}
+
+@media screen and (min-width: 401px) { /*le rendu au dessus de 401 px*/
+    .grid-container9 {
+        grid-template-areas: "ex11 ex11"
+        "ex22 ex33"
+        "ex22 ex44"
+        "ex55 ex44"
+        "ex66 ex66";
+    } 
+}
+
+@media screen and (min-width: 945px) {
+    .grid-container9 {
+        grid-template-columns: 150px 1fr 150px 1fr; /* ou  repeat(2, 150px, 1fr)*/ /*cʼest pour donner une valeur fixe a la colonne de lʼelement deuxieme ainsi quʼaux
+        points definissant les blancs afin de leur donner une largeur moins importante que les autres elements de la page*/
+        grid-template-areas: "ex22 ex11 ex11 ex11"
+        "ex22 ex33 ex33 ex33"
+        "ex22 ex44 . ex55"
+        "ex22 ex44 . ex55"
+        "ex22 ex66 ex66 ex66";
+    }
+}
+/***********************/
+.grid-container10 {
+    max-width: 650px;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-auto-rows: minmax(20vh, auto);
+    grid-gap: 1em;
+    grid-template-areas: "ex11 ex22 ex33"
+    "ex55 ex55 ex44"
+    "ex66 ex66 ex44";
+    border: 1px solid red;
+    justify-content: space-between; /*ou center*/
+    /* justify-items: end;  ou align item*/
+    align-items: end;
+
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+<h1>CSS GROD LAYOUT</h1>
+  
+ <p>
+     Avec Grid Layout, on va pouvoir définir très précisément la place des éléments sur une grille virtuelle (rangées et colonnes) de manière beaucoup plus simple
+     qu'avec un système de grille tel que nous avons étudié plus tôt. En effet, on peut demander à un élément d'être à cheval sur plusieurs rangées et/ou plusieurs
+     colonnes et celles-ci vont s'adapter les unes aux autres de manière harmonieuse. Dans le même ordre d'idées, on va pouvoir modifier la place et la position d'un élément,
+     chose très appréciable pour modifier la configuration de page dans le cadre du web responsive.
+ </p>
+ 
+<h2>Les notions fondamentales</h2>
+
+<h3>Grid containers et grid items</h3>
+
+<p>
+    Comme pour flexbox, on differencie grid container parent et grid item enfant.
+    des règles sont appliquées sur le grid-container quand d'autres le sont pour les grid-items. De plus, un grid-item peut à son tour être transformé en grid-container.
+    Cette opération peut se montrer délicate, en particulier lorsque la grille possède une gouttière. Le modèle de grille CSS facilite grandement cette opération.
+</p>
+
+<h3>Les elements constitutifs de la grille</h3>
+
+<img src="../img/Grid-cours.png">
+
+
+<h2>Grilles sommaires</h2>
+
+<h3>Grille avec 3 colonnes et 1 rangée</h3>
+
+<p>On a un grid-container, parent de trois grid-items, qui est défini grâce à display: grid. <br>
+La règle inline-grid existe sur le modèle de inline-flex ou inline-block, permettant de définir un élément de grille à côté d'un élément qui n'en serait pas.<br>
+Ensuite on définit nos colonnes avec grid-template-columns et nos rangées avec grid-template-rows.
+Sur grid-template-columns l'unité fr indique une fraction de la largeur (la largeur est divisée par le nombre d'unités de manière égale, 
+on aurait pu indiquer des largeurs en pixels, em, etc.). Par ailleurs, on indique une hauteur, ici égale à la moitié du viewport.
+</p>
+
+
+
+<div id="wrapper" class="grid-container">
+    <section class="grid-item">PREMIER</section>
+    <section class="grid-item">DEUXIEME</section>
+    <section class="grid-item">TROISIEME</section>
+</div>
+
+
+<h3> Grille avec 3 colonnes et 2 rangées </h3>
+
+<div id="wrapper" class="grid-container2">
+    <section class="grid-item">PREMIER</section>
+    <section class="grid-item">DEUXIEME</section>
+    <section class="grid-item">TROISIEME</section>
+    <section class="grid-item">QUATRIEME</section>
+    <section class="grid-item">CINQUIEME</section>
+    <section class="grid-item">SIEXIEME</section>
+</div>
+
+<p>ATTENTION aux hauteurs de <b>rangées</b> car si il y a beaucoup de contenu (texte) on a un depassement</p>
+
+
+<div id="wrapper" class="grid-container2">
+    <section class="grid-item">PREMIER</section>
+    <section class="grid-item">DEUXIEME</section>
+    <section class="grid-item">TROISIEME</section>
+    <section class="grid-item">QUATRIEME</section>
+    <section class="grid-item">CINQUIEME</section>
+    <section class="grid-item">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    </section>
+</div>
+<br><br><br><br>
+<p>On utilise donc la commande minmax qui permet dʼindiquer la taille minimale et maximale. Pour le maximum on indique souvent auto car on ne connait pas par avance
+    la valeur maxi : en fonction de la hauteur du contenu <br>
+    ici avec le css modifié La seconde rangée s'adapte au contenu, mais pas la première. Cette commande peut être répétée autant de fois que l'on a de rangées. 
+    Cependant, il existe deux solutions plus simples :<br>
+    -ne pas indiquer de hauteur aux rangées ;<br>
+    -indiquer une taille minimale aux grid-items.
+
+</p>
+
+
+<div id="wrapper" class="grid-container3">
+    <section class="grid-item">PREMIER</section>
+    <section class="grid-item">DEUXIEME</section>
+    <section class="grid-item">TROISIEME</section>
+    <section class="grid-item">QUATRIEME</section>
+    <section class="grid-item">CINQUIEME</section>
+    <section class="grid-item">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?</section>
+</div>
+
+<br><br><br><br>
+<p>Ici on rajoute une rangée et on vu quʼil nʼy a pas de contenu ni de grid-template-rows, in a ajouté directement sur les grid item une taille minimale : min height</p>
+<div id="wrapper" class="grid-container4">
+    <section class="grid-item exemple2">PREMIER</section>
+    <section class="grid-item exemple2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?</section>
+    <section class="grid-item exemple2">TROISIEME</section>
+    <section class="grid-item exemple2">QUATRIEME</section>
+    <section class="grid-item exemple2">CINQUIEME</section>
+    <section class="grid-item exemple2">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?
+    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repellat asperiores tenetur ad veritatis illo, 
+        fuga ab possimus dolores ratione magni pariatur amet dignissimos soluta delectus temporibus aspernatur numquam recusandae incidunt?</section>
+    <section class="grid-item exemple2">SEPTIEME</section>
+    <section class="grid-item exemple2">HUITIEME</section>
+    <section class="grid-item exemple2">NEUVIEME</section>
+</div>
+
+
+<h2>Grilles avec zones</h2>
+
+<h3> Organisation des grid-items</h3>
+
+<p>Pour définir une zone, on ne peut se contenter d'une déclaration sur le parent, car cette fois-ci, il ne s'agit pas simplement de la répétition d'un même schéma 
+    (des rangées de trois cellules) : il faut différencier les grid-items pour les styliser.<br>
+Ensuite on définit une ligne de départ et une ligne d'arrivée pour les colonnes et une rangée.<br>
+Explications<br>
+grid-column indique la ligne de départ et la ligne d'arrivée, c'est le raccourci de grid-column-start et grid-column-end.<br>
+grid-row est le raccourci de grid-row-start et de grid-row-end (par défaut si on n'indique qu'une valeur, l'algorithme prend le numéro de ligne).<br>
+Par exemple dans ce code, la classe .trois définit une cellule qui se trouve sur la première rangée entre les lignes 3 et 4, la classe .quatre une cellule qui, 
+dans le sens horizontal, commence ligne 1 et finit ligne 3, et dans le sens vertical va de la ligne 2 à la ligne 4.</p>
+
+<div id="wrapper" class="grid-container5">
+    <section class="grid-item exemple-un">PREMIER</section>
+    <section class="grid-item exemple-deux">DEUXIEME</section>
+    <section class="grid-item exemple-trois">TROISIEME</section>
+    <section class="grid-item exemple-quatre">QUATRIEME</section>
+    <section class="grid-item exemple-cinq">CINQUIEME</section>
+    <section class="grid-item exemple-six">SIEXIEME</section>
+</div>
+
+<p>Plutôt que d'indiquer les lignes de début et de fin pour définir nos cellules, on peut dire sur combien de rangées ou de colonnes notre élément déborde.
+    Il est donc facile de reorganiser les elements avec ceci car on nʼindique pas le numero de la ligne mais sur combien de rangée ou colonnes elle sʼétend. 
+    C'est-à-dire que notre élément .exemple-quatre peut aussi être écrit comme ceci : 
+<pre>.exemple-quatre {
+    grid-column : 1 / span2;
+    grid-row : 2 / span 2;
+}
+ATTENTION DE NE PAS LES FAIRE SE CHEVAUCHER QUAND ON REORGANISE LES CELLULES
+</pre>
+    </p>
+
+<p>Il existe un raccourci pour declarer les zones dʼun seul tenant : <br>
+Explications<br>
+Les deux premiers chiffres correspondent aux lignes de début (rangée puis colonne) et les deux autres aux lignes de fin (rangée puis colonne). On écrit comme suit :<br>
+grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end;<br>
+C'est un peu contre-intuitif car on a l'habitude du sens des aiguilles d'une montre des raccourcis de padding et margin.</p>
+<div id="wrapper" class="grid-container5">
+    <section class="grid-item exemple-1">PREMIER</section>
+    <section class="grid-item exemple-2">DEUXIEME</section>
+    <section class="grid-item exemple-3">TROISIEME</section>
+    <section class="grid-item exemple-4">QUATRIEME</section>
+    <section class="grid-item exemple-5">CINQUIEME</section>
+    <section class="grid-item exemple-6">SIEXIEME</section>
+</div>
+
+<h3> Fonctionnement des zones par nom </h3>
+
+<p>Il faut declarer le nom de chacun des grid item dans grid area puis dans grid container il faut faire un diagramme de la disposition des grid item<br>
+voir le css<br>
+si on remplace un nom de zone par un point on obtient une case vide <br>
+Il faut faire attention à avoir un nombre de rangées et de colonnes cohérent, afin d'éviter les mauvaises surprises.</p>
+
+<div id="wrapper" class="grid-container6">
+    <section class="grid-item exemple-11">PREMIER</section>
+    <section class="grid-item exemple-22">DEUXIEME</section>
+    <section class="grid-item exemple-33">TROISIEME</section>
+    <section class="grid-item exemple-44">QUATRIEME</section>
+    <section class="grid-item exemple-55">CINQUIEME</section>
+    <section class="grid-item exemple-66">SIEXIEME</section>
+</div>
+
+<h2> GRILLES IMPLICITES ET EXPLICITES </h2>
+
+<h3>Grille implicite</h3>
+
+<p>La declaration des rangées nʼest pas forcement necessaire car celles ci se creees automatiquement tant quʼil y a du contenu. En verité il existe une grille implicite, 
+    grille virtuelle calculée automatiquement qui contient la grille explicite declarée + grille implicite, par exemple : </p>
+
+
+<div id="wrapper" class="grid-container7">
+    <section class="grid-item ex1">PREMIER</section>
+    <section class="grid-item ex2">DEUXIEME</section>
+    <section class="grid-item ex3">TROISIEME</section>
+    <section class="grid-item ex4">QUATRIEME</section>
+    <section class="grid-item ex5">CINQUIEME</section>
+    <section class="grid-item ex6">SIEXIEME</section>
+</div>
+
+
+<p>Ici le grid item siexieme est placé en dehors de la grille declarée (explicite) meme si on croit quʼil ne lʼest pas. Vu que nous ne donnons aucune infos pour la grille
+    implicite, le grid item 6 nʼest pas tres harmonisé avec le reste cʼest pourquoi on rajoute au css les arguments <b>Grid-auto-columns et grid-auto-rows</b> Pour
+ces elements générés automatiquement en dehors de la grille explicite </p>
+
+<p>Si on ajoute 6 autres items on obtient : Ils se placent automatiquement comme ceci sans avoir modifié le css car ils ne sont pas explicitement positionnés<br>
+ils se placent sur les cellules libres de la grilles implicite en remplissant les rangées.</p>
+
+
+<div id="wrapper" class="grid-container7">
+    <section class="grid-item ex1">PREMIER</section>
+    <section class="grid-item ex2">DEUXIEME</section>
+    <section class="grid-item ex3">TROISIEME</section>
+    <section class="grid-item ex4">QUATRIEME</section>
+    <section class="grid-item ex5">CINQUIEME</section>
+    <section class="grid-item ex6">SIEXIEME</section>
+    <section class="grid-item ex7">SEPTIEME</section>
+    <section class="grid-item ex8">HUITIEME</section>
+    <section class="grid-item ex9">NEUVIEME</section>
+    <section class="grid-item ex10">DIXIEME</section>
+    <section class="grid-item ex11">ONZIEME</section>
+    <section class="grid-item ex12">DOUZIEME</section>
+</div>
+
+<h3>Agencement de la grille implicite</h3>
+
+<p>Nous avons vu que les 6 grid items rajoutés se placent automatiquement dans la grille implicite mais on peut modifier cela avec <b>grid-auto-flow </b><br>
+La grille implicite a ceci d'intéressant qu'on peut quasiment se passer de déclarer la grille si l'on déclare uniquement 
+la manière qu'ont les grid-items de se placer automatiquement <br>
+ATTENTION AU DEBORDEMENT : pour y remedier on met minmax qui permet de retablir lʼharmonie dans les cellules qui prennent la hauteur du contenu</p>
+
+<div id="wrapper" class="grid-container8">
+    <section class="grid-item ex1">PREMIER</section>
+    <section class="grid-item ex2">DEUXIEME</section>
+    <section class="grid-item ex3">TROISIEME</section>
+    <section class="grid-item ex4">QUATRIEME</section>
+    <section class="grid-item ex5">CINQUIEME</section>
+    <section class="grid-item ex6">SIEXIEME</section>
+    <section class="grid-item ex7">SEPTIEME</section>
+    <section class="grid-item ex8">HUITIEME</section>
+    <section class="grid-item ex9">NEUVIEME</section>
+    <section class="grid-item ex10">DIXIEME</section>
+    <section class="grid-item ex11">ONZIEME</section>
+    <section class="grid-item ex12">DOUZIEME</section>
+</div>
+<br><br><br>
+<div id="wrapper" class="grid-container8">
+    <section class="grid-item ex1">PREMIER</section>
+    <section class="grid-item ex2">DEUXIEME</section>
+    <section class="grid-item ex3">TROISIEME</section>
+    <section class="grid-item ex4">QUATRIEME</section>
+    <section class="grid-item ex5">CINQUIEME </section>
+    <section class="grid-item ex6">SIEXIEME</section>
+    <section class="grid-item ex7">SEPTIEME</section>
+    <section class="grid-item ex8">HUITIEME</section>
+    <section class="grid-item ex9">NEUVIEME</section>
+    <section class="grid-item ex10">Nous avons vu que les 6 grid items rajoutés se placent automatiquement dans la grille implicite mais on peut modifier cela avec <b>grid-auto-flow </b><br>
+La grille implicite a ceci d'intéressant qu'on peut quasiment se passer de déclarer la grille si l'on déclare uniquement </section>
+    <section class="grid-item ex11">ONZIEME</section>
+    <section class="grid-item ex12">DOUZIEME</section>
+</div>
+
+<h2>Grilles Responsives</h2>
+
+<h3>Creation</h3>
+
+<p>Le fait d'avoir une grille responsive est grandement simplifié par le système de grille CSS puisqu'on peut modifier très facilement l'agencement, en particulier quand on travaille 
+    avec des zones. par exemple : </p>
+
+
+<div id="wrapper" class="grid-container9">
+    <section class="grid-item ex11">PREMIER</section>
+    <section class="grid-item ex22">DEUXIEME</section>
+    <section class="grid-item ex33">TROISIEME</section>
+    <section class="grid-item ex44">QUATRIEME</section>
+    <section class="grid-item ex55">CINQUIEME</section>
+    <section class="grid-item ex66">SIEXIEME</section>
+</div>
+
+
+<p>Le rendu est different des lors quʼon est en dessous de 401 px la grille sempille et au dessus la disposition est differente | au dela de 945 px on a mit 
+    un agencement plus complexe 
+</p>
+
+
+<h2> Alignement et unités</h2>
+
+<h3>Alignement depuis grid-container</h3>
+
+<p>
+    Le modèle d'alignement des grilles CSS fonctionne de la même manière que flexbox.<br>
+    Sur le grid-container on retrouve : justify-content, align-items, align-content. Et une nouvelle règle : justify-items.<br>
+    possible sur le grid item avec justify-self: stretch; et align-self: stretch;
+</p>
+
+
+<div id="wrapper" class="grid-container10">
+    <section class="grid-item ex11">PREMIER</section>
+    <section class="grid-item ex22">DEUXIEME</section>
+    <section class="grid-item ex33">TROISIEME</section>
+    <section class="grid-item ex44">QUATRIEME</section>
+    <section class="grid-item ex55">CINQUIEME</section>
+    <section class="grid-item ex66">SIEXIEME</section>
+</div>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

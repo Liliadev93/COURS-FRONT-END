@@ -1,0 +1,21 @@
+{
+    "multiCommand.commands": [
+    {
+      "command": "multiCommand.moveToEndOfLine",
+      "sequence": [
+        "editor.action.clipboardCutAction",
+        "cursorEnd",
+        "editor.action.clipboardPasteAction"
+      ]
+    },
+    {
+      "command": "multiCommand.moveToStartOfLine",
+      "sequence": [
+        "editor.action.clipboardCutAction",
+        "cursorHome",
+        "editor.action.clipboardPasteAction"
+      ]
+    }
+  ]
+  
+}

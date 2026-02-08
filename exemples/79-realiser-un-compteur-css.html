@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>realiser compteur en css</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+body {
+    counter-reset: compteurArticle;
+}
+article::before {
+    counter-increment: compteurArticle;
+    content: counter(compteurArticle) ". ";
+}
+
+
+body{
+    counter-reset: compteurItem;
+}
+h1 {
+    counter-reset: compteurSousItem;
+}
+
+h1::before  {
+    counter-increment: compteurItem;
+    content: "Chapitre "counter(compteurItem) " : "; 
+}
+h2::before {
+    counter-increment: compteurSousItem;
+    content: counter(compteurItem) "." counter(compteurSousItem, decimal-leading-zero) " "; 
+    /*si on veut a   la place des 1.1 plutot 1.01 1.02 1.03 : , decimal-leading-zero on rajoute une virgule apres le compteurSousitem
+    , lower-latin pour 1.a 1.b 1.c ou upper latin 1.A 1.B 1.C
+    , decimal par defaut 
+    , lower-roman chiffre romain minuscule et upper-roman grand chiffre romain
+    , lower-greek*/
+}
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+<article>Article A</article>
+<article>Article B</article>
+<article>Article C</article>
+  
+
+<h1>Item A</h1>
+<h2>sous-item a</h2>
+<h2>sous-item b</h2>
+<h2>sous-item c</h2>
+<h1>Item B</h1>
+<h2>sous-item a</h2>
+<h2>sous-item b</h2>
+<h2>sous-item c</h2>
+
+
+</body>
+
+</html>

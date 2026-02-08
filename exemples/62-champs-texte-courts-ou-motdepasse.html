@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>champs de texte court</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <form action="http://localhost?traitement1.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant1" value="identifiant">
+        <br>
+        Mot de passe : <input type="password" name="mdp" id="mdp1">
+        <br>
+        <input type="submit" value="Connexion">
+    </form>
+  
+  <p>evidement pour un formulaire ou il y a des logs avec mdp il faut mettre method post sinon le mdp est visible dans url <br>
+    lʼid me permet de cibler precisement lʼinput pour effectuer des modif par exemple avec javascript ou style | il doit etre uniquement <br>
+    value permet de donner une valeur au submit exemple connexion au lieu de envoyer par defaut | <br>
+    pareil si on met value dans input text ca mettra une valeur dans le champs
+    texte aide = mais si on veut mettre une aide et non pas une valeur par defaut on met placeholder<br>
+    ne pas oublier de changer lʼaction quand on a plusieurs formulaires et id <br>
+  </p>
+<br>
+<br>
+  <form action="http://localhost?traitement2.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant2" placeholder="identifiant">
+        <br>
+        Mot de passe : <input type="password" name="mdp" id="mdp2" placeholder="saisissez mdp sur 8 caracteres">
+        <br>
+        <input type="submit" value="Connexion">
+    </form>
+  <br>
+  <br>
+  <p>maxlenght permet de definir le nombre max de caractere saisie a lʼinterieur de mon element<br>
+size permet de definie la largeur du champs en caractere | mais mieux dʼutiliser les style notamment width <br>
+autofocus permet au chargement de la page de mettre directement le curseur sur lʼinput quʼon veut <br>
+</p>
+
+    
+    <form action="http://localhost?traitement3.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant3" size="50" autofocus>
+        <br>
+        Mot de passe : <input type="password" name="mdp" id="mdp3" maxlength="8"  >
+        <br>
+        <input type="submit" value="Connexion">
+    </form>
+    <br>
+    <br>
+
+    <p> 
+disabled empeche le champs de saisie, le desactive<br>
+readonly le champs est accessible mais ne peut pas etre rempli
+autocomplete off permet de ne pas afficher les suggestions dʼhistorique des saisies | utile pour la saisie de mot de passe |on peut le mettre direct au niveau de la balise form
+    </p>  
+
+
+    <form action="http://localhost?traitement1.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant4">
+        <br>
+        Identifiant : <input type="text" name="identifiant" id="identifiant5" disabled>
+        <br>
+        Identifiant : <input type="text" name="identifiant" id="identifiant6" readonly>
+        <br>
+        Mot de passe : <input type="password" name="mdp" id="mdp4" autocomplete="off">
+        <br>
+        <input type="submit" value="Connexion">
+    </form>
+
+<br>
+<br>
+<p>pour rendre obligatoire les champs : required<br>
+    novalidate empeche la validation native au niveau du navigateur cʼest a dite que meme si je met required sur mes input si je met novalidate le formulaire va etre envoyé quand meme
+    <br> pas tres conseillé mieux de faire en javascript 
+</p>
+<form action="http://localhost?traitement1.php" method="get" target="_self" novalidate>
+        Identifiant : <input type="text" name="identifiant" id="identifiant7" required>
+        <br>
+        Mot de passe : <input type="password" name="mdp" id="mdp5" required>
+        <br>
+        <input type="submit" value="Connexion">
+    </form>
+  
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atelier page acceuil site web</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+body{
+    margin: 0;
+    padding: 0;
+}
+a:link, a:visited, a:focus, a:hover, a:active {
+    color: rgba(140,152,161,1);
+}
+a:hover {
+    text-decoration: underline;
+}
+
+body > header, body > footer {
+    background-color: rgba(76,125,104,1);
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 120px;
+    color: rgba(236,239,238,1);
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body > header {
+    top:0;
+}
+    
+body > footer {
+    bottom:0;
+}
+body > header nav{
+    width: 100%;
+}
+body > header nav ul{
+    list-style: none;
+    text-align: right;
+}
+body > header nav ul li{
+    display: inline;
+    margin-right: 5px;
+}
+body > header h1{
+    margin: 0;
+    font-size: 2.5em;
+    font-family: cursive;
+}
+body > header {
+    background-image: url(../img/Animal_singe_300x300.jpg);
+    background-repeat: no-repeat;
+    background-position: 50px center;
+    background-size: 100px auto;
+}  
+
+aside.menu, aside.contact, main {
+    float: left;
+    margin-top: 120px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+aside.menu {
+    width: 15%;
+}
+
+aside.contact {
+    width: 25%;
+}
+
+aside.menu nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+aside.menu nav ul li{
+    font-family: cursive;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border: rgba(76,125,104,1) solid 3px;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgba(236,239,238,1);
+    color: rgba(76,125,104,1);
+}
+aside.menu nav ul li:hover {
+    color: rgba(236,239,238,1);
+    background-color: rgba(76,125,104,1);
+    cursor: pointer;
+}
+
+main {
+    width: 60%;
+    background-image: url(../img/Fond_antiquewhite_fleur.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: calc(100vh - 240px); /*240 = height footer height header*/
+    overflow-y: scroll;
+}
+section.destinations, section.articles {
+    margin-bottom: 30px;
+}
+section.destinations h2, section.articles h2, aside.contact h2 {
+    border-bottom: 2px solid rgba(76,125,104,1);
+}
+section.destinations article, section.articles article {
+    background-color: rgba(236,239,238,1);
+    border: 2px solid rgba(76,125,104,1);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+.carte {
+    width: 300px;
+    background-color: rgba(236,239,238,1);
+    border: 2px solid rgba(76,125,104,1);
+    border-radius: 5px;
+    padding: 20px;
+    position: relative;
+}
+.nom {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 140px;
+}
+.emploi {
+    font-style: italic;
+    margin-left: 140px;
+}
+.infos {
+    margin-top: 20px;
+}
+.imgProfil {
+    width: 75px;
+    height: 75px;
+    position: absolute;
+    top: 5px;
+    left: 20px;
+    border-radius: 50%;
+}
+
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+        
+        <h1>Voyage nature</h1>
+        <nav>
+            <ul>
+                <li><a href="#"><img src="../img/Drapeau_Belgique_30x16.png"></a></li>
+                <li><a href="#"><img src="../img/Drapeau_France_30x16.png"></a></li>
+                <li><a href="#"><img src="../img/Drapeau_Irlande_30x16.png"></a></li>
+            </ul>
+        </nav>   
+    </header>
+
+    
+        <aside class="menu">
+            <nav>
+                <ul>
+                    <li>Acceuil</li>
+                    <li>Destinations</li>
+                    <li>Articles</li>
+                    <li>Contacts</li>
+                </ul>
+            </nav>
+        </aside>
+
+
+        <main> 
+            <section class="destinations">
+                <h2>Destinations populaires</h2>
+                <article>
+                    <h3>Evasion sauvage</h3>
+                    <p>Plongez au cœur des paysages préservés et découvrez les merveilles de la nature.</p>
+                </article>
+                <article>
+                    <h3>Aventure en terre inconnue</h3>
+                    <p>Suivez les sentiers moins empruntés et explorez les secrets cachés de la faune et de la flore.</p>
+                </article>
+                <article>
+                    <h3>Retour aux sources</h3>
+                    <p>Redécouvrez la sérénité en vous immergeant dans les beautés naturelles du monde.</p>
+                </article>
+                <article>
+                    <h3>Trekking et contemplation</h3>
+                    <p>Embarquez pour des randonnées mémorables et des moments de méditation face à la grandeur de la nature.</p>
+                </article>
+            </section>
+            <section class="articles">
+                <h2>Articles récents</h2>
+                <article>
+                    <h3>Conseils pour voyager léger</h3>
+                    <p> Découvrez nos astuces pour emballer efficacement.</p>
+                </article>
+                <article>
+                    <h3>Optimisez votre valise</h3>
+                    <p>Apprenez à sélectionner l'essentiel pour des voyages sans encombre.</p>
+                </article>
+                <article>
+                    <h3>Voyagez malin, voyagez léger</h3>
+                    <p>Nos meilleures techniques pour alléger votre bagage et faciliter vos déplacements.</p>
+                </article>
+            </section>
+        </main>
+
+
+        <aside class="contact">
+            <h2>Contact</h2>
+            <div class="carte">
+                <img class="imgProfil" src="../img/Icone_profil1_470x470.jpg">
+                <div class="nom">Jane Doe</div>
+                <div class="emploi">Agente de réservation</div>
+                <div class="infos">
+                    <p>Email : <a href="mailto:jane@voyage.fr">jane@voyage.fr</a></p>
+                    <p>Telephone: (123)00000000000</p>
+                </div>
+            </div>
+            <br>
+            <div class="carte">
+                <img class="imgProfil" src="../img/Icone_profil2_470x470.jpg">
+                <div class="nom">John Doe</div>
+                <div class="emploi">Guide tourristique local</div>
+                <div class="infos">
+                    <p>Email : <a href="mailto:john@voyage.fr">john@voyage.fr</a></p>
+                    <p>Telephone: (123)0001111111000</p>
+                </div>
+            </div>
+        </aside>
+            
+
+    
+
+    <footer>
+        <p>&copy; 2025 Voyage nature</p>
+        <address>Adresse de contact : <a href="mailto:contact@voyagenature.com">contact@voyagenature.com</a></address>
+
+    </footer>
+
+  
+
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr" id="acceuil"> <!--pour retourner a lacceuil tout au debut meme sans marge-->
+
+<head>
+    <meta charset="UTF-8">
+    <title>Positionnement fixe</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+/*positionnement fixe va me permettre de positionner mon element par rapport a la fenetre de mon navigateur*/
+
+.div1 {
+    background-color: yellow;
+}
+.div2 {
+    background-color: aqua;
+}
+.div3 {
+    background-color: red;
+}
+
+
+.div2 {
+    position: fixed; /*mon element nʼest plus dans le flux normal comme pour position absolute | element se fixe par rapport a mon ecran meme si jʼai un ascenseur*/
+    z-index: -1;
+    left:50px;
+    right: 50px;
+    top:50px;
+}
+/*p {
+     height: 1500px; 
+}*/
+
+/*_______*/
+
+.exemple {
+    width: 100%;
+}
+.nav {
+    width: 20%;
+    background-color: aqua; 
+    position: fixed;
+    
+}
+.contenu {
+    width: 100px;
+    background-color: cadetblue;
+    margin: 25%;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+  <div class="div1">Div 1 Lorem ipsum dolor sit amet</div>
+  <div class="div2">Div 2 Lorem ipsum dolor sit amet</div>
+  <div class="div3">Div 3 Lorem ipsum dolor sit amet</div>
+  
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore <span>eum possimus tenetur quia</span> excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+  </p>
+  
+  <div class="exemple">
+    <div class="nav">
+        <ul>
+            <li><a href="#acceuil">Acceuil</a></li>
+            <li><a href="#menu1">Menu 1</a></li>
+            <li><a href="#menu2">Menu 2</a></li>
+            <li><a href="#menu3">Menu 3</a></li>
+            <li><a href="#menu4">Menu 4</a></li>
+            
+        </ul>
+    </div>
+    <div class="contenu">
+        <div id="menu1">
+        MENU 1 = Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+        </div>
+        <div id="menu2">
+        MENU 2 = Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+        </div>
+        <div id="menu3">
+        MENU 3 = Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+        </div>
+        <div id="menu4">
+        MENU4 = Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+        </div>
+    </div>
+
+  </div>
+  
+
+</body>
+
+</html>

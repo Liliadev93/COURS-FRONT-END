@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Saisir une info spécifique</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  tel est surtout semantique : on indique que le champ est destiné aux numéro de telephones | declenche un clavier numérique sur telephone ou tablette<br>
+  pattern sert a garantir la validation de mon format de numéro de tel de mon input type tel 
+  multiple pour email : plusieurs adresses email separé par une virgule
+  champ caché : interet : faire passer des infos sans les faires apparaitre sur mon formulaire, un numéro de session , dʼutilisateur ....
+  pour input file : accept : pour spécifier le type de fichier accepté (application/msword ou image/*)
+  <br><br>
+<form action="#" method="get" autocomplete="off">
+    <label for="tel">Numéro de tel</label>
+    <input type="tel" id="tel" name="tel" pattern="0[0-9]-[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-[0-9][0-9]">
+    <br><br>
+    <label for="url">Url :</label>
+    <input type="url" id="url" name="url" placeholder="http://www.test.fr ou https://www.test.fr" size="50">
+    <br><br>
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" placeholder="azerty@azerty.fr" multiple>
+    <br><br>
+    <label for="cache">champ caché</label>
+    <input type="hidden" id="cache" name="cache" value="12345">
+    <br><br>
+    <label for="fichier">Fichier</label>
+    <input type="file" id="fichier" name="fichier"><br>
+    <input type="file" id="fichier2" name="fichier2" multiple><br>
+    <input type="file" id="fichier2" name="fichier2" accept="application/pdf">
+    <br><br>
+    <label for="couleur">Couleur</label>
+    <input type="color" id="couleur" name="couleur" value="#7c2727">
+    <br><br>
+    <button type="submit">Envoyer</button>
+</form>
+  
+
+</body>
+
+</html>

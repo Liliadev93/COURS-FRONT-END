@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>audio et video</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+      audio{
+        margin-top:50px;
+      }
+
+      video{
+        background-color: red;
+      }
+    </style>
+
+</head>
+
+
+
+<body>
+  
+  <h1> differents formats audios pour le web </h1>
+
+  compatible avec la pluspart des nav web 
+
+  MP3 |.mp3 |MPEG Audio Layer-3 |Utilisé pour la diffusion de musique sur le web| perte de qulité audio| taille petit |brevets oui | compression oui <br>
+  OGG| .ogg| Ogg Vorbis| Très utilisé dans le monde du logiciel libre, notm sur linux| bonne qualité| taille grand | brevet non| compression oui + efficace que MP3 <br>
+  WAV | .wav| Waveform Audio File Format | La meilleure qualité mais très volumineux | qualité élevée | taille tres grand | brevet non sauf certains codecs | compression non <br>
+  
+
+  <h2>la balise audio</h2>
+
+  <audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls>
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--attribut type va aider le nav a savoir quel type mime utiliser, quel codec
+controls a ne pas oublier-->
+<br> <!--br obligé car audio est en display in line-->
+<audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls controlslist="nodownload">
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--par defaut controlslist="default" ; on peut mettre "nodownload" -->
+<br>
+<audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls loop>
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--loop fichier lu en boucle-->
+<br>
+<audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls preload="auto">
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--preload préchargement de mon fichier par defaut "auto" prélecture complete de mon fichier audio , interessant pour les petits fichiers audio  -->
+<br>
+<audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls preload="none">
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--aucun prechargement-->
+<br>
+<audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls autoplay volume="0">
+    Votre navigateur ne prends pas en charge la balise &lt; audio &gt;
+  </audio>
+<!--attention autoplay et volume ne marche pas sur tous les nav , car ils ont restreint lʼacces pour eviter deranger utilisateur ou gaspiller bande passante. il sert a lire automatiquement le son quand on charge la page
+volume valeur entre 0 et 1 -->
+
+<h2>Inclure plusieurs sources audio </h2>
+
+balise audio ne peut pas lire tous les type de fichiers audio qui existent 
+
+<figure>
+  <figcaption>MP3</figcaption>
+  <audio src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls></audio>
+</figure>
+
+<figure>
+  <figcaption>OGG</figcaption>
+  <audio src="../music/Musique_bass_guitar.ogg" type="audio/ogg" controls></audio> <!--attention type mime different de mp3-->
+</figure>
+
+<figure>
+  <figcaption>WAV</figcaption>
+  <audio src="../music/Musique_bass_guitar.wav" type="audio/wav" controls></audio> 
+</figure>
+--------------------------<br>
+si le nev peut pas lire un des formats il aura au moins 1 des 3 qui marche avec balise source dans audio 
+<figure>
+  <figcaption>MP3 avec Source</figcaption>
+  <audio controls>
+    <source src="../music/Musique_bass_guitar.mp3" type="audio/mpeg"/>
+  </audio> 
+</figure>
+
+<figure>
+  <figcaption>MP3 multisource</figcaption>
+  <audio controls>
+    <source src="../music/Musique_bass_guitar.mp3" type="audio/mpeg"/>
+    <source src="../music/Musique_bass_guitar.ogg" type="audio/ogg"/>
+    <source src="../music/Musique_bass_guitar.wav" type="audio/wav"/>
+  </audio> 
+</figure>
+ 
+<h1> differents formats vidéos pour le web </h1>
+
+MP4 | .mp4 | MPEG-4 | Largement utilisé pour diffusion video sur web, très populaire | qualité elevée | taille petite | brevet oui | compression bonne <br>
+OVG | .ovg | Ogg Vidéo| Très utilisé dans le monde Open source et logiciel libre | qualité moins bonne | taille plus grande | brevets non | compression moins efficace <br> 
+WebM | .webm | Web Vp8-Vp9 | Meilleur rapport qualité/taille, pris en charge par de nbrx nav | Qualité élevée | taille plus petite | brevet non | compression meilleure<br>
+
+
+<h2>la balise vidéo</h2>
+
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" height="50px">   <!-- si width et height il gardera la taille de la valeur la plus petite et se mettra au centre de la valeur la plus grande -->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls>  
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls controlslist="nodownload">  <!--par defaut controlslist est a "default", sinon on peut "nodownload", "nofullscreen", on peut mettre aussi les deux avec un espace entre -->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls title="une belle vidéo">  
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls title="une belle vidéo" loop>  
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls title="une belle vidéo" poster="../img/PNG_transparency_demonstration_1.png">   <!--poster permet de mettre une image avant que la vidéo ne soit lancée-->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls title="une belle vidéo" preload="auto">  <!--par defaut "auto" sinon "none" = pour gagner en bande passante pour pas que ca charge des elements inutile-->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls muted>  <!--pour couper le son video au depart-->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+<br>
+<br>
+<video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls muted autoplay>  <!--pour play la video des le chargement de la page, attention elle se lancera uniquement si elle est muted sur certain nav-->
+  Votre navigateur ne prend pas en charge la balise vidéo
+</video>
+
+<h2>Inclure plusieurs sources vidéo </h2>
+
+  <figure>
+    <figcaption>mp4</figcaption>
+    <video src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px" controls></video>
+  </figure>
+
+   <figure>
+    <figcaption>ogv</figcaption>
+    <video src="../videos/Video_piston_or_1920x1080.ogv" type="video/ogg" width="300px" controls></video>
+  </figure>
+
+   <figure>
+    <figcaption>webM</figcaption>
+    <video src="../videos/Video_piston_or_1920x1080.webm" type="video/webM" width="300px" controls></video>
+  </figure>
+
+
+ <figure>
+    <figcaption>mp4 avec balise SOURCE multisource</figcaption>
+    <video width="300px" controls>
+      <source src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4"> 
+      <source src="../videos/Video_piston_or_1920x1080.ogv" type="video/ogg"> 
+      <source src="../videos/Video_piston_or_1920x1080.webm" type="video/webm"> 
+    </video>
+  </figure>
+
+</body>
+
+</html>

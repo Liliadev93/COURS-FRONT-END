@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Les pseudos elements</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+article::first-line {
+    font-size: 1.2em;
+    font-style: italic ;
+    color: blue;
+}
+article::first-letter {
+    font-weight: bold;
+    color: red;
+    font-size: 4em;
+    float: left;
+    font-style: italic;
+    padding-left: 3px ;
+    padding-right: 8px;
+}
+
+p::selection {
+    text-shadow: 1px 1px 2px black;
+}
+
+input[type="text"]::placeholder, textarea::placeholder {
+    color: black;
+    text-shadow: 1px 1px 2px black;
+}
+
+li::marker {
+    color: rgb(252, 46, 46);
+    text-shadow: 3px 3px 2px black; /*text shadow ca marche que sur chrome pour les li*/    
+}
+
+input[type=file]::file-selector-button {
+    border: 5px groove orange;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+    <p>
+        permettent de styliser une partie spécifique dʼun element html, contrairement aux pseudos classes qui vont permettrent de cibler 1 composant par rapport a un etat ou une position dans une page
+         , les pseudo elements permettent de modif la mise en forme dʼune partie de mon element
+         <br><br>synthaxe::nom-pseudoelement
+    </p>
+  <br><br><br>
+    <p> ::first line et ::first letter pour cibler la 1er ligne ou la 1ere lettre </p>
+    <article>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, reprehenderit maxime culpa numquam nostrum 
+        illo quibusdam corporis cum cumque ipsam delectus. Omnis exercitationem laudantium dolor autem id dicta aspernatur facilis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, reprehenderit maxime culpa numquam nostrum 
+        illo quibusdam corporis cum cumque ipsam delectus. Omnis exercitationem laudantium dolor autem id dicta aspernatur facilis.
+    </article>
+    <br><br><br>
+
+    <p> ::selection pseudo element : cibler le texte selectionner par lʼutilisateur a lʼinterieur dʼune page | mais elle est limitée au background color, color, text decoration et tex shadow </p>
+
+<p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, reprehenderit maxime culpa numquam nostrum 
+        illo quibusdam corporis cum cumque ipsam delectus. Omnis exercitationem laudantium dolor autem id dicta aspernatur facilis.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam, reprehenderit maxime culpa numquam nostrum 
+        illo quibusdam corporis cum cumque ipsam delectus. Omnis exercitationem laudantium dolor autem id dicta aspernatur facilis.
+</p>
+
+
+<br><br><br>
+
+<input type="text" size="50" placeholder="texte dans mon input"><br>
+<textarea placeholder="texte area" cols="50" rows="5"></textarea><br>
+
+ <br><br><br>
+
+    <p> ::marker pseudo element : pour styliser les markeur des listes dans ul ou ol</p>
+
+    <ol>
+        <li>option a </li>
+        <li>option b </li>
+        <li>option c </li>
+        <li>option d</li>
+    </ol>
+   
+    <ul>
+        <li>option a </li>
+        <li>option b </li>
+        <li>option c </li>
+        <li>option d</li>
+    </ul>
+<br>
+<input type="file">
+
+
+
+
+
+
+
+</body>
+
+</html>

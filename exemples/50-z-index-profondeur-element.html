@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>La profondeur dʼun element avec z-index</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+div {
+    width: 300px;
+    height: 200px;
+}
+.div1 {
+    background-color: yellow;
+}
+.div2 {
+    background-color: aqua;
+}
+.div3 {
+    background-color: red;
+}
+
+div {
+    position:absolute; /*quand on met ca on a plus que la div 3 qui apparait les autres sont en dessous empilées*/
+}
+
+.div1 {
+    top: 100px;
+    left: 100px;
+}
+
+.div2 {
+    top: 50px;
+    left: 50px;
+}
+
+/*.div1 {  par defaut le z index est pareil que la position juste avant
+    z-index: 1;
+}
+.div2 {
+    z-index: 2;
+}
+.div3 {
+    z-index: 3;
+}*/
+
+/* z-index permet de gerer lʼordre dʼempilement des element qui sortent du flux normal | + le nombre entier est elevé + la position sera devant , 1 etant derriere*/
+
+.div1 {  
+    z-index: 3;
+}
+.div2 {
+    z-index: 1;
+}
+.div3 {
+    z-index: 2;
+} 
+
+/*et si on veut faire passer la div 2 qui est tout derriere maintenant en premier plan on peut faire : */
+.div2 {
+    z-index: 4;  
+}
+/*la 1 en premier*/ 
+.div1 {
+    z-index: 5;
+}
+
+.container{
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    top: 400px;
+     border: 15px groove burlywood; 
+}
+img {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+
+}
+.legende {
+    z-index: 10;
+    background-color: burlywood;
+    width:200px; 
+    height: 170px;
+    padding: 10px;
+    border-radius: 20px;
+    position: absolute;
+    bottom : 20px;
+    right: 0px; 
+    font-family: cursive; 
+    color: rgb(19, 71, 73);
+}
+img:hover {
+    z-index: 11;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+  <div class="div1">Div 1 Lorem ipsum dolor sit amet</div>
+  <div class="div2">Div 2 Lorem ipsum dolor sit amet</div>
+  <div class="div3">Div 3 Lorem ipsum dolor sit amet</div>
+  
+
+  <div class="container">
+        <img src="../img/Animal_elephant_300x300(1).jpg">
+        <div class="legende">
+            qui se cache entre les jambes de sa mere ?
+            <br><br>
+            Survoler pour afficher la réponse
+        </div>
+  </div>
+
+</body>
+
+</html>

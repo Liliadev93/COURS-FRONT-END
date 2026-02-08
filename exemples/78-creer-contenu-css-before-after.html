@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>creer du contenu css avec ::before ::after</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+p::before {
+    content: "Avant le texte : "; 
+}
+p::after {
+    content: "Apres le texte. "; 
+}
+h1::before, h1::after {
+  content: "***";
+  color: gold;
+  padding: 5px;
+}
+cite::before {
+  content: open-quote; /*guillemet ouvrant et fermant*/
+}
+cite::after {
+  content: close-quote;
+}
+
+blockquote::after { /*pour rajouter la source de la  citation qui se situe dans lʼattribut de blockquote*/
+  content: "Source : " attr(cite);
+  font-style: italic;
+  font-size: 0.8em;
+}
+
+span::after {
+  content: "\AMon texte à la ligne : " attr(texte); /*meme si cet attribut nʼexiste pas en html , on peut quand meme aller le chercher avec attr et ::after */
+  white-space: pre; /*le symbole retour a la ligne \A + white-space pre permette de mettre le texte et lʼattribut imaginbaire a la ligne*/
+}
+
+a::before {
+  content: url(../img/Drapeau_France_30x16.png);
+  padding-right: 5px;
+}
+
+div.container {
+  width: 300px;
+  border: 1px  solid red ;
+  white-space: nowrap; /*avec ca le contenu est venu deborder de la div container */
+  overflow: hidden; /*je cache ce qui deborde avec celui la */
+  position: relative;
+}
+div.container::after {
+  content: "..."; 
+  position: absolute;
+  right: 0;
+  background-color: antiquewhite;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+    <h1>Lorem ipsum dolor sit</h1>
+    <cite>Lorem ipsum dolor sit amet consectetur adipisicing elit.</cite>
+    <blockquote cite="https://www.masource.fr">Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum dolor sit amet consectetur adipisicing elit.</blockquote>
+    <span texte="Texte à rajouter">Lorem ipsum dolor sit amet consectetur adipisicing elit</span> <br>
+    <a href="#"> Lorem ipsum dolor sit amet</a> <br><br>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    </div>
+</body>
+
+</html>

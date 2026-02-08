@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>les selecteurs dʼattributs</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+iframe {
+    border-color: brown;
+    border-width: 5px;
+}
+iframe[class] { /*je cible les iframe qui ont un attribut class*/
+    border-color: chartreuse;
+}
+iframe[class="if2"] { /*je cible les iframe qui ont un attribut class="if2"*/ /*attention pas dʼespace entre iframe.if2 |cibler directement l’<iframe> qui a la classe if3 et un attribut src particulier.*/
+    border-color: blue;
+}
+iframe.if3[src^="10"] { /*je cible les iframe class if 03 qui ont leur src qui commence par la valeur exemples"*/ /*pas dʼespace entre if3 et []*/
+    border-color: rgb(226, 17, 132);
+}
+
+/* Les éléments <iframe> dont src contient "effet" */
+iframe.if3[src*="effet"] {
+  border-color: coral;
+}
+
+/* Les éléments <iframe> dont src finit par ".com" */
+iframe.if3[src$=".com"] {
+  border-color: yellow;
+}
+
+/* Les éléments <iframe> dont l'attribut class contient le mot logo */
+/* comportement identique à iframe .logo */
+iframe[class~="logo"] {
+  border-color: blueviolet;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+  <h1>les selecteurs dʼattributs</h1>
+  
+  permettent de selectionner un element html en fonction de la presence ou non dʼun attribut particulier et aussi en fonction de la presence de lʼattribut ayant une valeur particuliere <br>
+
+  <iframe src="../Squelette.html"></iframe><br>
+  <iframe class="if1" src="../Squelette.html"></iframe><br>
+  <iframe class="if2" src="../Squelette.html"></iframe><br>
+  
+  <iframe class="if3" src="10-autres-attributs-balise-a.html"></iframe><br>
+
+  <iframe class="if3" src="11-mise-en-forme-texte.html"></iframe><br>
+
+  <iframe class="if3" src="12-effet-texte.html"></iframe><br>
+
+  <iframe class="if3" src="https://www.lipsum.com"></iframe><br>
+
+  <iframe class="logo" src="11-mise-en-forme-texte.html"></iframe><br>
+
+</body>
+
+</html>

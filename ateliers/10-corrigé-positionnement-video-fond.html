@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr" id="acceuil">
+
+<head>
+    <meta charset="UTF-8">
+    <title>corrigé positionnement video fond</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+body {
+    margin: 0;
+    padding: 0;
+}
+
+div.container {
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    font-size: 1.2em;
+    padding: 2em;
+    margin: 2em;
+}
+
+div.btn {
+    display: inline-block;
+    font-size: 1em;
+    text-align: center;
+    background-color: rgba(255,255,255,0.3);
+    margin: 10px;
+    padding: 15px;
+    min-width: 85px;
+}
+div.btn:hover {
+    background-color: rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+div.mesbtns {
+    text-align: center;
+}
+
+div.haut {
+    width: calc(100% - 4em);
+    box-sizing: border-box;
+    position: fixed;
+}
+div.haut:hover {
+    background-color: black;
+}
+div.gauche {
+    float: left;
+    width: 33%;
+}
+div.droit {
+    float:right;
+    width: 33%;
+}
+div.btnmenu{
+    width: 10%;
+}
+div.btnplayer{
+    width: 4%;
+}
+
+h1 {
+    border-bottom: 1px solid white;
+}
+a:link div, a:visited div, a:hover div, a:focus div, a:active div {
+    color: white;
+}
+
+div.marge {
+    margin-top: 200px;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    position: fixed;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+    </style>
+
+</head>
+
+<body>
+    <div class="container haut">
+        <div class="mesbtns">
+            <a href="#acceuil"><div class="btn btnmenu">ACCEUIL</div></a>
+            <a href="#titre1"><div class="btn btnmenu">TITRE1</div></a>
+            <a href="#titre2"><div class="btn btnmenu">TITRE2</div></a>
+            <a href="#titre3"><div class="btn btnmenu">TITRE3</div></a>
+            <a href="#titre4"><div class="btn btnmenu">TITRE4</div></a>
+        </div>
+    </div>
+
+    <div class="container gauche marge">
+        <h1 id="titre1">TITRE1</h1>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+        <h1 id="titre2">TITRE2</h1>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+        <h1 id="titre3">TITRE3</h1>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+        <h1 id="titre4">TITRE4</h1>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+    </div>
+
+    <div class="container droit marge">
+        <h1>PISTON OR</h1>
+        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. </p>
+        <div class="mesbtns">
+            <div class="btn btnplayer" onclick="document.getElementById('mavideo').play()">START</div>
+            <div class="btn btnplayer" onclick="document.getElementById('mavideo').pause()">PAUSE</div>
+        </div>
+        
+    </div>
+  
+    <video id="mavideo" autoplay muted loop>
+        <source src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4">
+        <source src="../videos/Video_piston_or_1920x1080.ogv" type="video/ogg">
+        <source src="../videos/Video_piston_or_1920x1080.webm" type="video/webm">
+        Votre navigateur ne prends pas en charge votre video
+    </video>
+
+</body>
+
+</html>

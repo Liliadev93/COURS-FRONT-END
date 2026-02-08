@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>les animaux sauvages</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+        .main {
+            border: 1px solid grey;
+            width: 450px; 
+            height: 400px;
+            margin: auto;
+            padding-left: 20px;
+            box-shadow: 7px 5px 5px rgba(2, 59, 25, 0.877) ;
+        }
+        h1 {
+            font-size: 1.5em;
+            font-family: cursive;
+        }
+        figure {
+            display: inline-block;
+            margin: 3px;
+            opacity: 0.7;
+            border: 1px solid rgba(83, 83, 83, 0);
+            vertical-align: top;
+        }
+
+        figure img {
+            width: 120px; height: 150px;
+            
+            
+            
+        }
+        figure:hover {
+            box-shadow: 5px 3px 5px rgba(19, 2, 112, 0.753);
+            border: 1px solid rgba(83, 83, 83, 1);
+            opacity: 1;
+            cursor: help;
+
+        }
+        figure figcaption {
+            
+            font-size: 0.8em;
+            width: 120px;
+            text-align: center;
+            visibility: hidden;
+            
+        }
+
+        figure:hover figcaption {
+            visibility: visible;
+            color: rgb(6, 71, 71);
+        }
+
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+<div class="main">  
+    <h1>Les animaux sauvages</h1>    
+
+        <figure>
+            <img src="../img/lion.jpg" alt="lion" title="lion">
+            <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+         </figure>
+         <figure>
+            <img src="../img/singe.jpg" alt="singe" title="singe">
+            <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </figcaption>
+         </figure>
+         <figure>
+            <img src="../img/African_Bush_Elephant.jpg" alt="elephant" title="elephant">
+            <figcaption>Lorem ipsum dolor sit amet consectetur adipisicing elit.</figcaption>
+        </figure>
+</div>  
+
+</body>
+
+</html>

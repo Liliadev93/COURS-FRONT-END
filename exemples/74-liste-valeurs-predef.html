@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Liste de valeur predefinies</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+  <form action="#" method="get">
+    <input type="text" list="liste1">
+    <datalist id="liste1"> <!--difference avec select cʼest que utilisateur va pouvoir selectionner 1 des valeur contenue dans la liste ou sa propre valeur-->
+        <option value="Valeur A"></option>
+        <option value="Valeur B"></option>
+        <option value="Valeur C"></option>
+    </datalist><br><br>
+
+    <input type="number" list="liste2">
+    <datalist id="liste2">
+        <option value="10"></option>
+        <option value="20"></option>
+        <option value="30"></option>
+    </datalist><br><br>
+
+    <input type="time" list="liste3"> <!--sur firefox marche pas bien-->
+    <datalist id="liste3">
+        <option value="08:00"></option>
+        <option value="12:00"></option>
+        <option value="18:00"></option>
+    </datalist><br><br>
+
+    <input type="color" list=""> <!-- ca aussi ca marche pas-->
+    <datalist id="liste4">
+        <option value="#FF0000"></option>
+        <option value="#00FF00"></option>
+        <option value="#0000FF"></option>
+    </datalist><br><br>
+
+    <input type="range" min="0" max="100" list="liste5"> <!-- il me pose des graduation sous mon volume-->
+    <datalist id="liste5">
+        <option value="0"></option>
+        <option value="50"></option>
+        <option value="100"></option>
+    </datalist><br><br>
+
+
+    <br><br>
+    <input type="submit">
+  </form>
+  
+
+</body>
+
+</html>

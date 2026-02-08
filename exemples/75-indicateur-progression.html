@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>indicateur de progression</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  utilisées avec javascript , on peut modif dynamiquement les element quand on va faire telechargement fichier ou la mesure dynamique: <br>
+    <label for="envoi">Envoi des données en cours :</label>
+    <progress id="envoi" value="50" max="100"></progress>
+  <br><br>
+    <label for="niveau"> Niveau de la batterie :</label>
+    <meter id="niveau" value="100" min="0" max="100" low="40" high="90" optimum="95"></meter> <!--definisse les couleurs de la place : entre 0 et 40 en rouge entre 40et 90 orange et au dessus vert-->
+</body>
+
+</html>

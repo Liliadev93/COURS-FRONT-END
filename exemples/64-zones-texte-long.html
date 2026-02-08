@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Zones de texte long</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+#txt6 {
+    width: 100px;
+    resize: both; /* pour redimensionner le text area par defaut je suis en both | none horizontal vertical*/
+}
+
+
+    </style>
+
+</head>
+
+<body>
+    <form action="#" method="get" target="_blank"> 
+        <textarea name="txt1" placeholder="texte si vide"></textarea><br>
+        <textarea name="txt2" maxlength="10"></textarea><br>
+        <textarea name="txt3" autofocus required></textarea><br>
+        <textarea name="txt4" disabled></textarea><br>
+        <textarea name="txt5" readonly ></textarea><br>
+        <textarea name="txt6" cols="50" rows="10"></textarea><br> <!--pour donner une taille en nombre de caractere de taille moyenne | rows pareil sauf que si je fais + de caractere que 10 il me met un ascenseur vertical-->
+        <textarea name="txt7" id="txt6" ></textarea><br>
+        <button type="submit">Connexion</button>
+    </form>
+  
+  
+
+</body>
+
+</html>

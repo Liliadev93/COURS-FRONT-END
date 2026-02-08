@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Selecteurs css sur les formulaires</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.f1 input[type="text"] {
+    border: red 5px solid;
+}
+.f1 input[type="password"] {
+    border: rgb(0, 47, 255) 5px solid;
+}
+.f1 input[type="submit"] {
+    border: rgb(255, 230, 0) 5px solid;
+}
+
+.f1 input[type="text"]:focus {
+    border: rgb(5, 100, 42) 5px solid;
+}
+
+
+
+.f2 input[type="text"]:enabled {  /*permet de cibler les elements dans lequel lʼutilisateur peut agir donc si il a disabled ca marche pas , readonly marche meme si je peux pas saisir : je peux quand meme interagir, on peut donner le focus par exemple*/
+    border: rgb(40, 205, 255) 5px solid;
+}
+.f2 input[type="text"]:read-only {  /*permet de cibler les elements read only : evidemment readonly est concerné mais aussi disabled pask un element desactivé on ne peut pas interagir et on ne peut pas saisir dedans (cʼest a dire aussi en readonly)*/
+    border: rgb(114, 94, 3) 5px solid;
+}
+.f2 input[type="text"]:disabled {  /*permet de cibler les elements dans lequel lʼutilisateur ne peut pas agir*/
+    border: rgb(3, 88, 114) 5px solid;
+}
+/* si je declare mon readonly avant disabled a ce moment la ca marche , chacun prends sa couleur*/
+.f2 input[type="text"]:required {  
+    border: rgb(97, 20, 185) 5px solid;
+}
+
+
+
+.f3 input[type="text"]:optional {  /*pour les elements qui sont optionnels qui ne sont pas required*/
+    border: rgb(250, 156, 218) 5px solid;
+}
+
+
+
+.f4 *:enabled {
+    border: 5px solid purple;
+}
+.f4 *:read-write { /*utilisé pour cibler les element de formulaire les champ modifiables (ni disabled ni readonly ) mais difference enabled = se concentre spécifiquement sur element qui peuvent etre modifiés comme champ de texte et textarea*/
+    border: 5px solid rgb(175, 198, 240);
+}
+
+
+
+.f5 input[type="text"]:placeholder-shown { /*cible les element qui affiche la valeur du placehorlder et vide mais si je tape quelque chose a lʼinterieur la mise en forme sʼenleve*/
+    border: 5px solid rgb(245, 217, 127);
+}
+
+
+
+.f6 input:checked { /*permet de pouvoir mettre une mise en forme sur les elements cochés | ATTENTION outline pas border*/
+    outline: 5px solid rgb(9, 192, 122);
+}
+
+
+
+.f7 input:in-range { /*permet de pouvoir cible les elements dont la valeur fournie se situe dans la fourchette de valeur  */ 
+    border: 5px solid rgb(144, 247, 207);
+}
+.f7 input:out-of-range { /*permet de pouvoir cible les elements dont la valeur fournie ne se situe PAS dans la fourchette de valeur  */
+    border: 5px solid rgb(255, 163, 87);
+}
+/*et si je met ce qui suit, ca fait que cʼest que quand je met un chiffre dedans quʼil va se mettre vert ou orange*/
+.f7 input:placeholder {
+    border: revert;
+}
+
+
+.f8 input[type="email"]:invalid { /*cible les elements dont la valeur nʼest pas valide comme dans email quand on met pas une adresse mail mais que du texte*/
+    border: red 5px solid;
+}
+.f8 input[type="email"]:valid { 
+    border: rgb(137, 243, 211) 5px solid;
+}
+.f8 input[type="email"]:placeholder-shown { 
+    border: revert;
+}
+
+
+.f9 input[type="text"]:required:focus { /*je peux enchainer les pseudo classes en mettant deux points entre chaque ici : ceux qui sont recquis et qui ont le focus */
+    border: rgb(243, 104, 104) 5px solid;
+} 
+.f9 input[type="text"]:required:valid ~ span{ /*~ veut dire que les span qui sont precédé de lʼiput de type de type text qui est required et valid*/
+    display: none;
+} /*pour faire dispparaitre la span si le champ required a été rempli*/
+
+    </style>
+
+</head>
+
+<body>
+  
+<form class=f1 action="#" method="get" autocomplete="off">
+    F1 : <br><input type="text"><input type="password"><input type="submit">
+</form>
+<br>
+<br>
+<form class=f2 action="#" method="get" autocomplete="off">
+    F2 : <br>
+    <input type="text"><br>
+    <input type="text" disabled><br>
+    <input type="text" readonly><br>
+    <input type="text" required><br>
+    <input type="submit">
+</form>
+<br>
+<br>  
+<form class=f3 action="#" method="get" autocomplete="off">
+    F3 : <br>
+    <input type="text"><br>
+    <input type="text" disabled><br>
+    <input type="text" readonly><br>
+    <input type="text" required><br>
+    <input type="submit">
+</form>
+<br>
+<br>  
+<br>
+<br>
+<form class=f4 action="#" method="get" autocomplete="off">
+    F4 : <br>
+    <input type="text"><br>
+    <textarea></textarea><br>
+    <select>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+    </select><br>
+    <input type="submit">
+</form>
+<br>
+<br>
+<br>
+<br>  
+<form class=f5 action="#" method="get" autocomplete="off">
+    F5 : <br>
+    <input type="text" placeholder="input1"><br>
+    <input type="text" placeholder="input2"><br>
+    
+    <input type="submit">
+</form>  
+<br>
+<br>
+<form class=f6 action="#" method="get" autocomplete="off">
+    F6 : <br>
+    <input type="radio" name="radio1"><input type="radio" name="radio1">
+    <br>
+    <input type="checkbox"><br>
+    <input type="submit">
+</form>
+<br>
+<br>
+<form class=f7 action="#" method="get" autocomplete="off">
+    F7 : <br>
+    <input type="number" min="10" max="20" placeholder="de 10 à 20">
+    <input type="submit">
+</form>
+<br>
+<br>
+<br>
+<br>
+<form class=f8 action="#" method="get" autocomplete="off">
+    F8: <br>
+    <input type="email" placeholder="hello">
+    <br>
+    <input type="submit">
+</form>
+<br>
+<br>
+<br>
+<br>
+<form class=f9 action="#" method="get" autocomplete="off">
+    F9 : <br>
+    <input type="text"><br>
+    <input type="text" required><span>Champ obligatoire</span>
+    <br>
+    <input type="submit">
+</form>
+
+</body>
+
+</html>

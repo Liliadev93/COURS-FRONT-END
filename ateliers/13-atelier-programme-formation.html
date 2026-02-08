@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atelier programme de formation</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+  @import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap');
+
+  body {
+    counter-reset: compteurH1;
+    color: rgb(87, 86, 86);
+  }
+  
+  h1 {
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: underline;
+    font-size: 3.5em;
+    margin-bottom: 20px; 
+  }
+  
+  h1::before {
+    counter-increment: compteurH1;
+    content: "Chapitre " counter(compteurH1) " - ";
+  }
+  h1::first-letter {
+    font-size: 2em;
+  }
+
+  h1{
+    counter-reset: compteurLi; /* dans la correction il fait le counter reset sur ul */
+  }
+  ul.cours {
+    list-style: none;
+  }
+  li::before { /*dans correction il met .module a la place de li*/
+    counter-increment: compteurLi;
+    content: "Module " counter(compteurLi) " : ";
+    font-weight: bold;
+  }
+  li::after { /*des que je suis sur le dernier enfant, cʼest le li::after qui va se mettre en place donc uniquement contenu sans pipe | */
+    content: " \A " attr(contenu) ; /*dans correction au lieu de mettre \A + white space pre : il a mis un display: block ici ce qui fait que le content va a la ligne | les deux fonctionnent */
+    white-space: pre;
+    font-weight: bold;
+    
+  }
+
+  li:not(:last-child)::after {
+    content: " \A " attr(contenu) "\A |";
+  }
+
+    </style>
+
+</head>
+
+<body>
+  
+  <h1>Plus loin avec le CSS</h1>
+<ul class="cours">
+	<li class="module" contenu=":not()">Le sélecteur de négation</li>
+	<li class="module" contenu="::first-line, ::first-letter, ::selection, ::placeholder, ::marker, ::file-selector-button">Les pseudo-éléments</li>
+	<li class="module" contenu="::after, ::before, content, open-quote, close-quote, attr(), url()">Créer du contenu en CSS</li>
+	<li class="module" contenu="counter(), counter-increment, counter-reset">Réaliser un compteur en CSS</li>
+</ul>
+<h1>Les formulaires</h1>
+<ul class="cours">
+	<li class="module" contenu="<form>, action, method, get, post">Traitement des données des formulaires</li>
+	<li class="module" contenu="submit, reset, <button>">Les boutons dans un formulaire</li>
+	<li class="module" contenu="<select>, <option>, <optgroup>, selected, label, value">Les listes déroulantes</li>
+</ul>
+
+<h1> CLARIFICATION
+  
+</h1>
+  
+
+</body>
+
+</html>

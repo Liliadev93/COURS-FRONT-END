@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Utiliser le rendu tabulaire pour org une page</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+/* .table-cell1 {
+    display: table-cell; /*donner au conteneur les propriété css du td cellule
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    vertical-align: middle; /* avantage on peut mettre du vertical align alors que dans une div classique on peut pas
+}
+
+.table2 {
+    display: table; /* donner au conteneur propriété css du table
+    width: 100%;
+    
+    
+}
+
+.table-row {
+    display: table-row; /* donner au conteneur propriété css du tr ligne
+    
+    
+    
+}
+
+.table-cell2 {
+    display: table-cell;
+    border: 1px solid black;
+    padding: 10px;
+    
+} */
+
+.principale {
+    display: table;
+    width: 100%;
+    border: 1px solid black;
+    box-sizing: border-box;
+    height: calc(100vh - 16px);
+    color: antiquewhite;
+    background-image: url(../img/Fond_Silhouettes_palmiers_3000x2000.jpg);
+    background-size: cover;
+}
+
+.entete, .corps, .pied {
+    display: table-row;
+}
+
+.element {
+    display: table-cell;
+}
+
+.entete {
+    height: 150px;
+}
+.pied {
+    height: 50px;
+}
+
+.entete .element img {
+    width: 100px;
+}
+
+.entete .element {
+    font-family: cursive;
+    color: antiquewhite;
+    font-size: 2em;
+    background-color: black;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.pied .element {
+    text-align: right;
+    vertical-align: middle;
+    background-color: black;
+    padding: 10px;
+}
+
+.entete .element:nth-child(1), .entete .element:nth-child(3) {
+    width: 200px;
+}
+
+
+
+    </style>
+
+</head>
+
+<body>
+    <!-- <div class="table-cell1">Contenu C1</div>
+
+    <br><br>
+
+    <div class="table2">
+        <div class="table-row">
+            <div class="table-cell2">C1</div>
+            <div class="table-cell2">C2</div>
+            <div class="table-cell2">C3</div>
+        </div>
+    </div> -->
+
+    <div class="principale">
+        <div class="entete">
+            <div class="element"><img src="../img/Animal_singe_300x300.jpg"></div>
+            <div class="element">LE ROYAUME DES SINGES</div>
+            <div class="element"><img src="../img/Animal_singe_300x300.jpg"></div>
+        </div>
+        <div class="corps">
+            <div class="element">
+                <div class="nav">
+                    <div class="ligne">Menu1</div>
+                    <div class="ligne">Menu2</div>
+                    <div class="ligne">Menu3</div>
+                    <div class="ligne">Menu4</div>
+                </div>
+            </div>
+            <div class="element">Contenu principal</div>
+            
+        </div>
+        <div class="pied">
+            <div class="element"></div>
+            <div class="element"></div>
+            <div class="element">Mentions légales</div>
+        </div>
+    </div>
+  
+  
+
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Variable css</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+p {
+    --couleurPolice : #ff0000; /*jai declaré ma variable*/
+    color: var(--couleurPolice) /*jʼutilise ma variable*/
+
+}
+span {
+    color: var(--couleurPolice); /*la variable déclarée au dessus ne peut pas etre utilisée ici*/
+    font-family: var(--famillePolice);
+}
+
+header {
+    --taillePolice : 20px;
+}
+article {
+    font-size: var(--taillePolice);
+    font-family: var(--famillePolice);
+}
+
+:root { /*GLOBAL ca correspond a la racine de ma page donc ici un peu a la balise html*/
+    --famillePolice : cursive;
+    --taillePoliceBase : 16px;
+}
+
+h1 {
+    font-size: calc(var(--taillePoliceBase) * 3); /*3 fois la taille de base déclarée dans la variable --taillePoliceBase dans le :root*/
+}
+h2 {
+    font-size: calc(var(--taillePoliceBase) / 2);
+}
+
+
+.principal {
+    --largeurContainer : 400px;
+    --nbrCol : 3;
+    width: var(--largeurContainer);
+}
+.rouge {
+    background-color: red;
+    
+}
+.vert {
+    background-color: green;
+}
+.bleu {
+    background-color: blue;
+}
+.rouge, .vert, .bleu {
+    width: calc(var(--largeurContainer) / var(--nbrCol)); /*donc 400px / 3 colonnes*/
+    float: left;
+}
+
+main {
+    clear: both;
+    --couleurJaune : yellow;
+    --couleurViolet : purple;
+}
+.yellow {
+    background-color: var(--couleurJaune);
+}
+.purple {
+    background-color: var(--couleurViolet, pink); /*deriere la virgule cʼest une variable de secours avec le pink , en gros met la variable couleur violette mais si elle nʼexiste pas tu met du pink*/
+}
+    </style>
+
+</head>
+
+<body>
+    <p>
+        declarer variable avec valeur<br>
+        pour faciliter la personnalisation des styles au niveau de mes composants et la maintenance de mes composantes css<br>
+        LA PORTEE DʼUNE VARIABLE EST LIMITEE A SON PERE ET TOUT SES ENFANTS<br> JE PEUC DONC LA DECLARER DE FACON GLOABALE AVEC :root
+    </p>
+  
+  
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. busdam molestias repudiandae, excepturi, quidem maiores.</p>
+
+    <span>SPAN Lorem ipsum dolor sit, amet consectetur adipisicing elit. </span>
+    <br>
+    <br>
+
+    <header>
+        <article>
+            ARTICLE Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        </article>
+    </header>
+    <h1>H1 Lorem ipsum dolor sit, amet consectetur adipisicing elit.</h1>
+    <h2>H2 Lorem ipsum dolor sit, amet consectetur adipisicing elit. </h2>
+
+    <br><br>
+    <div class="principal">
+        <div class="rouge">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</div>
+        <div class="vert">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</div>
+        <div class="bleu">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</div>
+    </div>
+    <br><br><br><br>
+    <main>
+        <section class="yellow">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</section>
+        <section class="purple">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</section>
+    </main>
+
+</body>
+
+</html>

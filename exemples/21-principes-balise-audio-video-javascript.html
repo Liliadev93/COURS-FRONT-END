@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Principes pour manip balise audio et video en JS</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+    </style>
+
+</head>
+
+
+
+<body>
+  <figure>
+        <audio id="monaudio" src="../music/Musique_bass_guitar.mp3" type="audio/mpeg" controls></audio>
+        <figcaption>
+            MP3 avec SOURCE <br>
+            <a href="#" onclick="document.getElementById('monaudio').play()">PLAY</a> <!--la on est sur du js donc ca commence tjr par on et vu quʼon est en js on a besoin dʼun id | document. typique js | get = va me chercher element by id-->
+            <a href="#" onclick="document.getElementById('monaudio').pause()">PAUSE</a>
+            <a href="#" onclick="document.getElementById('monaudio').volume +=0.1">AUG VOL</a>
+            <a href="#" onclick="document.getElementById('monaudio').volume -=0.1">DIM VOL</a>
+        </figcaption>
+</figure>
+<br>
+<br>
+<figure>
+    <video id="mavideo" src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" width="300px"></video> <!--on peut avec cette methode enlever lattribut controls-->
+    <figcaption>
+        MP4 avec SOURCE <br>
+            <a href="#" onclick="document.getElementById('mavideo').play()">PLAY</a> 
+            <a href="#" onclick="document.getElementById('mavideo').pause()">PAUSE</a>
+            <a href="#" onclick="document.getElementById('mavideo').volume +=0.1">AUG VOL</a>
+            <a href="#" onclick="document.getElementById('mavideo').volume -=0.1">DIM VOL</a>
+    </figcaption>
+  </figure>
+  
+  
+
+</body>
+
+</html>

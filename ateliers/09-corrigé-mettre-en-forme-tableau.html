@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Corrigé mettre en forme un tableau</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+
+/*_______________________________CORRIGE_______________________________*/
+
+.t2 {
+   border-left: 1px solid black;
+   border-right: 1px solid black;
+   border-bottom: 1px solid black;
+   padding:10px;
+   border-collapse: separate;
+   empty-cells: show;
+}
+.t2 td, .t2 th {
+    padding:10px;
+}
+.t2 caption.titre {
+    font-family: cursive;
+    caption-side: top;
+    font-size: 1.8em;
+    background-color: white;
+    padding:20px;
+    border-bottom: 1px solid rgb(214, 214, 214);
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+   border-right: 1px solid black;
+}
+.t2 caption.legende {
+    caption-side: bottom;
+    text-align: right;
+    font-size: 0.7em;
+}
+
+
+colgroup:nth-child(odd) {
+    background-color: rgba(215, 192, 161, 1);
+}
+colgroup:nth-child(2) {
+    background-color: rgba(197,197,207,1);
+}
+thead, tfoot {
+    background-color: rgba(0,0,0,0.3);
+    color: antiquewhite;
+}
+thead tr:first-child {
+    background-color: rgba(0,0,0,0.3);
+}
+tbody tr:nth-child(odd) {
+    background-color: rgba(255,255,255,0.3);
+}
+tbody tr:hover {
+    background-color: rgba(0,0,0,0.3);
+}
+tbody tr:last-child {
+    background-color: rgba(76,125,104,1);
+    color: antiquewhite;
+}
+tbody tr:first-child {
+    background-color: rgba(75,99,117,1);
+    color: antiquewhite;
+}
+tbody tr td:last-child {
+    text-align: right;
+    font-weight: bold;
+}
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+<h2>corrigé : </h2>
+<br><br>
+
+
+
+<table class="t2" border="1">
+    <colgroup span="3"><col span="3" style="width: 150px;"></colgroup>
+    <colgroup span="2"><col span="2" style="width: 200px"></colgroup>
+    <colgroup span="1"><col span="1" style="width: 300px"></colgroup>
+    <caption class="titre">SALARIES DE LʼENTREPRISE</caption>
+    <caption class="legende">sur le trimestre 1</caption>
+    <thead>
+        <tr class="e1"><th colspan="3">Personnes</th><th colspan="2">Poste</th><th rowspan="2">Salaire</th></tr>
+        <tr class="e2"><th>civilité</th><th>Nom</th><th>Prenom</th><th>fonction</th><th>Service</th></tr>
+    </thead>
+    <tfoot>
+        <tr><th colspan="3">Effectif : 6</th><th colspan="2"></th><th>TOTAL : 4258,00€</th></tr>
+    </tfoot>
+    <tbody>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+        <tr><td>Monsieur</td><td>AAAA</td><td>aaaa</td><td>AAAA</td><td>aaaa</td><td>987,00€</td></tr>
+    </tbody>
+</table>
+
+
+
+
+
+
+
+</body>
+
+</html>

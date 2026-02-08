@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Metadonnées</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+<h1>Metadonnées</h1>
+
+<p>Servent a renseigner contenu HTML : amelioration structure documentaire, referencement, accessibilité.<br>
+differentes familles : <br>
+-celles qui sont directement en rapport avec le code html (langage codifié)<br>
+- celles qui ont pour but dʼa"éliorer accessibilité des elements html<br>
+celles qui améliorent la structuration et semantique de la page<br>
+les principaux sujet concernant les metadonnées sont : <br>
+-le role des ARIA (avec problematik dʼaccessibilité)<br>
+-le web semantique avec micro formats<br>
+-micro datas et RDF<br>
++un petit apercu de plusieurs bibliotheques de structuration des données.
+</p>
+ 
+<h2>WAI-ARIA</h2>
+
+<h3>Un probleme dʼaccessibilité</h3>
+
+<p>
+    ARIA ou WAI ARIA = Web Accessibility Initiative – Accessible Rich Internet Applications, ou en français « initiative pour un web accessible »
+    – applications internet riches et accessibles<br>
+    Cʼest un systeme de balisage du HTML (attributs sur les balises natives HTML pour que dʼautres appareils que les nav puissent lire les infos) ou dʼautres langages.
+    <br> Il en existe 2 sortes : <br>
+    -les roles = pour definir un header un nav un article ... lʼattribut que lʼon déclare est role<br>
+    -les attributs etats et propriétés = pour dire si lʼélement est ouvert ou fermé par exemple, definis par les attributs commençant par aria- (aria-checked par exemple)<br>
+</p>
+
+<h3>ARIA et HTML5 : les roles</h3>
+
+<p>
+    Depuis HTML5 de nombreuses balise viennent redoubler les roles ARIA. Avant HTML5 on utilisait lʼattribut role="banner" pour dire que la div faisait office dʼun 
+    header par exemple ...
+    <br>(<pre>
+    banner correspond à la balise < header> ;
+    navigation correspond à la balise < nav> ;
+    menuitem correspond à un item de menu ;
+    main correspond à la balise < main> ;
+    article correspond à la balise < article> ;
+    aside correspond à la balise < aside> ;
+    contentinfo correspond à la balise < footer>.
+</pre>)
+
+Le W3C, dans les spécifications du HTML5, dit que dans la majorité des cas, utiliser des rôles ARIA ou des attributs aria- équivalents à la sémantique ARIA implicite,
+n'est ni nécessaire ni recommandé, car ces propriétés sont déjà reconnues par les navigateurs. C'est-à-dire qu'il est inutile et même déconseillé d'utiliser 
+un rôle ARIA pour une balise HTML qui véhiculerait le même sens. Typiquement :
+<br> < a href = " # " role = " link " > ça nʼest pas necessaire<br>
+ATTENTION si on met < header role = " navigation " > le nav lit cet element comme si il sʼagissait dʼun menu et non dʼun header : le role ARIA supplante
+la semantique native des balises HTML.<br>
+
+En conclusion, il faut :<br>
+
+    -éviter autant que possible d'utiliser un rôle ARIA qui modifie la sémantique native de la balise HTML ;<br>
+    -éviter autant que possible d'utiliser un rôle ARIA qui est redondant avec la sémantique native d'une balise HTML ;<br>
+    -utiliser autant que possible les rôles ARIA pour préciser la sémantique d'un élément HTML, lorsque la sémantique native de la balise HTML n'est pas assez précise.<br>
+</p>
+
+<h3> Les formulaires ARIA</h3>
+
+<p>
+    Les formulaires sont des elements pour lesquels lʼutilisation dʼARIA est interessante pour plusieurs raisons : <br>
+    -elle permet de preciser la nature du formulaire : par exemple zone de rech peut peznsez role = " search "<br>
+    -le balisage du formulaire aide les lecteurs non visuels a naviguer entre les champs (en general avec aria-labelledby)
+</p>
+
+<h4>Propriétés</h4>
+
+Avant on utilisait par exemple aria-required="true" pour dire quʼun champs est obligatoire. Cela decrivait donc une propriété , Mais depuis HTML5 
+on utilise uniquement lʼattribut natif required : le HTML 5 permet donc lui meme de repondre a certaines problématiques dʼaccessibilité.
+
+<h4>Etats</h4>
+
+<p>
+    Autre designation de lʼARIA est le fait de designer un etat par exemple dans lʼexemple suivant 2 boutons radio : lʼattribut aria-checked permet de dire si lʼélement est
+    coché ou non :
+    <img src="../img/cours-meta.jpeg"><br>
+    Pareil pour aria-labelledby qqui permet dʼidentifier certains champs de formulaire afin dʼameliorer accessibilité :
+    <img src="../img/cours-meta2.jpeg">
+</p>
+
+
+<h2>Web semantique</h2>
+
+<h3>Les micro-formats 1 et 2 </h3>
+
+<p>Il s'agit encore d'un balisage des éléments HTML à l'aide d'attributs. Mais contrairement à ARIA, ceux-ci s'appuient sur des noms de classe.
+Les noms de ces classes vehiculent des infos qui vont pouvoir etre manipulées et utilisées par differents appareils ou outils.
+Le plus connu est sûrement le modèle de description de données hCard ou vCard, que l'on peut utiliser pour spécifier les coordonnées d'une personne ou d'un organisme.
+Les micro-formats permettent de décrire des coordonnées de personnes ou d'entreprises (hCard), des évènements (hCalendar), des CVs (hResume) et bien d'autres choses.
+<pre>
+    Ici, la description sémantique des contenus se fait par le biais des noms de classes.
+
+    vCard : déclaration du début des coordonnées ;
+    fn : mention obligatoire d'une vCard, qui indique un nom (ici celui d'une société) ;
+    org : nom de l'organisme ;
+    adr : déclaration du début d'adresse ;
+    street-address : numéro et/ou nom de rue (enfant de adr) ;
+    locality : la ville (enfant de adr) ;
+    postal-code : le code postal (enfant de adr).
+</pre>
+<img src="../img/cours-meta3.jpeg">
+
+<br> on peut cumuler plusieurs classes de micro format dans une meme declaration (ici fn et org)<br><br>
+Récemment les micro-formats ont évolué en micro-formats 2. Alors que dans la version précédente, il était obligatoire d'imbriquer les classes d'une certaine manière
+ (un enfant devait forcément avoir un certain parent), ce n'est plus le cas. Le travail en est grandement simplifié.
+ <pre>
+    D'autre part, on voit que sont ajoutés des préfixes comme : Ceci afin de simplifier leur identification aussi bien par les robots que par les humains.
+    h- pour les noms racines (hcard, h-resume, etc.) ;
+    p- pour les éléments simples ;
+    u- pour les url ;
+    dt- pour les éléments de dates.
+
+ </pre>
+ <img src="../img/cours-meta4.jpeg">
+
+</p>
+
+<h3>Les micro-datas</h3>
+
+<p>Les micro-datas fournissent des possibilités beaucoup plus grandes de description des contenus en s'appuyant sur des modèles ou bibliothèques de données
+    <br>qui vont permettre d'inscrire le contenu dans un champ sémantique. On a donc d'un côté un balisage HTML à l'aide d'attributs en nombre réduit 
+    (itemscope, itemtype, etc.) et de l'autre une référence à un modèle de structuration des données.<br>
+    C'est en cela, principalement, que les micro-datas diffèrent du modèle de formatage des micro-formats. 
+    En effet, pour ces derniers, les noms des classes contenaient eux-mêmes l'information ; ils étaient un modèle de structuration des données en eux-mêmes. 
+    Or, avec les micro-datas, il est possible de choisir le modèle de structuration des données (ou vocabulaire) que l'on veut utiliser.<br>
+    <pre>
+        Pour utiliser des micro-datas, on s'appuie principalement sur trois attributs :
+
+    itemscope : c'est la balise parente principale d'un ensemble de micro-datas qui définit l'élément ;
+    itemtype : il permet de décrire le type d'élément et est obligatoirement associé à itemscope (on a donc toujours un itemtype quand on a un attribut itemscope).
+     Litemtype renvoie à un modèle de données standardisées (ou vocabulaire) par l'intermédiaire d'une url menant à un document de référence ;
+    itemprop : permet de décrire les propriétés « valeur » de l'élément : nom, adresse, date, etc.
+
+    </pre>
+    <img src="../img/cours-meta44.jpeg">
+    <pre>
+        <b>itemscope </b>: on indique sur le parent utilisé des micro-datas sur un sujet qui est précisé dans l'attribut suivant, soit itemtype.
+<b>itemtype </b>: on fait un lien vers le schéma de données de schema.org/Person correspondant à des personnes ou individus.
+ C'est sur cette page que l'on trouve des couples propriété-valeur que l'on va renseigner dans l'attribut itemprop. Dans cet exemple, on fait référence à schema.org/Person, mais on peut utiliser 
+ d'autres modèles de données.
+<b>itemprop</b> : sur schema.org, le modèle de structuration des données d'un élément Person possède des attributs tels que name (nom), birthPlace (lieu de naissance), etc.
+L'attribut <b>itemid</b> va être très utile également, car il permet de singulariser l'élément. On peut prendre comme exemple canonique l'ISBN d'un livre ou l'url précise d'un produit. Il se place aux côtés d'itemtype :
+    </pre>
+
+<img src="../img/cours-meta5.jpeg">
+
+Comme les micro-datas peuvent utiliser différents modèles de données,
+ ils peuvent utiliser celui des micro-formats. On peut donc tout à fait reprendre et adapter le code de la hCard que l'on a vu dans la partie précédente pour qu'il devienne :
+
+ <img src="../img/cours-meta6.jpeg">
+ On voit donc que les micro-datas sont un modèle très puissant et très vaste de structuration de l'information. En réalité, il s'agit d'une réponse au succès des micro-formats et à l'échec relatif du RDF.
+</p>
+
+
+<h3>Les RDF RDFa RDFa Lite</h3>
+
+<p>Le RDF (Ressource Description Framework) est un standard pris en charge par le W3C. Au départ, il est basé sur le XML. 
+    Sa complexité ne lui a pas été favorable, car des solutions telles que les micro-formats, que l'on peut facilement intégrer à des balises HTML, lui ont été préférées par les intégrateurs web.
+Le W3C a revu sa copie et proposé une version dite RDFa (Ressource Description Framwork in Attributes) afin de pouvoir utiliser le RDF dans les attributs des balises HTML. 
+Dans les préconisations pour le HTML5 en 2014, le W3C recommande fortement d'utiliser une version allégée de RDF, nommée RDF Lite, qui à son tour est une version allégée du RDFa.
+
+Comme pour les micro-datas, on doit définir un type de vocabulaire ou modèle de données dans les attributs. On reprend et adapte l'exemple précédent :
+<img src="../img/cours-meta7.jpeg">
+<pre>
+    vocab : on indique l'URL du modèle de données ou vocabulaire.
+
+itemtype : on indique le type d'élément.
+
+property : on indique les attributs du modèle de données de la bibliothèque de structuration des données.
+</pre>
+
+</p>
+
+<h3>Modele et bibliotheque de données</h3>
+
+<pre>Schema.org
+
+Une des bibliothèques de données les plus utilisées est celle de schema.org. C'est une liste de schémas de structuration des données qui peuvent être utilisés en micro-datas, RDFa, ou encore Json-LD. 
+Cette initiative est soutenue par Google, Microsoft et Yahoo.
+
+URL : https://schema.org/
+
+Dublin Core
+
+Le Dublin Core est un modèle de données issu de la bibliothéconomie entre autres, qui permet d'ajouter des métadonnées. En HTML, on l'utilise sur deux types de balises : < meta> et < link>
+</pre>
+<img src="../img/cours-meta8.jpeg">
+<pre>
+   Dans <link> on indique le lien vers le modèle de données, puis ce sont les attributs name et content qui forment des couples clés/valeurs, afin de renforcer et préciser des informations sur le titre, la date, etc.
+
+Ici, le DC que l'on retrouve après l'attribut name précise que l'on utilise Dublin Core. Le Dublin Core est très efficace pour la description d'ouvrages ou de documents, raison pour laquelle il intéresse particulièrement le milieu des bibliothèques et des centres documentaires.
+
+Le modèle de données du Dublin Core sera très probablement adopté (ou partiellement adopté) par le W3C.
+
+URL (français) : https://openweb.eu.org/articles/dublin_core ou http://www.bnf.fr/fr/professionnels/formats_catalogage/a.f_dublin_core.html
+
+URL (site officiel) : https://dublincore.org/
+OGP
+
+L'OGP (Open Graph Protocol) permet d'indiquer certaines propriétés de la page web dans les balises <meta>. Ces informations sont utiles pour les principaux réseaux sociaux (ce modèle est une initiative de Facebook).
+
+Un exemple tiré du site lemonde.fr :
+
+<img src="../img/cours-meta9.jpeg">
+On utilise l'attribut property, ensuite la valeur s'écrit de la façon suivante :
+
+og: nom_de_la_donnée
+
+URL: https://ogp.me/
+</pre>
+
+
+</body>
+
+</html>

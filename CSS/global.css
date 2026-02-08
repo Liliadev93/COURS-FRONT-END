@@ -1,0 +1,21 @@
+/*PALETTE DE COULEUR DU PLUS CLAIR AU PLUS FONCE
+------------------------------------------------
+#FFFBF6 = rgb(255,251,246)
+#FFF2E3 = rgb(255,242,227)
+#FFE5C7 = rgb(255,229,199) couleur de background
+#DAB68D = rgb(218,182,141)
+#B58A58 = rgb(181,138,88)
+*/
+
+/*css général, global que je vais utiliser sur tout mon site web, 
+definir les polices d'écriture par exemple*/
+body{
+    font-family: Arial, Helvetica, "liberation Sans", FreeSans sans-serif;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    font-size: 16px;
+    color: #000000;
+    background-color: antiquewhite
+
+}

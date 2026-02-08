@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Transformation transition et animation</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+body{
+    margin:50px;
+    margin-left: 200px;
+}
+h3{
+    margin:50px
+}
+.parent {
+    width:400px;
+    height:400px;
+    background-color: #ededff;
+    border: 1px solid #210042;
+}
+
+.enfant {
+    width:250px;
+    height: 250px;
+    background-color: #FFEDED;
+    border: 1px solid #420021;
+}
+.translate {
+    transform: translate(50px, 60px);
+    width:250px;
+    height: 250px;
+    background-color: #FFEDED;
+    border: 1px solid #420021;
+}
+
+.rotate{
+    transform: rotate(45deg);
+    width:250px;
+    height: 250px;
+    background-color: #FFEDED;
+    border: 1px solid #420021;
+}
+
+.scale {
+    transform: scale(2,3);
+    width:250px;
+    height: 250px;
+    background-color: #FFEDED;
+    border: 1px solid #420021;
+}
+.skew {
+    transform: skew(45deg, 15deg);
+    width:250px;
+    height: 250px;
+    background:linear-gradient(red, green);
+    border: 1px solid #420021;
+}
+.transform {
+    transform: translate(50px, 20px) rotate(45deg) scale(1.2,1.3) skew(45deg, 15deg);
+    width:250px;
+    height: 250px;
+    background:linear-gradient(red, green);
+    border: 1px solid #420021;
+}
+.matrix {
+    transform: matrix(1.84, 0.69, 0.31, 1.83, 145, 60);
+    width:250px;
+    height: 250px;
+    background:linear-gradient(red, green);
+    border: 1px solid #420021;
+}
+.rotate-origin{
+    transform: rotate(45deg);
+    transform-origin: center center; /*ou 50% 50%; | Ce qui veut dire que si l’on n’indique rien, le centre de gravité est au centre de l’élément.*/
+    width:250px;
+    height: 250px;
+    background:linear-gradient(red, green);
+    border: 1px solid #420021;
+}
+
+.rotate-origin1{
+     transform: rotate(45deg);
+    transform-origin: top left;
+    width:250px;
+    height: 250px;
+    background:linear-gradient(red, green);
+    border: 1px solid #420021;
+}
+
+.transition-width {
+    width: 200px;
+    transition: 2s; /*secondes*/
+    height: 200px;
+    border: 1px solid black;
+    background:linear-gradient(red, green);
+}
+.transition-width:hover {
+    width: 600px;
+    background:linear-gradient(rgb(0, 255, 234), rgb(230, 205, 169));
+    height: 300px;
+    border: 1px solid black;
+}
+
+.bloc {
+    background-color: #c196ec;
+    height: 200px;
+}
+.animation:hover {
+    animation: myfirst 2s;
+}
+@keyframes myfirst {
+    from {
+        background: linear-gradient(rgb(158, 158, 110), rgb(115, 115, 238));
+        transform: rotate(60deg);
+    }
+    to {
+        background: linear-gradient(rgb(40, 118, 121), yellow);
+        transform: rotate(0deg);
+    }
+}
+
+.animation2:hover {
+    animation: mysecond 10s;
+}
+@keyframes mysecond {
+    0% {
+        background: #210042;
+        transform: rotate(60deg);
+    }
+    25% {
+        background: #3e7220;
+        transform :rotate(0deg)
+    }
+    50% {
+        background: #9c49f0;
+        transform :rotate(-60deg)
+    }
+    100% {
+        background: #e7c21c;
+        transform :rotate(-120deg)
+    }
+}
+.animation3:hover {
+    
+    
+    /*animation:  name duration timing-function delay iteration-count direction fill-mode;*/
+    animation : stepbystep 2s linear 1s infinite alternate backwards;
+}
+@keyframes stepbystep {
+    0% {
+        background: #210042;
+        transform: rotate(60deg);
+    }
+    25% {
+        background: #3e7220;
+        transform :rotate(0deg)
+    }
+    50% {
+        background: #9c49f0;
+        transform :rotate(-60deg)
+    }
+    100% {
+        background: #e7c21c;
+        transform :rotate(-120deg)
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+  <h1> Transformation transition et animation</h1>
+
+  <h2> transformation 2D</h2>
+
+  <h3> les methodes de 2D transform</h3>
+
+  transform : translate ( )
+  transform : rotate ( )
+  transform : scale ( )
+  transform : skew ( )
+  transform : matrix ( )
+  
+
+<h3>la methode translate</h3>
+
+deplacer un objet a partir du point zéro situé dans le coin sup gauche de celui ci et suivant les axes X et Y. 
+
+<div class="parent">
+    <div class="enfant">
+
+    </div>
+</div>
+
+<div class="parent">
+    <div class="translate">
+
+    </div>
+</div>
+
+<h3> la méthode rotate</h3>
+
+<div class="parent">
+    <div class="rotate">
+
+    </div>
+</div>
+
+<h3>la methode scale </h3>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<div class="parent">
+    <div class="scale">
+
+    </div>
+</div>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<h3>la methode skew</h3>
+
+<div class="parent">
+    <div class="skew">
+
+    </div>
+</div>
+
+<h3>Association des fonctions</h3>
+
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<div class="parent">
+    <div class="transform">
+
+    </div>
+</div>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+<h3>la methode matrix</h3>
+
+Cette méthode combine toutes les méthodes de transformation 2D en une seule.
+
+La méthode de la matrice peut prendre six paramètres, contenant des fonctions mathématiques, qui vous permettent de faire pivoter, redimensionner, déplacer, et déformer des éléments.
+<a href="https://www.useragentman.com/matrix/#">https://www.useragentman.com/matrix/#</a>
+générateur de matrix
+
+
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<div class="parent">
+    <div class="matrix">
+
+    </div>
+</div>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<h3>propriété transform-origin</h3>
+
+La propriété transform-origin vous permet de modifier la position d’origine des éléments transformés.
+
+En transformation 2D vous pouvez changer l’axe x et y de l’élément transformé. 
+
+En transformation 3D vous pouvez également modifier l’axe z de l’élément transformé.
+
+Remarque : Cette propriété doit être utilisée conjointement avec la propriété transform.
+
+valeur par defaut transform-origine : 50% 50% ;
+
+syntaxe : transform-origin: x-axis(%, left, center, right, px) y-axis(%, left, center, right, px) z-axis(pas de %) ;
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+
+<div class="parent">
+    <div class="rotate-origin">
+
+    </div>
+</div>
+<br>
+<br>
+la on modifie le centre de gravité, la rotation ne se faisant plus par rapport au centre mais par rapport au coin haut de gauche avec :
+<br>
+<br>
+<div class="parent">
+    <div class="rotate-origin1">
+
+    </div>
+</div>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<br><br>
+<h2> CSS3 : animations</h2>
+
+Nous avons regroupé sous le titre animations deux types d'effets qui en réalité ne diffèrent guère l'un de l'autre. 
+Les transitions sont en réalité des animations simplifiées dont la réalisation est réduite au strict minimum.3
+images-clés = Un mouvement peut se décomposer en série d'images fixes.
+Lorsque vous allez commencer à réaliser des transitions et des animations, demandez-vous toujours quelles sont les images-clés.
+
+<h3>Transitions</h3>
+
+Les transitions CSS3 sont des effets de transitions de forme et/ou de position.
+
+Pour ce faire, vous devez spécifier deux choses :<br>
+
+    la propriété CSS sur laquelle vous souhaitez ajouter un effet ;<br>
+    la durée de l'effet.<br>
+
+Gardez en tête qu'il doit y avoir deux états dans la transition : l'état de départ et l'état d'arrivée (deux images-clés).
+
+<h3>Transition unique</h3>
+
+etat 1 de la transition : 
+<br>Effet de transition sur la propriété width (largeur), durée : 2 secondes.<br>
+C'est ici l'état initial de la transition ou notre première image-clé.<br>
+si la durée n'est pas précisée, la transition n'aura pas d'effet, parce que la valeur par défaut est 0.<br>
+L'effet va commencer lorsque la propriété CSS spécifiée change de valeur. Un changement de propriété classique s'effectue quand un utilisateur survole ou clique sur un élément :
+<br>
+<br>
+<div class="parent">
+    <div class="transition-width">
+        boite2
+    </div>
+</div>
+
+<h3>transitions multiples</h3>
+
+<pre>Pour ajouter plusieurs effets de transition, il suffit d'ajouter d'autres propriétés, séparées par des virgules.
+
+Exemple : ajouter des effets sur la largeur, la hauteur et la transformation.
+
+Propriétés de la transition =
+
+transition-property
+Indique le nom de la propriété CSS à laquelle la transition est appliquée (exemples : width, height, opacity…)
+
+transition-duration
+Définit la durée d’une transition en secondes. Valeur par défaut 0.
+
+transition-timing-function
+Décrit comment la vitesse lors d’une transition sera calculée. Par défaut « ease ».
+
+transition-delay
+Définit à partir de quel moment la transition va commencer (en secondes). Valeur par défaut 0.
+
+
+
+
+
+Valeurs de transition-timing-function =
+
+linear
+Indique un effet de transition avec la même vitesse du début à la fin (l’équivalent de cubes de Bézier (0,0,1,1)).
+
+ease
+Indique un effet de transition avec un démarrage lent, puis rapide, puis terminer lentement (l’équivalent de cubes de Bézier (0.25,0.1,0.25,1)).
+
+ease-in
+Indique un effet de transition avec un démarrage lent (l’équivalent de cubes de Bézier (0.42,0,1,1)).
+
+ease-out
+Indique un effet de transition avec une fin lente (l’équivalent de cubes de Bézier (0,0,0.58,1)).
+
+ease-in-out
+Indique un effet de transition avec un démarrage lent et à la fin (l’équivalent de cubes de Bézier (0.42,0,0.58,1)).
+
+cubic-bezier(n,n,n,n)
+Définissez vos propres valeurs dans la fonction cube-Bézier. Les valeurs possibles sont les valeurs numériques de 0 à 1. 
+
+Voir le site : https://www.netzgesta.de/dev/cubic-bezier-timing-function.html
+</pre>
+
+<h3>Animations</h3>
+
+La règle @keyframes (images-clés) est l'endroit où l'animation est créée. 
+Spécifiez un style CSS à l'intérieur de la règle @keyframes et l'animation va progressivement changer du style d'origine pour le nouveau style.<br>
+
+Cas pratique : réalisation d'une animation nommée myfirst.
+
+Soit le HTML suivant : On a isolé l'animation proprement dite dans une classe et le style du bloc dans la classe .bloc qui nous donne avant de styliser l'animation 
+
+
+<div class="parent">
+    <div class="bloc animation">
+Bloc
+    </div>
+</div>
+<br>
+<br><br>
+<br>
+Vous pouvez changer autant de styles que vous voulez, autant de fois que vous voulez.
+
+Indiquez quand le changement se produira en pourcentage, ou les mots-clés « from » et « to » (à), ce qui est la même chose que 0 % et 100 %.
+
+0 % est le début de l'animation, 100 % quand l'animation est terminée.
+
+Changer la couleur de fond et la rotation lorsque l'animation est à 25 %, 50 %, et de nouveau lorsque l'animation est terminée à 100 % :
+<br>
+<br><br>
+<br>
+<div class="parent">
+    <div class="bloc animation2">
+Bloc
+    </div>
+</div>
+
+
+<h3>animations multi-propriétés</h3>
+
+<pre>
+    Propriétés d'animation
+
+
+@keyframes
+Spécifie l’animation.
+
+animation
+Un raccourci pour toutes les propriétés de l’animation, à l’exception de la propriété « animation-play-state ».
+
+animation-name
+
+Indique le nom de l’animation d’images clés @.
+
+animation-duration
+Indique combien de secondes ou millisecondes sont nécessaires pour qu’une animation termine un cycle. Valeur par défaut 0.
+
+animation-timing-function
+Décrit le type de transition entre deux états. Par défaut « ease ».
+	
+animation-delay
+Indique le moment où l’animation démarre. Valeur par défaut 0.
+
+animation-iteration-count
+Indique le nombre de fois qu’une animation est jouée. Par défaut 1 et si elle est jouée à l’infini : infinite.
+	
+animation-direction
+Indique si oui ou non l’animation devrait jouer en sens inverse (alternate) sur des cycles alternés. Par défaut « normal ».
+
+animation-play-state
+Indique si l’animation est en cours d’exécution (running) ou en pause (paused). Par défaut « en cours d’exécution » (running).
+</pre>
+
+<br>
+<br><br>
+<br>
+<div class="parent">
+    <div class="bloc animation3">
+Bloc
+    </div>
+</div>
+
+
+
+
+</body>
+
+</html>

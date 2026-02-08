@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>mettre une image en arrière-plan </title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+div{
+    width: 10%; 
+    background-color: cadetblue;
+}
+body{
+    
+    height: 100vh;
+    margin: 0; /*sans margin il y a un petit ascensseur qui se met donc faut mettre le margin a zero pour enlever le margin par defaut pour enlever lʼascenceur*/
+    background-image: url(../img/webplogo.webp); /*il repete lʼimage en fonction de sa taille*/
+    background-repeat: repeat-y; /*par defaut sa valeur est repeat, mais il y a no repeat qui met juste 1 image en haut a droite sans repeter mais on peut a partir de la lui mettre une propriété background position, repeat-x qui se repete horizontalement, repeat-y verticalement, */
+    background-position: center center; /*se met en bas des elements du body donc faut donner une taille au body avec un height*/ /*on peut mettre comme valeur bottom right;*//*on peut lui mettre en valeur des % ex: 25% (hauteur) 25 % (largeur);*/
+    /*background-size: 300px auto; /* on peut mettre 300px 200px , on peut utiliser des % ex 100% de mon ecran 100%  ou alors 50% de ma hauteur 50% de ma largeur, auto permet de garder les proportions de mon image*/
+    background-size:auto; /*on peut faire cover pour couvrir tout lʼarriere plan ou contain /*+*/ background-color: rgb(0, 0, 0);
+    /*il existe la propriété raccourcie : 
+    background: url (../img/singe.jpg) repeat-y center black;*/
+    background-attachment: ; /*par defaut scroll si je scrolle je vais avoir aussi un scroll au niveau de mon image, fixed pour ne plus que lʼimage bouge même si je scrolle*/
+}
+
+.avecfond {
+    margin:50px;
+    border: 20px rgba(255,0,0,0.5) solid;
+    padding: 50px;
+    background: url(../img/lion.jpg);
+    background-clip: padding-box; /*pour definir jusquʼou lʼarriere plan sʼétend dans lʼélément par defaut border-box lʼimage est visible sous les bourdure , padding-box background visible a partir de la bordure du padding , content-box image visible a partir du contenu dans la div donc ici du texte*/
+}
+
+    </style>
+
+</head>
+
+
+
+<body>
+  
+<div>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum asperiores amet exercitationem 
+    dolor enim ut, unde suscipit eos impedit! Doloremque rem distinctio quos architecto 
+    veniam nulla laboriosam, alias exercitationem voluptate?</div>
+      
+<div class="avecfond">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum asperiores amet exercitationem 
+    dolor enim ut, unde suscipit eos impedit! Doloremque rem distinctio quos architecto 
+    veniam nulla laboriosam, alias exercitationem voluptate?</div>
+  
+
+</body>
+
+</html>

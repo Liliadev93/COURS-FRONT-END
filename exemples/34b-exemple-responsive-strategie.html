@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>grilles fluide et media queries</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+body {
+    background: url(../img/Live-your-dreams.png) top center no-repeat fixed;
+    background-size: cover;
+}
+#wrapper {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 5%;
+    background-color: rgba(214, 127, 127, 0.1);
+    display:flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+.col{
+    border: 1px solid #f00;
+    margin: 1em 0;
+    padding: 0.625rem;
+     word-break: break-word;
+}
+.col-aside {
+    border: 1px solid #444;
+    background-color: #ddd;
+    word-break: break-word;
+}
+.has-gutter {
+    margin-right: 1%;
+    margin-left: 1%;
+}
+.imagefleur {
+    max-width: 100%; 
+}
+.fl-l {
+    float: left;
+}
+.w40 {
+    width: 55%;
+    
+}
+.mp{
+    margin: 0 0.5em 0.5em 0;
+}
+
+/*________grille de 6 unité___________*/
+.xs-col-1 {
+    width: calc(((100% / 6) * 1) - 2%);
+}
+.xs-col-2 {
+    width: calc(((100% / 6) * 2) - 2%);
+}
+.xs-col-3 {
+    width: calc(((100% / 6) * 3) - 2%);
+}
+.xs-col-4 {
+    width: calc(((100% / 6) * 4) - 2%);
+}
+.xs-col-5 {
+    width: calc(((100% / 6) * 5) - 2%);
+}
+.xs-col-6 {
+    width: calc(((100% / 6) * 6) - 2%);
+}
+/*_________grille de 14 unité pour media queries_____________*/
+
+@media screen and (min-width:720px) {
+    
+
+.ls-col-1 {
+    width: calc(((100% / 14) * 1) - 2%);
+}
+.ls-col-2 {
+    width: calc(((100% / 14) * 2) - 2%);
+}
+.ls-col-3 {
+    width: calc(((100% / 14) * 3) - 2%);
+}
+.ls-col-4 {
+    width: calc(((100% / 14) * 4) - 2%);
+}
+.ls-col-5 {
+    width: calc(((100% / 14) * 5) - 2%);
+}
+.ls-col-6 {
+    width: calc(((100% / 14) * 6) - 2%);
+}
+.ls-col-7 {
+    width: calc(((100% / 14) * 7) - 2%);
+}
+.ls-col-8 {
+    width: calc(((100% / 14) * 8) - 2%);
+}
+.ls-col-9 {
+    width: calc(((100% / 14) * 9) - 2%);
+}
+.ls-col-10 {
+    width: calc(((100% / 14) * 10) - 2%);
+}
+.ls-col-11 {
+    width: calc(((100% / 14) * 11) - 2%);
+}
+.ls-col-12 {
+    width: calc(((100% / 14) * 12) - 2%);
+}
+.ls-col-13 {
+    width: calc(((100% / 14) * 13) - 2%);
+}
+.ls-col-14 {
+    width: calc(((100% / 14) * 14) - 2%);
+}
+}
+    </style>
+
+</head>
+
+<body>
+  
+<div id="wrapper"  >
+    <article class="col xs-col-4 ls-col-4 has-gutter">
+        <h2>titre</h2>
+        <img class="imagefleur" src="../img/JPEG_example_flower.jpg" alt="lion">
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus perferendis temporibus perspiciatis numquam aut velit maxime exercitationem rerum, nostrum recusandae consequatur qui nisi totam facere commodi ut pariatur. Ut, nesciunt.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo modi, quasi minima ipsam doloribus atque nulla velit culpa earum? Accusantium commodi dolore accusamus in quod dignissimos ducimus itaque, distinctio non.
+        </p>
+    </article>
+    <aside class="col col-aside xs-col-2 ls-col-4 has-gutter">
+        <h2>aside</h2>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Possimus velit veniam officia dolorum exercitationem corrupti amet esse, et, vero quod perferendis aut doloremque ipsam vel nisi, nostrum molestias similique ullam.
+        </p>
+    </aside>
+    <article class="col xs-col-3 ls-col-6 has-gutter">
+        <h2>titre article</h2>
+        <figure class="fl-l mp w40">
+            <img src="../img/singe.jpg">
+        </figure>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, dicta. Doloremque illo necessitatibus obcaecati mollitia. Ratione, molestiae ipsum. Quo omnis, dolore est perspiciatis dignissimos maiores aut expedita adipisci eos itaque.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione illum quod eius officia minus voluptatum neque aperiam omnis perspiciatis, praesentium perferendis accusantium at, laudantium hic quas numquam repellendus consequatur fuga?
+        </p>
+    </article>
+    <article class="col xs-col-3 ls-col-7 has-gutter">
+        <h2>titre article</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, dicta. Doloremque illo necessitatibus obcaecati mollitia. Ratione, molestiae ipsum. Quo omnis, dolore est perspiciatis dignissimos maiores aut expedita adipisci eos itaque.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione illum quod eius officia minus voluptatum neque aperiam omnis perspiciatis, praesentium perferendis accusantium at, laudantium hic quas numquam repellendus consequatur fuga?
+        </p>
+    </article>
+</div>
+  
+
+</body>
+
+</html>

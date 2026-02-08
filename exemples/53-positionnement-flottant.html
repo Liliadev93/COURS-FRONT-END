@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Positionnement flottant ou lʼhabillage</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+/*utilisé pour donner un comportement a un container par rapport aux autres containers | ce qui va me permettre de positionner les elements les 1 par rapport aux autres |
+par exemple mise en page en forme de colonne , gerer comportement texte par rapport a image ...*/
+
+.div1 {
+    background-color: yellow;
+}
+.div2 {
+    background-color: aqua;
+}
+.div3 {
+    background-color: red;
+}
+.div4{
+    background-color: greenyellow;
+}
+
+.div1 {
+    float: left; /*valeur = left none ou right | le contenant sʼajuste par rapport au contenu */ /*ma div2 est venu flotter a droite en fonction de la place disponible*/
+}
+.div2 {
+    float: right; /* si float left : la div3 sʼest mis a flotter a droite en fonction de lʼespace dispo mais se casse et peut aller a la ligne*/
+}
+.div3 {
+    float: right; /* si place dispo il se met en ligne avec les autres mais si pas de place il va a la ligne sans se casser*/
+}
+.div4 {
+    clear:both; /* valeur = left (pour enlever float left) right ou both | pour enlever le comportement flottant des div sittuées avant et impose un retour a la ligne | on repart a 0 */
+    float : right; /*meme si jʼai une clear rien ne mʼempeche de remettre un float */
+}
+
+.image {
+    clear: both;
+}
+.image img {
+    float: left;
+    margin: 10px;
+}
+
+.lettrine {
+    clear: both;
+    background-color: aquamarine;
+    width: 350px;
+    text-align: justify;
+    padding: 10px;
+}
+.lettrine:first-letter {
+    float: left;
+    font-size: 4em;
+    font-family: cursive;
+    margin-right: 5px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div class="div1">Div 1 Lorem ipsum dolor sit amet</div>
+    <div class="div2">Div 2 Lorem ipsum dolor sit amet</div>
+    <div class="div3">Div 3 Lorem ipsum dolor sit amet</div>  
+    <div class="div4">Div 4 Lorem ipsum dolor sit amet</div>  
+    <div class="image">
+        <img src="../img/Animal_singe_300x300.jpg" width="100px">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+    </div>  
+  <br><br><br>
+<div class="lettrine">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. 
+</div>  
+
+</body>
+
+</html>

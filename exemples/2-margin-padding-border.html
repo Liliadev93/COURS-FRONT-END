@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Margin, padding et bordures</title>
+
+  <!--mes metas-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Description de la page">
+  <meta name="keywords" content="mot-clé,">
+  <meta name="author" content="nom">
+  <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+  <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+  <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+  <link rel="icon" type="image/x-icon" href="../img/icones/icone.png">
+
+  <!--mes styles-->
+  <style>
+#div1 {
+background-color: blueviolet;
+margin: 15px;
+}
+#div2 {
+background-color: rgb(122, 89, 153);
+}
+#div3 {
+background-color: rgb(204, 190, 216);
+margin-top: 50px; 
+margin-right: 20px;
+margin-bottom: 15px;
+margin-left: 20px;
+}
+#span1 {
+background-color: white;
+margin: 15px
+}
+#div4 {
+background-color: blueviolet;
+margin: 15px 50px; /*quand on met que 2 valeur : 50px de largeur et 15px de hauteur*/
+}
+#div5 {
+background-color: rgb(65, 94, 226);
+margin: 15px 50px 20px 5px;
+}
+#div6 {
+background-color: rgb(134, 151, 225);
+padding: 15px 50px 25px 40px;
+margin: 100px 50px;
+}
+#div7 {
+background-color: rgb(25, 38, 98);
+padding: 1em; /*egal a 16px puisque on a definit le font size a 16px / 1em pour tous les côtés*/
+}
+#div8 {
+font-size: 30px; /*font-size:va modifier la taille de la police donc par consequent du 1em qui sera egal a 30px de tous les côtés*/
+background-color: rgb(83, 98, 25);
+padding: 1em; 
+margin-top: 20px;
+}
+#div9 {
+background-color: rgb(64, 131, 66);
+margin:auto; /*permet de centrer l'element sur la page qu'on reduise la fenetre ou pas ça sera toujours centré*/
+width: 500px; /*largeur de l'element*/
+}
+.div10 {
+        border-width: 10px;
+        border-style: double;
+        border-color: brown;
+        margin: auto;
+        width: 500px;
+        padding: 20px;
+}
+.footer {
+        margin-bottom: 50px;
+}
+.div11{
+        border-width: 5px;
+        border-style: dashed;
+        border-top-color: blue;
+        border-right-color: green; 
+        border-bottom-color: red;
+        border-left-color: rgb(255, 179, 0);
+        text-align: center;
+        padding: 15px;
+}
+.div12{
+        border: red 5px solid;
+        border-radius: 15px ;
+        text-align: center;
+        padding: 15px;
+}
+.div13{
+        border: rgb(137, 30, 30) 5px solid;
+        border-radius: 15px 50px; /*rajout de valeurs ici permet de faire differents angles : 15px au coin haut gauche, 50px au coin bas droit, etc...*/
+        text-align: center;
+        padding: 15px;
+}
+  </style>
+
+</head>
+
+
+
+<body>
+
+<div id="div1">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div id="div2">
+        Lorem ipsum dolor sit amet, <span id="span1"> idconsectetur adipiscing elit.</span> Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div id="div3">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div id="div4">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div id="div5">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+</div>
+
+<div id="div6">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+
+<div id="div7">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+
+ <div id="div8">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+<br>
+ <div id="div9">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+<br>
+<br>
+ <div class="div10">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+<br>
+<br>
+  <div class="div11">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+<br>
+<br>
+ <div class="div12">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+<br>
+<br>
+ <div class="div13">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+ </div>
+
+
+
+
+<div class="footer">    </div>
+
+</body>
+
+
+</html>

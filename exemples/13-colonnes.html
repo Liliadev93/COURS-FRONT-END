@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Presenter mon texte en colonne</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.colonne {
+    /*column-count: 3;
+    column-width: 200px; */
+    columns: 200px 3; /*association de column-count et column-width*/
+
+    column-gap: 60px; /*pour gerer un espace entre les colonnes*/
+
+    /*pour gerer le trait entre chacune de mes colonnes*/
+    column-rule-color: red;
+    column-rule-style: groove;
+    column-rule-width: 10px;
+    /*column-rule: red groove 10px; est la propriété raccourcie*/
+}
+.colonnespan {
+
+    column-span: all;
+}
+    </style>
+
+</head>
+
+
+
+<body>
+  
+  <div class="colonne">
+       <p style="background-color: darkorange;">Lorem ipsum dolor sit amet consectetur anticonstitu adipiscing elit. 
+   Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco 
+  laboris nisi ut aliquip ex ea commodo consequat. 
+  Duis aute irure dolor in reprehenderit in voluptate velit esse 
+  cillum dolore eu fugiat nulla pariatur.
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco 
+  laboris nisi ut aliquip ex ea commodo consequat. 
+  Duis aute irure dolor in reprehenderit in voluptate velit esse 
+  cillum dolore eu fugiat nulla pariatur.
+  </p> 
+  <p class="colonnespan" style="background-color: blueviolet;">Lorem ipsum dolor sit amet consectetur anticonstitu.
+  </p> 
+  <p style="background-color: rgb(43, 165, 226);">Lorem ipsum dolor sit amet consectetur anticonstitu adipiscing elit. 
+   Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco 
+  laboris nisi ut aliquip ex ea commodo consequat. 
+  Duis aute irure dolor in reprehenderit in voluptate velit esse 
+  cillum dolore eu fugiat nulla pariatur.
+  Ut enim ad minim veniam, quis nostrud exercitation ullamco 
+  laboris nisi ut aliquip ex ea commodo consequat. 
+  Duis aute irure dolor in reprehenderit in voluptate velit esse 
+  cillum dolore eu fugiat nulla pariatur.
+  </p> 
+  </div>
+  
+
+</body>
+
+</html>

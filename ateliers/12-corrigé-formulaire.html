@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atelier formulaire nous-contacter</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+.formu:focus {
+    box-shadow: 0px 0px 10px rgb(63, 138, 252);
+}
+
+
+/*---*/
+.majuscule {
+    text-transform: uppercase;
+}
+.obligatoire {
+    color: red;
+}
+form {
+   margin: 20px; 
+}
+.f1 {
+    border: 5px double grey;
+    width: 500px;
+    display: inline;
+    margin-bottom: 20px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.f1 legend {
+    font-family: cursive;
+    font-size: 1.5em;
+    color: grey;
+    padding: 0px 15px;
+    font-style: italic;
+}
+
+.ligne-2-parties {
+    width: 100%;
+    line-height: 2em;
+    clear: both;
+}
+.partie-gauche {
+    width: 30%;
+    float: left;
+}
+.partie-droite {
+    width: 70%;
+    float: right;
+}
+
+input[type="text"], input[type="email"], textarea, select{
+    width: 100%;
+    line-height: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    border: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: transparent;
+    border: grey 1px solid;
+    vertical-align: text-top; /*pour que le text soit en face des text area*/
+    padding: 5px;
+}
+
+input[type="text"]:invalid, input[type="email"]:invalid, textarea:invalid, select:invalid{
+    border: 1px solid red;
+}
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus, select:focus{ /*a declarer en dessous de invalid pour enlever la bordure rouge des quʼon a le focus alors que sinon elle reste meme si on a le focus jkusquʼa remplir un champ*/
+    box-shadow: 0px 0px 5px rgb(149, 189, 250);
+    border-color: rgb(162, 192, 238);
+    outline: 0;
+}
+textarea {
+    resize: none;
+}
+
+.button {
+    line-height: 1em;
+    background-color: #fffefd;
+    color: grey;
+    font-size: 14px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 0; border: none; margin: 0;
+    padding: 6px 12px; 
+    border: 1px solid transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.button:hover {
+    background-color: grey;
+    color:  #fffefd;
+}
+
+
+
+
+
+    </style>
+
+</head>
+
+<body>
+ 
+        
+
+
+<form action="#" method="get" autocomplete="off">
+
+    <fieldset class="f1">
+        <legend>Vos coordonnées</legend>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="civit">Civilité <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <select name="civit" id="civit">
+                        <option value="" selected disabled>Choisissez votre civilité</option>
+                        <option value="val1">Monsieur</option>
+                        <option value="val2">Madame</option>
+                    </select><br>
+                </div>
+            </div>
+             
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="nom">Nom <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <input class="majuscule" type="text" name="nom" id="nom" title="max 25 car. (A-Z - )" maxlength="25" required pattern="[a-zA-Z\-]{1,25}"><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="prenom">Prenom </label></div>
+                <div class="partie-droite">
+                    <input type="text" name="prenom" id="prenom"><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="adresse">Adresse <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <textarea name="adresse" id="adresse" placeholder="Tapez votre adresse" required rows="5"></textarea><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="email">Email <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <input type="email" name="email" id="email" required><br>
+                </div>
+            </div>  
+    </fieldset>
+
+    <fieldset class="f1">
+        <legend>Votre demande</legend>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="type">Type <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <input type="radio" id="particulier" name="type" value="particulier" checked><label for="particulier">&nbsp;Particulier</label>
+                    <input type="radio" id="entreprise" name="type" value="entreprise"><label for="entreprise">&nbsp;Entreprise</label>
+                    <input type="radio" id="artisan" name="type" value="artisan"><label for="artisan">&nbsp;Artisan</label><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="demande">Demande <span class="obligatoire">*</span></label></div>
+                <div class="partie-droite">
+                    <textarea name="demande" id="demande" placeholder="Tapez votre demande" required rows="5"></textarea><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="type">Documentation</label></div>
+                <div class="partie-droite">
+                    <input type="checkbox" id="technique" name="docu" value="technique"><label for="technique">&nbsp;Technique</label>
+                    <input type="checkbox" id="commercial" name="docu" value="commercial"><label for="commercial">&nbsp;Commercial</label>
+                    <input type="checkbox" id="tarif" name="docu" value="tarif"><label for="tarif">&nbsp;Tarif</label><br>
+                </div>
+            </div>
+
+            <div class="ligne-2-parties">
+                <div class="partie-gauche"><label for="fichier">Fichier(s) à joindre</label></div>
+                <div class="partie-droite">
+                    <label for="fichiers" class="button">Telecharger</label>
+                    <input type="file" id="fichiers" name="fichier" multiple style="display: none;"><br>
+                </div>
+            </div>             
+    </fieldset>
+
+<br>
+    <button class=button type="submit" name="bouton" id="bouton">Contactez-nous</button>
+
+</form>    
+  
+
+</body>
+
+</html>

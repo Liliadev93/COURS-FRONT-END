@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>listes deroulantes</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+  <form action="#" method="get">
+    <select name="select1" id="select1" autofocus multiple> 
+        <option>Valeur 1</option>
+        <option>Valeur 2</option>
+        <option>Valeur 3</option>
+    </select>
+    <br><br>
+    <select name="select2" id="select2" size="1" multiple>  <!-- si valeur 0 rien ne change si dans size la valeur est > a 1 le nav affiche plutot une boite de liste deroulante avec ascensseur plutot quʼune liste deroulante
+        multiple permet de selectionner plusieurs valeurs avec la touche ctrl-->
+        <option>Valeur 1</option>
+        <option>Valeur 2</option>
+        <option>Valeur 3</option>
+    </select>
+    <br><br>
+     <select name="select3" id="select3"> 
+        <option value="val1">choisissez votre sexe</option>
+        <option value="val2">-</option>
+        <option value="val3">homme</option>
+        <option value="val4" selected>femme</option>
+    </select>
+    <br><br>
+    <select name="select1" id="select1"> 
+        <optgroup label="serie 1">
+            <option>Valeur 1</option>
+            <option>Valeur 2</option>
+            <option>Valeur 3</option>
+        </optgroup>
+        <optgroup  label="serie 2" disabled>
+            <option>Valeur 1</option>
+            <option>Valeur 2</option>
+            <option>Valeur 3</option>
+        </optgroup>
+    </select>
+    <button type="submit">Connexion</button>
+  </form>
+  
+
+</body>
+
+</html>

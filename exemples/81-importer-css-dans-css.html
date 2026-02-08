@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>importer du css dans un fichier css</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+        @import url("../CSS/81-importer-css-dans-css.css"); /*jʼai importé mon fichier css , dhʼabitude on peut faire avec link*/
+
+        p {
+            font-size: var(--taillePolice);
+        }
+
+    </style>
+
+</head>
+
+<body>
+  
+  <p>fonctionnalité puissante qui va me permettre de pouvoir scinder mes fichiers css : facilite la reutilisation de mon code + maintenance<br>
+avantage : on peut utiliser les media queries : pouvoir faire site responsive qui sʼadapte au support : on fera un import de css dans css
+<br> mais mieux de faire du css avec link car meilleure optimisation temps de chargement</p>
+
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+  
+
+</body>
+
+</html>

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Centrage des elements</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.parent1 {
+    text-align: center;
+    background-color: white;
+    border: 3px solid rgb(210, 243, 90);
+}
+.centrage1 {
+    text-align: center;
+    border: 1px solid #f52;
+    background-color: #ddd;
+}
+p.centrage1, h4.centrage1 {
+    margin: 0;
+}
+/*---------*/
+.parent2 {
+   
+    background-color: white;
+    border: 3px solid rgb(210, 243, 90);
+}
+.centrage2 {
+    text-align: center;
+    border: 1px solid #f52;
+    background-color: #ddd;
+}
+p.centrage2, h4.centrage2, span.centrage2 {
+    width: 80%;
+    margin: 0 auto;
+}
+/*-------------*/
+.parent3 {
+    background-color: cadetblue;
+    height: 100px; width: 600px;
+    margin: 100px auto;
+    position: relative;
+}
+.enfant3, .frere3{
+    text-align: center;
+    background-color: pink;
+    width: 200px;
+    padding: 10px;
+    position: absolute;
+    left: 50%;
+    margin-left: -100px;
+}
+/***********************/
+.parent4 {
+    background-color: cadetblue;
+    width: 90%;
+    min-height: 100px;
+    margin: 50px auto;
+    position: relative
+    transform-style: preserve-3d;
+}
+.enfant4 {
+    text-align: center;
+    background-color: pink;
+    width: 200px;
+    padding: 10px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/******************/
+.parent5 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+}
+.enfant5, .frere5, .inline5 {
+    display: inline-block;
+    background-color: pink;
+    padding: 10px;
+    margin: 10px 0;
+    width: 60%;
+}
+/*********************/
+.parent6 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.enfant6 {
+    background-color: pink;
+    padding: 10px 30px;
+    margin: 10px 0;
+}
+/*******************/
+.parent7 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.enfant7, .frere7, .inline7 {
+    background-color: pink;
+    padding: 10px 30px;
+    margin: 10px 0;
+}
+/**************/
+.parent8 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+}
+.enfant8, .frere8 {
+    background-color: pink;
+    padding: 10px;
+    width:23%;
+    margin: 10px 0;
+    display: inline-block;
+}
+/******************/
+.parent9 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.enfant9, .frere9 {
+     background-color: pink;
+    padding: 10px;
+    width:23%;
+    margin: 10px 3px;
+}
+/***************/
+.parent10 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.enfant10, .frere10 {
+     background-color: pink;
+    padding: 10px;
+    width: 60%;
+    margin: 10px 3px;
+}
+/********************/
+.parent11 {
+    background-color: cadetblue;
+    width: 600px;
+    margin: 50px auto;
+    text-align: center;
+}
+.enfant11, .frere11 {
+     background-color: pink;
+    padding: 10px;
+    width: 23%;
+    margin: 10px 3px;
+    display: inline-block;
+}
+/**************/
+.parent12 {
+    background-color: cadetblue;
+    width: 400px;
+    margin: 50px auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+}
+.enfant12, .frere12 {
+     background-color: pink;
+    padding: 10px;
+    /* width: 23%; */
+    margin: 10px 3px;
+}
+
+/*_____________________________________________________*/
+.menu1 {
+    width: 350px;
+    margin: 30px auto;
+  
+}
+.menu1 li {
+    display: inline;
+}
+.menu1 a {
+    color: black;
+    text-decoration: none;
+    background: #ddd;
+    padding: 25px 10px;
+}
+/*********************/
+.menu2 li {
+    float: right;
+    line-height: 50px;
+    text-align: center;
+    background-color: #ddd;
+    border: 1px solid #4cfa69;
+    width: 150px;
+    list-style: none;
+}
+.menu2 a {
+    color: #222;
+    text-decoration: none;
+}
+.menu2 a:hover {
+    color: rgb(0, 255, 106);
+    text-decoration: none;
+}
+/****************/
+.image1 {
+    width: 30%;
+    margin: 20px auto;
+    line-height: 400px;
+    text-align: center;
+    border: 40px orange outset;
+    outline:  yellowgreen 15px dotted ;
+}
+.image1 img {
+    vertical-align: middle;
+}
+/***************/
+.bloc {
+    background-color: #99ff00;
+    height: 400px;
+    position: relative; /*repere*/
+    width: 400px;
+    margin: 100px auto;
+}
+.bloc .enfant {
+    background-color: #0cf;
+    position: absolute;
+     top: 50%; /*place le haut de .enfant au milieu de .bloc */
+    min-height: 200px;
+    margin-top: -100px; /*deplace .enfant de la moitié de la hauteur*/
+    width: 200px;
+    left: 50%;
+    margin-left: -100px;
+}
+/********************/
+.bloc-transform {
+    background-color: #99ff00;
+    height: 320px;
+    position: relative; /*repere*/
+    width: 400px;
+    margin: 100px auto;
+}
+.bloc-transform .enfant {
+    background-color: #0cf;
+    position: absolute;
+    top: 50%; /*place le haut de .enfant au milieu de .bloc */
+    min-height: 200px;
+    transform: translate(-50%, -50%); /*deplace .enfant de la moitié de sa largeur(axe X) puis de la moitié de sa hauteur (axe Y)*/
+    width: 200px;
+    left: 50%;  
+   
+}
+/**********************/
+.bloc2 {
+    width: 40%;
+    margin: 0 auto;
+    line-height: 600px;
+    text-align: center;
+    border: 9px dotted rgb(255, 123, 0);
+}
+.bloc2 .bloc2-enfant {
+    vertical-align: middle;
+    display: inline-block;
+    line-height: 1.2em; /*important sinon cʼest le line height de 600 px qui va sappliquer sur les bloc enfant*/
+    width: 550px;
+    background: #ddd;
+    padding: 15px;
+}
+.bloc2 .bloc2-enfant p {
+    text-align: center;
+}
+/******************/
+
+.bloc3 {
+    height: 600px;
+    text-align: center;
+    border: 9px dotted rgb(255, 123, 0);
+    display: table-cell;
+    vertical-align: middle;
+}
+.bloc3 .bloc3-enfant {
+    width: 550px;
+    background: #ddd;
+    padding: 15px;
+}
+.bloc3 .bloc3-enfant p {
+    text-align: center;
+}
+/*******************/
+.flexbox {
+    height: 600px;
+    width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    border: 10px solid orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.flexbox .bloc-enfant {
+    width: 550px;
+    background: #ddd;
+    padding: 15px;
+
+}
+.flexbox .bloc-enfant p {
+    text-align: left;
+}
+/***********************/
+.flexbox2 {
+    height: 600px;
+    width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    border: 10px solid orange;
+    display: flex;
+    
+    
+}
+.flexbox2 .bloc-enfant2 {
+    width: 550px;
+    background: #ddd;
+    padding: 15px;
+    margin: auto;
+
+}
+.flexbox2 .bloc-enfant2 p {
+    text-align: left;
+}
+/*********************/
+.tableau {
+    display: block;
+    margin: 20px auto;
+}
+    </style>
+
+</head>
+
+<body>
+
+
+<h1>Le centrage des elements </h1>
+
+<h2>LE CENTRAGE HORIZONTAL</h2>
+
+<h3>Centrer les elements inline</h3>
+
+<p> POUR DU TEXTE : exemple on a un paragraphe ou un titre, donc des elements blocs , il faut alors utiliser text align : center pour les centrer 
+    mais si on rajoute une span qui est inline qui nʼa pas de largeur ou hauteur : impossible de demander au texte de se placer au centre avec une largeur inexistante.
+    Il suffit de mettre un parent pour que text align remarche<br>
+    POUR LES IMAGES : element inline par defaut, meme principe</p>
+<br><br><br>
+<div class="parent1">
+<h4 class="centrage1">Le Macon</h4>
+<img src="../img/image-cours.png" width="247" height="320">
+<p class="centrage1">Le maçon Abraham Knupfer chante, la truelle à la main, dans les airs échafaudé, — si haut que, lisant les vers gothiques du bourdon, 
+    il nivelle de ses pieds et l’église aux trente arcs-boutants, et la ville aux trente églises. 
+</p>
+<p class="centrage1">Il voit les tarasques de pierre vomir l’eau des ardoises dans l’abîme confus des galeries, des fenêtres, des pendentifs, des clochetons, 
+    des tourelles, des toits et des charpentes, que tache d’un point gris l’aile échancrée et immobile du tiercelet. 
+</p>
+<span class="centrage1">Le cheval Macon</span>
+</div> 
+
+<h3>Centrer des elements bloc</h3>
+
+<p>METHODE DES MARGES AUTOMATIQUES : avec margin 0 auto pour calcul auto des marges gauches et droites. Seuls les elements blocs sont centrés</p>
+
+<div class="parent2">
+<h4 class="centrage2">Le Macon</h4>
+<img src="../img/image-cours.png" width="247" height="320">
+<p class="centrage2">Le maçon Abraham Knupfer chante, la truelle à la main, dans les airs échafaudé, — si haut que, lisant les vers gothiques du bourdon, 
+    il nivelle de ses pieds et l’église aux trente arcs-boutants, et la ville aux trente églises. 
+</p>
+<p class="centrage2">Il voit les tarasques de pierre vomir l’eau des ardoises dans l’abîme confus des galeries, des fenêtres, des pendentifs, des clochetons, 
+    des tourelles, des toits et des charpentes, que tache d’un point gris l’aile échancrée et immobile du tiercelet. 
+</p>
+<span class="centrage2">Le cheval Macon</span>
+</div> 
+
+<p>METHODE ABSOLUE : position absolue permet de placer un element par rapport a son premier parent positionné.  
+    Le parent sert de repère, il faut donc le placer en position relative. L’enfant, lui, est en absolute avec une largeur fixe.
+    Une hauteur height est donnée à .parent3 et permet donc de le visualiser. Comme l’enfant est en absolute, 
+    il sort du flux ; sa taille et sa largeur n’ont dès lors aucune influence sur la taille et la largeur du .parent3.
+    Le bloc #enfant fait 200 px, il faut donc le déplacer <strong>de la moitié de sa largeur (100 px) sur la gauche</strong>, pour que son centre 
+    se retrouve sur la même ligne verticale que le centre du parent, soit une marge gauche de -100 px. <br>
+    Si on lui rajoute des frere3, tous seront a la meme place meme si on remplace p par span ... <br>
+    Contrairement à la méthode précédente, la solution en absolu nécessite de n’avoir qu’un élément centré 
+    dans le conteneur (ou d’identifier les éléments enfants un à un). Elle nécessite également d’avoir une largeur fixe.
+</p>
+
+<div class="parent3">
+    <p class="enfant3">LE GRAND</p>
+    <p class="frere3">le 1er frere inline</p>
+    <p class="frere3">le 2eme frere inline</p>
+    <p class="frere3">le 3eme frere inline</p>
+</div>
+
+<p>METHODE TRANSFORM : methode qui se rapproche de lʼabsolute. chaque enfant doit avoir une largeur fixe et ne pas etre accompagné de frere. 
+    De meme le parent doit avoir une hauteur si on veut quʼil soit visible 
+</p>
+
+<div class="parent4">
+    <p class="enfant4">LE GRAND</p>
+</div>
+
+<p>METHODE INLINE-BLOCK : avec display inline block : enfant5 a la possibilité de posseder une width (comme un bloc) et aussi de pouvoir etre centré comme 
+    du texte avec text align center (comme un inline). <br><b>Attention car si il y a de nombreux enfants, ils risquent de sʼaligner horizontalement si les largeurs du parents
+    permettent de placer plusieurs enfants sur une ligne</b><br><br> Pour quʼil nʼy ai quʼun seul enfant par ligne : <b>la largeur de lʼenfant doit etre 
+    superieure a la moitié de la largeur du parent </b>( au depart jʼai mis width 25% = maintenant width 60%) | En revanche, s’il n’y a qu’un enfant à centrer, 
+    sa largeur est indifférente.
+</p>
+
+<div class="parent5">
+    <p class="enfant5">LE GRAND</p>
+    <p class="frere5">le 1er frere inline</p>
+    <p class="frere5">le 2eme frere inline</p>
+    <p class="frere5">le 3eme frere inline</p>
+    <p class="inline5">Deuxieme bloc inline</p>
+</div>
+
+<p>METHODE FLEXBOX 1 : Tout se passe sur le <B>PARENT</B> avec display flex + justify content : center</p>
+
+<div class="parent6">
+    <p class="enfant6">LE GRAND</p>
+</div>
+
+<p>METHODE FLEXBOX 2 : Toujours sur le parents, quand plusieurs elements : 
+    Passer lʼenfant dʼune presentation en rangées a une presentation en colonnes : apparition verticale avec flex-direction column + align items : center</p>
+
+<div class="parent7">
+    <p class="enfant7">LE GRAND</p>
+    <p class="frere7">le 1er frere inline</p>
+    <p class="frere7">le 2eme frere inline</p>
+    <p class="frere7">le 3eme frere inline</p>
+    <p class="inline7">Deuxieme bloc inline</p>
+</div>
+
+<h3>Centrer plusieurs enfants sur une largeur</h3>
+
+<p>METHODE INLINE BLOCK : ATTENTION = a utiliser uniquement si la somme totale des largeurs des blocs nʼexcede pas la largeur du parent <br> 
+ici la largeur totale des 3 elements est de 23% * 3 + chaque padding respectif = total inferieur a 100% (parcontre attention si le contenu du bloc enfant est plus grand que 
+la largeur indiquée du bloc, il va augmenter de hauteur)</p>
+
+<div class="parent8">
+    <p class="enfant8">LE GRAND</p>
+    <p class="frere8">LE FRERE</p>
+    <p class="frere8">LE 2EME FRERE</p>
+</div>
+
+<p>METHODE FLEXBOX : avec cette methode il nʼy a aucune diff entre un element et plusieurs | attention au margin pour mettre un gap entre les blocs enfants</p>
+
+<div class="parent9">
+    <p class="enfant9">LE GRAND</p>
+    <p class="frere9">LE FRERE</p>
+    <p class="frere9">LE 2EME FRERE</p>
+</div>
+
+<p>Si les enfants ont une largeur superieure a la moitié du parent alors voici le rendu ci-dessous ( ATTENTION il faut pas oublier de mettre dans le parent 
+    flex direction : column + align items center sinon par defaut flex est en row donc ils sʼaligneront horizontalement meme si il y a un width sur lʼenfant)</p>
+
+<div class="parent10">
+    <p class="enfant10">LE GRAND</p>
+    <p class="frere10">LE FRERE</p>
+    <p class="frere10">LE 2EME FRERE</p>
+    <p class="frere10">LE 3EME FRERE</p>
+    <p class="frere10">LE 4EME FRERE</p>
+</div>
+
+<h3>Centrer plusieurs enfants excedant la largeur du parent</h3>
+
+<p>METHODE INLINE BLOCK : Les enfants se répartissent sur 3 rangées puisque seulement 6 éléments tiennent sur les deux premières lignes. 
+    On note que les trois rangées sont centrées par rapport à leur parent. Si on modif la largeur dʼun element il sera rejetté a la ligne ou pas, la disposition change</p>
+
+<div class="parent11">
+    <p class="enfant11">LE GR</p>
+    <p class="frere11">LE FR</p>
+    <p class="frere11">LE 2EME FRERE</p>
+    <p class="frere11">LE 3EME FRERE</p>
+    <p class="frere11">LE 4EME FRERE</p>
+    <p class="frere11">LE 5EME FRERE</p>
+    <p class="frere11">LE 6EME FRERE</p>
+</div>
+
+<p>METHODE FLEXBOX : Avec flexbox, les enfants sont répartis sur la largeur, mais on n’a pas de passage à la ligne. Les boîtes font toutes la même largeur car on a 
+    width: 23% sur l’enfant. Maintenant, on supprime cette largeur. Le modèle flexbox calcule automatiquement la largeur des enfants pour
+    les répartir sur la largeur du parent. Ces largeurs ne sont pas forcément les mêmes : « le grand » et « le deuxième frère » par exemple, 
+    sont visuellement très différents.
+Si le parent est beaucoup moins large que la somme totale des enfants, on assiste à un débordement. Pour observer ça, on met au parent une largeur de 400 px.
+Pour éviter ce problème, il faut demander aux éléments de passer à la ligne grâce à flex-flow : Les éléments sont bien centrés </p>
+
+<div class="parent12">
+    <p class="enfant12">LE GR</p>
+    <p class="frere12">LE FR</p>
+    <p class="frere12">LE 2EME FRERE</p>
+    <p class="frere12">LE 3EME FRERE</p>
+    <p class="frere12">LE 4EME FRERE</p>
+    <p class="frere12">LE 5EME FRERE</p>
+    <p class="frere12">LE 6EME FRERE</p>
+</div>
+
+<h2> LE CENTRAGE VERTICAL</h2>
+
+<h3>Centrer les elements inline</h3>
+
+<p>CENTRER TEXTE AVEC PADDING : La méthode la plus simple de centrage vertical est de donner à chaque élément, 
+    un même padding supérieur et inférieur équivalent
+    On demande simplement aux li de devenir inline afin de passer d'une disposition verticale à horizontale, même si, ici, ça n'a pas d'importance. 
+    Ensuite, il suffit de demander la même valeur aux padding haut et bas (ici 25 px), la deuxième valeur correspondant aux padding gauche et droite<br><br><br></p>
+
+<nav class="menu1">
+    <ul>
+        <li><a href="#">item 1</a></li>
+        <li><a href="#">item 2</a></li>
+        <li><a href="#">item 3</a></li>
+        <li><a href="#">item 4</a></li>
+    </ul>
+</nav>
+
+<p>CENTRER TEXTE AVEC LINE-HEIGHT (une seule ligne de texte) : Comme on travaille le menu avec li , pour le rollover, on n'indique que la couleur de a et non l'arrière-fond. 
+    Travailler sur <a> obligerait à passer cet élément inline en élément de bloc, ce qui nuirait à cette démonstration.</p>
+<nav class="menu2">
+    <ul>
+        <li><a href="#">item 1</a></li>
+        <li><a href="#">item 2</a></li>
+        <li><a href="#">item 3</a></li>
+        <li><a href="#">item 4</a></li>
+    </ul>
+</nav>
+
+<p style="clear: both;"><br><br><br>CENTRER UNE IMAGE AVEC LINE-HEIGHT ET VERTICAL ALIGN : Il suffit d'avoir un line-height qui soit plus grand que la hauteur de l'image. 
+    Il faut également utiliser la propriété vertical-align qui définit l'emplacement vertical des éléments inline.
+    On observe bien que la propriété text-align: center permet de centrer à l'horizontale et à la verticale.</p>
+
+<div class="image1">
+    <img src="../img/image-cours.png" width="247" height="320">
+</div>
+
+<h3>Centrer les elements inline et bloc avec position absolue</h3>
+
+<p>METHODE ABSOLUTE TRADUTIONNELLE (Hauteur fixe obligatoire) : C'est le même principe que la méthode absolute de centrage horizontal ; 
+    on déplace l'élément de 50 % sur la hauteur, avant d'ajouter une marge négative de 50 % de la hauteur.
+On a également utilisé la position absolue pour centrer l'élément horizontalement. La combinaison des deux permet à l'enfant d'être au centre du parent, 
+sur la largeur comme sur la hauteur.</p>
+
+<div class="bloc">
+    <p class="enfant">le grand</p>
+</div>
+
+
+<p>METHODE ABSOLUTE TRANSFORM (hauteur variable) : Tout comme pour le centrage horizontal, on peut avantageusement utiliser la méthode transform avec une position absolue.
+    En effet, cela permet de travailler quelle que soit la hauteur du parent.
+    Le bloc enfant est centré sur la hauteur mais pas horizontalement. Il faut simplement faire attention à la propriété transform.</p>
+
+
+<div class="bloc-transform">
+    <p class="enfant">le grand</p>
+</div>
+
+
+<h3>Centrer les elements bloc</h3>
+
+<p>AVEC DISPLAY : INLINE BLOCK, VERTICAL ALIGN: LINE-HEIGHT : Précédemment dans ce cours, on a vu que l'on doit utiliser 
+    vertical-align: middle à une image pour que celle-ci soit centrée verticalement. Le problème de cette règle est qu'elle ne fonctionne que 
+    sur des éléments enfants qui sont inline (ou inline-block). Les éléments de bloc n'ont pas cette capacité. 
+    Heureusement grâce à display on peut modifier les comportements des balises HTML afin de profiter de cette propriété. 
+    Pour ceci, on distingue deux méthodes, celle qui porte sur les enfants et celle qui porte sur le parent.</p>
+
+
+<div class="bloc2">
+    <div class="bloc2-enfant">
+        <h2>centrer verticalement un bloc</h2>
+        <img src="../img/image-cours.png" width="247" height="320">
+        <p> Mauris Faucilus aliquet vemlot , ac facomosos ex condimentum vitaa ac enim nullam non lohuma quis quam tonvidunt dapibus 
+            vitae ac enoi"m . Pullentesque nex toetor et nisi egdirit sollluncitudoin sity amet zr massa.
+        </p>
+    </div>
+</div>
+
+
+<p>AVEC DISPLAY TABLE CELL ET VERTICAL ALIGN : Tout se passe sur le <b>Parent</b></p>
+
+
+<div class="bloc3">
+    <div class="bloc3-enfant">
+        <h2>centrer verticalement un bloc</h2>
+        <img src="../img/image-cours.png" width="247" height="320">
+        <p> Mauris Faucilus aliquet vemlot , ac facomosos ex condimentum vitaa ac enim nullam non lohuma quis quam tonvidunt dapibus 
+            vitae ac enoi"m . Pullentesque nex toetor et nisi egdirit sollluncitudoin sity amet zr massa.
+        </p>
+    </div>
+</div>
+
+<p>METHODE FLEXBOX : variante 1 sur le parent</p>
+
+<div class="flexbox">
+    <div class="bloc-enfant">
+        <h2>centrer verticalement un bloc</h2>
+        <img src="../img/image-cours.png" width="247" height="320">
+        <p> Mauris Faucilus aliquet vemlot , ac facomosos ex condimentum vitaa ac enim nullam non lohuma quis quam tonvidunt dapibus 
+            vitae ac enoi"m . Pullentesque nex toetor et nisi egdirit sollluncitudoin sity amet zr massa.
+        </p>
+    </div>
+</div>
+<p>variante 2 sur le parent et margin enfant</p>
+<div class="flexbox2">
+    <div class="bloc-enfant2">
+        <h2>centrer verticalement un bloc</h2>
+        <img src="../img/image-cours.png" width="247" height="320">
+        <p> Mauris Faucilus aliquet vemlot , ac facomosos ex condimentum vitaa ac enim nullam non lohuma quis quam tonvidunt dapibus 
+            vitae ac enoi"m . Pullentesque nex toetor et nisi egdirit sollluncitudoin sity amet zr massa.
+        </p>
+    </div>
+</div>
+
+
+<h2> RECAPITULATIF </h2>
+
+<img class="tableau" src="../img/tableau-cours1.png">
+<img class="tableau" src="../img/tableau-cours2.png">
+</body>
+
+</html>

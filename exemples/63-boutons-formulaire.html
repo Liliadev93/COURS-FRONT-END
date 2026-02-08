@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Les boutons dans un formulaire</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.btn1 {
+    width: 250px;
+    height: 70px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    position: relative;
+    cursor: pointer;
+    background: linear-gradient(grey, orange);
+    border: 1px solid red;
+    border-radius: 20px;
+}
+.btn1 img {
+    width: 50px;
+    position: absolute;
+    top: calc(50% - (50px / 2));
+    right: 10px;
+}
+.btn1 p {
+    width: calc(100% - 50px); /*100% de mon pere btn1 - 50 px de mon image*/
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-size: 2em;
+    line-height: 50px;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+    <p> pour le input button : permet de faire du javascript avec lʼaction que lʼon veut lui attribuer<br>
+        input image va permettre de mettre image avec curseur pointeur = cʼest comme si je venais a soumettre mon formulaire (type = submit) |<br>
+        quand je clique dessus et que ca ouvre la requete serveur dans lʼurl jʼai la position de la ou a cliqué mon curseur exemple : http: //localhost/ ?identifiant=&mdp=&x=167&y=178 <br>
+        jʼai bien mon x et y 
+    </p>
+    <br>
+    <br>
+    <form action="http://localhost?traitement1.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant1"><br>
+        Mot de passe : <input type="password" name="mdp" id="mdp1"><br>
+        
+        <input type="submit" value="Connexion">
+        <input type="reset" value="réinitialiser">
+        <input type="button" value="Bouton" onclick="">
+        <input type="image" src="../img/Animal_elephant_300x300(1).jpg"> 
+    </form>
+    <br>
+    <br>
+    <p>au lieu des input on peut mettre en place des button : avantage = on peut lui indiquer a lʼinterieur ce quʼon veut | et comportement comme un submit <br>
+    on peut le mettre en forme | on peut biensur ajouter a ce button un type submit mais ca change rien , un type reset , un type button mais avec javascript (onclick=....) ...</p>
+    <form action="http://localhost?traitement2.php" method="get" target="_self">
+        Identifiant : <input type="text" name="identifiant" id="identifiant2"><br>
+        Mot de passe : <input type="password" name="mdp" id="mdp2"><br>
+        <br>
+        <button class="btn1">
+            <p>cliquez moi</p>
+            <img src="../img/Animal_elephant_300x300(1).jpg">
+        </button>
+    </form>
+  
+  
+
+</body>
+
+</html>

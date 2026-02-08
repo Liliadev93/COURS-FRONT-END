@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <title>JAVASCRIPT ET HTML</title>
+
+        <!--mes metas-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Description de la page" />
+        <meta name="keywords" content="mot-clé," />
+        <meta name="author" content="nom" />
+        <meta name="robots" content="index, follow" />
+
+        <!--mes relations css, icon, JS-->
+        <link rel="stylesheet" type="text/css" href="../CSS/default.css" />
+        <link rel="stylesheet" type="text/css" href="../CSS/global.css" />
+        <link rel="stylesheet" type="text/css" href="../CSS/92-JS-le-dom.css" />
+        <!-- <link rel="icon" type="image/x-icon" href="../img/icones/icone.png"> -->
+
+        <!--mes styles-->
+        <style></style>
+    </head>
+
+    <body>
+        <h1>LE DOM</h1>
+
+        <p>
+            le dom est lʼarbe de nos element (de nos balise) relié entre eux
+            selon une structure en arbre et chaque balise est pointable et on
+            peut lui injecter du style. Lʼobjet le plus haut estr "document"
+            puis html puis head puis body ....
+        </p>
+
+        <div class="click-event box">
+            <h4>Quelle est la capitale de la Suisse?</h4>
+            <button id="btn-1">Berne</button>
+            <button id="btn-2">Zurich</button>
+            <p>La bonne réponse est Berne</p>
+        </div>
+
+        <div class="mousemove"></div>
+        <br /><br />
+        <div class="keypress box">
+            <h2>Vous appuyez sur la touche :</h2>
+            <br />
+            <span id="key"></span>
+        </div>
+
+        <nav>
+            <ul>
+                <li>ACCEUIL</li>
+                <li>CONTACT</li>
+                <li>HELLO</li>
+            </ul>
+        </nav>
+        <br /><br />
+        <form action="" class="box">
+            <input type="text" placeholder="Entrer le nom" />
+
+            <select>
+                <option value="selectionner votre lanageg">
+                    Selectionner votre langage favoris
+                </option>
+                <option value="francais">francais</option>
+                <option value="arabe">arabe</option>
+                <option value="anglais">anglais</option>
+            </select>
+
+            <input type="checkbox" id="cgv" />
+            <label for="cgv"> Accepter les CGV </label>
+
+            <input type="submit" value="valider" />
+            <div></div>
+        </form>
+
+        <script src="../JS/script2.js"></script>
+    </body>
+</html>

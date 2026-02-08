@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Element a choix unique ou multiple</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+        
+
+
+    </style>
+
+</head>
+
+<body>
+pour que les radio marche il faut que le name soit le meme pour le groupe de choix en radio<br>
+checked permet de cocher des le chargement de la page lʼoption en question |on peut mettre required ou disabled<br>
+
+<br><br>
+
+<form action="#" method="get">
+    <input type="radio" id="option" name="option" value="valeurOption"> <label>Option</label>
+    <br>
+    <br>
+    <input type="radio" id="option1" name="groupe1" value="valeurOption" checked> <label for="option1">Option</label>
+    <input type="radio" id="option2" name="groupe1" value="valeurOption"> <label for="option2">Option</label>
+    <input type="radio" id="option3" name="groupe1" value="valeurOption"> <label for="option3">Option</label>
+    <br>
+    <br>
+    <input type="checkbox" id="optionA" name="groupeA" value="optionA" checked> <label for="optionA">Option A</label>
+    <input type="checkbox" id="optionB" name="groupeA" value="optionB" disabled> <label for="optionB">Option B</label>
+    <input type="checkbox" id="optionC" name="groupeA" value="optionC" required> <label for="optionC">Option C</label>
+    <br>
+    <br>
+    <button type="submit">Envoyer</button>
+</form>
+  
+
+</body>
+
+</html>

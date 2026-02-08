@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>saisir indicateur temporel</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  min possible mais date au format américain<br>
+  required, disabled, readonly possible <br>
+  semaine et moi : sur firefox ca marche pas sur chrome oui
+  date et heure marche
+  <br><br>
+
+  <form action="#" method="get">
+    <label for="date">date de naissance</label>
+    <input type="date" id="date" name="date" min="2000-01-01" max="2010-12-31" value="2005-01-01">
+    <br><br>
+    <label for="semaine">semaine</label>
+    <input type="week" id="semaine" name="semaine" min="2025-W01" max="2025-W26">
+     <br><br>
+    <label for="annee">Un mois :</label>
+    <input type="month" id="annee" name="annee" value="2001-06">
+     <br><br>
+    <label for="dateheure">Date et heure :</label>
+    <input type="datetime-local" id="dateheure" name="dateheure" value="2020-06-06T15:56">
+     <br><br>
+    <label for="heure">heure :</label>
+    <input type="time" id="heure" name="heure" value="15:56">
+    <br>
+    <br>
+    <button type="submit">Envoyer</button>
+</form>
+  
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Structure de base dʼun formulaire</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+ <h2>method get</h2>
+<!-- attribut action contient lʼurl de la page sur le serveur web qui va traiter données formulaire | target = cible dʼouverture de mon formulaire , dans quel element je vais ouvrir mon formulaire :
+_blank il souvrira sur une page blanche sur un nouvel onglet
+_self il souvrira sur lui meme page courante
+------
+input est lʼélement le plus courant = cʼest un champs de saisie  -->
+    <form action="http://localhost/traitementformulaire.php" method="get" target="_blank">
+        <input type="text" id="nom" name="nom"/>  <!--name = permet dʼidentifier mon champs quand il sera envoyé coté serveur | le contenu envoyé dans ce champs sera identifié grace a name, cʼest ce name qui est placé dans la requete http | il peut etre utilisé plusieurs fois dans la page -->
+        <input type="text" id="prenom" name="prenom"/> 
+        <input type="submit"/> <!-- quand je clique dessus ca mʼouvre un nouvel onglet et ca mʼindique comme url http:// localhost/ traitementformulaire.php?nom=Lilia vu que jʼai saisie lilia uniquement en method get -->
+    </form>
+  <br>
+  <br> 
+  <h2>method post</h2>
+<form action="http://localhost/traitementformulaire2.php" method="post" target="_self">
+        <input type="text" id="nom" name="nom"/>  
+        <input type="text" id="prenom" name="prenom"/> 
+        <input type="submit"/> 
+    </form>
+</body>
+
+</html>

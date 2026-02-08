@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mise en page de grille COMPLEXE</title>
+    <style>
+        /* CSS complet de la réponse précédente */
+        body {
+            font-family: arial, helvetica, sans-serif
+        }
+
+        h2 {
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        #wrapper {
+            margin: 0 auto;
+            width: 800px;
+            background-color: #fff;
+            padding: 15px;
+            border: 1px solid #d5f;
+            text-align: center;
+            box-sizing: content-box;
+        }
+
+        h3,
+        p {
+            font-size: 12px;
+            padding: 0.5em
+        }
+
+        p {
+            font-size: 11px;
+        }
+
+        .row {
+            overflow: hidden;
+            margin: 5px 0;
+            display: flex;
+        }
+
+        .row>.cell {
+            min-height: 120px;
+            background-color: #9ee1ec;
+            box-sizing: border-box;
+            border: 1px solid #ddd;
+        }
+
+        .row>.has-gutter {
+            margin: 0 5px;
+        }
+
+        .row .row {
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        .row .row+.row {
+            margin-top: 5px;
+        }
+
+        .row>.height-double {
+            min-height: 245px;
+        }
+
+        .row>.height-triple {
+            min-height: 370px;
+        }
+
+        .row .col-8 {
+            width: calc(800px - 10px);
+        }
+
+        .row .col-7 {
+            width: calc(700px - 10px);
+        }
+
+        .row .col-6 {
+            width: calc(600px - 10px);
+        }
+
+        .row .col-5 {
+            width: calc(500px - 10px);
+        }
+
+        .row .col-4 {
+            width: calc(400px - 10px);
+        }
+
+        .row .col-3 {
+            width: calc(300px - 10px);
+        }
+
+        .row .col-2 {
+            width: calc(200px - 10px);
+        }
+
+        .row .col-1 {
+            width: calc(100px - 10px);
+        }
+
+        .row .ml0 {
+            margin-left: 0;
+        }
+
+        .row .mr0 {
+            margin-right: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+
+<div id="wrapper">
+<!-- boîtes simples -->
+<div id="grille">
+    <h2>grilles exercice</h2>
+
+    <div class="row">
+        <div class="col-8 cell has-gutter">
+            <h3>rangée 1, boite 1 <br> cellule 1.1 </h3>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="cell col-4 has-gutter">
+            <h3>rangée 2, boite 1 <br> cellule 2.1</h3>
+        </div>
+        <div class="cell col-4 has-gutter">
+            <h3>rangée 2, boite 2 <br> cellule 2.2</h3>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-2 cell has-gutter height-triple">
+            <!-- pas de row, cette cellule n'a pas d'enfant subdivisé dans la grille-->
+            <h3>rangée 3, boite 1 <br> cellule 3.1</h3>
+        </div>
+        
+        <div class="col-6 has-gutter">
+
+            <div class="row">
+                <div class="col-1 cell has-gutter ml0">
+                    <h3>rangée 3, sous-rangée 1 , boîte 1 <br> cellule 3.1.1</h3>
+                </div>
+                <div class="col-2 cell has-gutter height-double">
+                    <h3>rangée 3, sous-rangée 1 , boîte 2 <br> cellule 3.1.2</h3>
+                </div>
+
+                <div class="col-3 has-gutter mr0">
+                    <div class="row">
+                        <div class="col-3 cell has-gutter ml0 mr0">
+                            <h3>rangée 3, sous-rangée 1 , sous-sous-rangée 1, boîte 1 <br> cellule 3.1.1.1</h3>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-1 cell has-gutter ml0">
+                            <h3>rangée 3, sous-rangée 1 , sous-sous-rangée 2, boîte 1 <br> cellule 3.1.2.1</h3>
+                        </div>
+                        <div class="col-2 cell has-gutter mr0">
+                            <h3>rangée 3, sous-rangée 1 , sous-sous-rangée 2, boîte 2<br> cellule 3.1.2.2</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-1 cell has-gutter ml0">
+                    <h3>rangée 3, sous-rangée 2, boîte 1<br> cellule 3.2.1</h3>
+                </div>
+                <div class="col-4 cell has-gutter">
+                    <h3>rangée 3, sous-rangée 2, boîte 2<br> cellule 3.2.2</h3>
+                </div>
+                <div class="col-1 cell has-gutter mr0">
+                    <h3>rangée 3, sous-rangée 2, boîte 3<br> cellule 3.2.3</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="row">
+        <div class="cell col-2 has-gutter">
+            <h3>rangée 4, boite 1 <br> cellule 4.1</h3>
+        </div>
+        <div class="col-3 cell has-gutter">
+            <h3>rangée 4, boite 2 <br> cellule 4.2</h3>
+        </div>
+        <div class="col-3 cell has-gutter">
+            <h3>rangée 4, boite 3 <br> cellule 4.3</h3>
+        </div>
+    </div>
+
+</div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>exemple responsive</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+* {
+     box-sizing: border-box;
+}
+body {
+      font-family: arial, verdana, sans-serif;
+     font-size: 0.65em;
+}
+#wrapper {
+      max-width: 1200px;
+     width: 96%;
+     margin: 1em auto;
+}
+.main-header h1 {
+     font: 3em/4em arial;
+     background: #ededed;
+     text-align: center;
+     margin-bottom: 0.2em;
+     border: 0.01em solid #111;
+}
+.main-nav {
+      background-color: #a32;
+}
+.main-nav li {
+     list-style: none;
+     display: inline-block;
+     font-weight: bold;
+     border-right: 0.1em dashed #ccc;
+     background-color: #a32;
+}
+.main-nav a {
+     display: block;
+      font: 1.8em/2em arial;
+     text-decoration: none;
+      color: #ccc;
+      padding: 0 2em;
+}
+.main-nav a:hover {
+     color: #fff;
+}
+.main-nav li:hover {
+     background-color: #222;
+}
+ .main-header nav {
+      padding-left: 50px;
+}
+
+
+.contenu-un {
+     min-height: 75vh;
+     display: flex;
+}
+.first-article {
+     flex:1 1 0;
+     width: calc(100% / 3);
+     margin: 0.5em 1%;
+     padding: 1%;
+     background-color: #aaa;
+     min-height: 20em;
+}
+.first-article:first-child {
+     margin-left: 0
+} 
+ article:last-child {
+      margin-right: 0
+}
+.first-article h1 {
+     color: #a32;
+     font: 2em/1.3em arial;
+     font-weight: bold;
+     margin-bottom: 5px
+}
+.first-article p {
+      font: 1.5em/1.3em arial;
+      margin-bottom: 10px;
+}
+.contenu-un:after {
+     content: "";
+     height: 0;
+     display: table;
+      clear: both;
+}
+p {
+     font-size: 14px;
+}
+
+
+ .main-footer {
+     background-color: #ededed;
+     padding: 3em 0;
+     text-align: center;
+     margin: 1em 0 0 0;
+     color: #721717;
+     border: 0.1em solid #aaa;
+}
+.main-footer li {
+     display: inline
+}
+.main-footer a {
+     font: 1.2em/1.5em arial;
+     text-decoration: none;
+     color: #222;
+      padding: 0 .5em;
+}
+.main-footer a:hover {
+     color: #f00;
+} 
+
+    </style>
+
+</head>
+
+<body>
+  
+   <div id="wrapper">
+                        <header class="main-header">
+                                   <h1>le blog d'un phoque</h1>
+                                   <nav class="main-nav">
+                                               <ul>
+                                                           <li><a href="#">Accueil</a></li>
+                                                           <li><a href="#">Contact</a></li>
+                                                           <li><a href="#">Blog </a></li>
+                                               </ul>
+                                   </nav>
+                        </header>
+                        <main class="main">
+                                   <section class="contenu-un">
+                                               <article class="first-article">
+                                                           <h1>titre</h1>
+                                                           <p>texte</p>
+                                               </article>
+                                               <article class="first-article">
+                                                           <h1>titre</h1>
+                                                           <p>texte</p>
+                                               </article>
+                                               <article class="first-article">
+                                                           <h1>titre </h1>
+                                                           <p>texte </p>
+                                               </article>       
+                                   </section>
+                        </main>
+                        <footer class="main-footer">
+                                   <ul>
+                                               <li><a  href="#">Contact</a></li>
+                                               <li><a  href="#">Newsletter</a></li>
+                                               <li><a  href="#">Qui sommes-nous ?</a></li>
+                                               <li><a  href="#">FAQ</a></li>
+                                               <li><a  href="#">Sur les réseaux sociaux</a></li>
+                                   </ul>
+                        </footer>
+            </div>
+  
+
+</body>
+
+</html>

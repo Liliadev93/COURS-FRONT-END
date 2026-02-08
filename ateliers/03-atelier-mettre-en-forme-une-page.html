@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Atelier mettre en forme une page biographique</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+    <style>
+        body {
+            color: rgb(94, 94, 94);
+        }
+        .main {
+            margin: 20px auto;
+            border: grey 10px double;
+            border-radius: 10px;
+            width: 800px;
+        }
+
+        .main h1 {
+            text-shadow: 1px 1px 3px white, 5px 5px 0.2em grey, -5px -5px 0.1em grey;
+            text-align: center;
+            letter-spacing: 5px;
+        }
+        .intro {
+            margin: 10px;
+        }
+        .parabio {
+            margin: 20px 10px;
+            column-count: 3;
+            column-rule: 3px grey solid;
+        }
+        .biographie h2,
+        .oeuvres h2 {
+            border-bottom: black 3px solid;
+            margin: 10px;
+            padding-bottom: 3px;
+        }
+        .oeuvres h4 {
+            border-bottom: solid 1px grey;
+            font-weight: normal;
+        }
+
+        /* Styles pour le conteneur des colonnes */
+        .oe1 {
+            columns: 130px 4; /* C'est une syntaxe raccourcie pour column-width et column-count */
+            column-gap: 20px;
+            padding: 10px;
+            column-rule: 3px grey solid;
+        }
+
+        /* Styles pour chaque bloc d'œuvre */
+        .oe1 .oeuvre-item {
+            /* Assurez-vous que chaque item soit une unité dans les colonnes */
+            break-inside: avoid; /* Empêche une œuvre d'être coupée entre deux colonnes */
+            margin-bottom: 1em; /* Espace entre chaque œuvre dans les colonnes */
+        }
+
+        /* Style pour les titres d'œuvres */
+        .oe1 cite {
+            display: block; /* Va maintenant fonctionner comme un bloc à l'intérieur de oeuvre-item */
+            border-bottom: 2px grey solid;
+            margin-bottom: 0.5em; /* Espace sous le titre de l'œuvre */
+            
+            
+        }
+
+        /* Style pour les descriptions d'œuvres (les paragraphes) */
+        .oe1 .oeuvre-item p {
+            margin-top: 0; /* Enlève la marge supérieure par défaut des paragraphes pour un meilleur alignement */
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="main">
+
+        <h1>LÉONARD DE VINCI</h1>
+
+        <p class="intro">
+            <dfn>Léonard de Vinci</dfn> (<time datetime="1452">1452</time>-<time datetime="1519">1519</time>) était un artiste,
+            inventeur, scientifique et polymathe italien de la Renaissance.
+            Il est souvent considéré comme l'un des esprits les plus créatifs et talentueux de l'histoire de l'humanité.
+        </p>
+
+        <div class="biographie">
+            <h2>Biographie</h2>
+            <p class="parabio">
+                Léonard de Vinci est né le <time datetime="1452/04/15">15 avril 1452</time> à <i>Vinci en Italie</i>.
+                Il a reçu une éducation diversifiée, couvrant des domaines tels que les arts, les
+                sciences et les mathématiques. Très tôt, il a montré un talent exceptionnel pour le dessin et la peinture. Il a travaillé comme
+                apprenti auprès de l'artiste florentin Andrea del Verrocchio et a acquis une solide formation artistique.
+            </p>
+        </div>
+
+        <div class="oeuvres">
+            <h2>Oeuvres</h2>
+
+            <div class="oe1">
+                <div class="oeuvre-item">
+                    <cite>La Cène </cite>
+                    <p>Il s'agit d'une fresque emblématique peinte sur le mur du réfectoire du monastère de <i>Santa Maria delle Grazie à Milan</i>.
+                        L'œuvre représente le dernier repas de Jésus avec ses disciples.</p>
+                </div>
+
+                <div class="oeuvre-item">
+                    <cite>La Joconde </cite>
+                    <p>Ce célèbre portrait, également connu sous le nom de Mona Lisa, est considéré comme l'une des peintures
+                        les plus célèbres et énigmatiques de l'histoire de l'art. Il est exposé au musée du <i>Louvre à Paris</i>.</p>
+                </div>
+
+                <div class="oeuvre-item">
+                    <cite>La Vierge aux rochers </cite>
+                    <p>C'est une série de deux peintures représentant la Vierge Marie avec l'enfant Jésus. L'une des versions se trouve
+                        à la <i>National Gallery de Londres</i>, tandis que l'autre est conservée au <i>Louvre</i>.</p>
+                </div>
+
+                <div class="oeuvre-item">
+                    <cite>L'Homme de Vitruve</cite>
+                    <p>Il s'agit d'un célèbre dessin représentant les proportions idéales du corps humain, basé sur les écrits de
+                        l'architecte romain Vitruve.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

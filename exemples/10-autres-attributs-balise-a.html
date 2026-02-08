@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Autres attributs de la balise a</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+a {
+  display: block; 
+}
+a:link {
+  cursor: pointer;
+}
+a:focus {
+  text-decoration: overline red;
+}
+#menu {
+  margin: 20px;
+}
+
+#contenu {
+  border: 2px solid black;
+  width: 200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+#p1:target, #p2:target, #p3:target, #p4:target {
+  border-bottom: red solid 1px;
+}
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+  
+  <div id="menu">
+  <div><a href="#p1" accesskey="A" title="alt + shift + A" tabindex="0">Chapitre A</a></div>
+  <div><a href="#p2" accesskey="B" title="alt + shift + B" tabindex="0">Chapitre B</a></div>
+  <div><a href="#p3" accesskey="C" title="alt + shift + C" tabindex="0">Chapitre C</a></div>
+  <div><a href="#p4" accesskey="D" title="alt + shift + D" tabindex="0">Chapitre D</a></div>
+</div>
+
+  <div id="contenu">
+    <div id="p1">Chapitre A</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu" accesskey="M" title="alt+shift+m">Menu</a></p>
+    
+    <div id="p2">Chapitre B</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu" accesskey="M" title="alt+shift+m">Menu</a></p>
+    
+    <div id="p3">Chapitre C</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu" accesskey="M" title="alt+shift+m">Menu</a></p>
+   
+    <div id="p4">Chapitre D</div>
+    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+    Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+    nisi ut aliquip ex ea commodo consequat. 
+    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum 
+    dolore eu fugiat nulla pariatur.<a href="#menu" accesskey="M" title="alt+shift+m">Menu</a></p>
+  </div>
+  
+
+</body>
+
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Combiner Flexbox et Grid Layout</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+ul  { margin: 0; padding: 0; }
+
+.flex-container {
+    border: 2px solid rgb(137, 211, 189);
+    box-sizing: border-box;
+    background-color: rgba(100, 148, 237, 0.253); 
+    margin: 0 auto;
+    max-width: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center ;
+    /* align-items:center; */
+    gap : 10px;
+    margin-bottom: 50px;
+}
+
+.flex-item {
+    width: 100px; /*soit je met une largeur + word wrap break word (dans a) pour un contenu trop grand comparé a la taille du flex item | 
+    soit je met pas de width et dans ce cas mon flex item sadapte a mon contenu */
+    background-color: azure;
+    border: 3px solid blueviolet;
+    box-sizing: border-box;
+    padding: 10px;
+    list-style: none;
+
+  
+}
+
+.flex-item a {
+    /* border: 1px solid black; */
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+@media screen and (max-width:450px) {
+    .flex-container {
+        display: flex;
+        flex-direction: column;
+    }
+}
+/*
+OU AVEC FLEXBOX SUR FLEX ITEM POUR CENTRER VERTICALEMENT LE CONTENU DANS FLEX ITEM
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+.flex-container {
+    border: 2px solid rgb(137, 211, 189);
+    background-color: rgba(100, 148, 237, 0.253); 
+    margin: 0 auto;
+    max-width: 40%;
+    display: flex; /* Conteneur principal pour les items 
+    flex-flow: row wrap;
+    justify-content: center ;
+    gap : 10px;
+}
+
+.flex-item {
+    width: 100px; 
+    background-color: azure;
+    border: 3px solid blueviolet;
+    box-sizing: border-box;
+    padding: 10px;
+    list-style: none;
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    text-align: center; 
+}
+
+.flex-item a {
+    text-decoration: none;
+     word-break: break-word; 
+    
+}*/
+
+
+/*******************************************************************************************/
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-gap: 1em;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: cornflowerblue;
+    padding: 1em;
+}
+
+.product-item {
+    border: 1px red solid;
+    background-color: pink;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+     /* justify-content: flex-start;  */
+}
+.product-item li {
+    margin: 10px 30px;
+}
+.product-item button {
+    background: linear-gradient(rgb(255, 51, 0), rgb(175, 1, 1));
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 1em;
+    margin-top: auto;
+}
+.product-item img {
+    order: -1;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+  
+<nav>
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#">Item 1 </a></li>
+        <li class="flex-item"><a href="#">Item 2222222 </a></li>
+        <li class="flex-item"><a href="#">Item 3 </a></li>
+        <li class="flex-item"><a href="#">Item 444 </a></li>
+        <li class="flex-item"><a href="#">Item 55555555555 </a></li>
+    </ul>
+</nav>
+
+
+<div id="wrapper">
+    <main class="main grid-container">
+        <article class="product-item">
+            <h1>Lorem ipsum magna nisi.</h1>
+            <p>This is the best computer mineu can bur, if you donʼt have musch money.</p>
+            <ul>
+                <li>Aliqua reprehensifnd ekfjzei irjf zlekgfjel.</li>
+                <li>Aliqua reprehensifnd ekfjzei irjf zlekg.</li>
+                <li>Aliqua reprehensifnd ekfjzei irjf.</li>
+                <li>Aliqua reprehensifnd ekfjzei irjf zl.</li>
+            </ul>
+            <img src="../img/Sans titre.jpg">
+            <button>Adipisicing adipisicing irure.</button>
+        </article>
+
+        <article class="product-item">
+            <h1>Lorem ipsum </h1>
+            <p>This is the best computer mineu can bur, if you donʼt have musch money.</p>
+            <ul>
+                <li>Aliqua reprehensifnd ekfjzei irjf zlekgfjel.</li>
+                <li>Aliqua reprehensifnd ekfjzei irjf zlekg.</li>
+            </ul>
+            <img src="../img/Sans titre.jpg">
+            <button>Adipisicing adipisicing .</button>
+        </article>
+
+        <article class="product-item">
+            <h1>Lorem ipsum magna nisi kejrhfdqfrhg.</h1>
+            <p>This is the best computer mineu can bur, if you donʼt have musch money.
+                ljefdg eoihg j ioe iushkhe eqirguh kjqhfgjhldfq oihfdkhjqdfs
+            </p>
+            
+            <button>Adipisicing .</button>
+        </article>
+
+        <article class="product-item">
+            <h1>Lorem ipsum magna nisi.</h1>
+            <p>This is the best computer mineu can bur, if you donʼt have musch money.</p>
+            <img src="../img/Sans titre.jpg">
+            <button>Adipis.</button>
+        </article>
+
+        <article class="product-item">
+            <h1>Lorem ipsum magna nisi.</h1>
+            <p>This is the best computer mineu can bur, if you donʼt have musch money.
+                ljefdg eoihg j ioe iushkhe eqirguh kjqhfgjhldfq oihfdkhjqdfs
+                ljefdg eoihg j ioe iushkhe eqirguh kjqhfgjhldfq oihfdkhjqdfs
+            </p>
+            
+            <img src="../img/Sans titre.jpg">
+            <button>Adipisicing adipisicing irure gfhjhjg.</button>
+        </article>
+    </main>
+</div>
+
+</body>
+
+</html>

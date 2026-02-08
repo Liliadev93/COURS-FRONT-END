@@ -1,0 +1,15 @@
+
+    bootstrap.js comprend les fonctions JavaScript des éléments de Bootstrap. Il doit être utilisé avec la librairie popper.js ;
+    bootstrap.bundle.js comprend les fonctions JavaScript du fichier bootstrap.js et de la librairie popper.js ;
+    bootstrap.css contient toutes les classes de Bootstrap ;
+    bootstrap-grid.css ne contient que les classes de la grille de Bootstrap ;
+    bootstrap-utilities.css ne contient que les classes liées à la mise en forme de Bootstrap (gestion des alignements, des espacements, etc.) ;
+    bootstrap-reboot.css ne contient que le reboot. Il s’inspire du fichier Normalize et permet de standardiser le comportement de certains éléments HTML avec des styles de base. Ces derniers auront un comportement identique d’un navigateur à l’autre.
+
+Les fichiers avec les extensions .min.js et .min.css (bootstrap.min.js, bootstrap.min.css, etc.) contiennent les mêmes informations que les versions non compressées (extensions .css et .js) et n’ont pas de commentaires.
+
+Ces fichiers sont à privilégier dans le cas d’un site en production, ils sont moins lourds et permettent d’optimiser le temps de chargement des pages.
+
+Les fichiers avec l’extension « .rtl » seront à utiliser pour des sites dont la langue se lit de droite à gauche (comme l’arabe ou l’hébreu).
+
+Les fichiers avec l’extension « .map » permettent de modifier le code source Sass de Bootstrap si on utilise ce préprocesseur. Les outils de développement, comme ceux de Firefox et de Chrome, les utiliseront pour permettre le débogage comme si le code n’était pas compilé. Ils ne sont pas utiles dans le cas d’une utilisation standard de Bootstrap.

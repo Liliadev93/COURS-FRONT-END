@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Les balises pour structurer ma page</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.wrapper {
+    height: 100vh;
+    color: antiquewhite;
+    background-image: url(../img/Fond_Silhouettes_palmiers_3000x2000.jpg);
+    background-size: cover;
+    position: relative;
+}
+header { /*par defaut display block pour ces 3 balises (header main et footer) comme pour div */
+    height: 150px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+}
+header div {
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    /* vertical-align: middle; ne fonctionne pas sur une div , ca ne fonctionne que sur inline inline block et table*/
+    position: relative; /*permet de faire decalage par rapport a la position de depart pour mes images qui seront en position absolute | cʼest pour centrer verticalement les images
+    Ceci ne change pas l’emplacement du div lui-même, mais sert à définir un contexte de positionnement pour ses enfants en absolute.
+    div devient le référentiel pour tous les enfants position: absolute. Sans ça, les images se positionneraient par rapport au body et non pas au div qui est leur parent.*/
+}
+header h1 {
+    font-family: cursive;
+    font-size: 2em;
+    color: rgb(247, 170, 71);
+    /*vu que vertical align ne marche pas voici ce quʼil faut faire pour aligner au centre verticalement le titre*/
+    margin: 0; 
+    padding: 0; /*on retire margin et padding par defaut du h1*/
+    border: none; /*au cas ou*/
+    line-height: 150px; /*150px vu que header fait 150px de height ca va donc le placer au milieu verticalement*/
+    width: 100%;
+    white-space: nowrap; /*evite le passage a la ligne automatique et donc que le titre sorte de son conteneur*/
+    overflow: hidden; /*pour eviter lʼascenseur*/
+    text-overflow: ellipsis; /*pour mettre 3 petit points pour quand la fenetre se reduit */
+}
+header img {
+    width: 100px;
+}
+header div img {
+    position: absolute;
+    left: calc(50% - (100px / 2)); /*100px = taille des img*/
+    top: calc(50% - (100px / 2)); 
+}
+
+header div:nth-child(1) {
+    width: 200px ;
+    height: 100%;
+    float: left;
+}
+header div:nth-child(2) {
+    width: calc(100% - 400px) ; /*400px = 200px div 1 200px div 3 */
+    height: 100%;
+    float: left;
+}
+header div:nth-child(3) {
+    width: 200px ;
+    height: 100%;
+    float: left;
+}
+
+footer {
+   background-color: rgb(0, 0, 0);
+   height: 50px;
+   position: absolute;
+   left: 0;
+   bottom: 0;
+   right: 0;
+}
+
+footer p {
+   text-align: right;
+   margin: 0;
+   padding: 0;
+   border: none;
+   line-height: 50px;
+}
+
+ main {
+   
+    position: absolute;
+    left: 0;
+    top: 150px; /*car mon header fait 150px*/
+    right: 0;
+ }
+
+main aside {
+    background-color: rgba(0,0,0,0.8);
+    
+    width: 200px;
+    float: left;
+    height: calc(100vh - 150px - 50px); /*150 px du header 50 px du footer*/
+}
+
+main section {
+    background-color: rgba(0,0,0,0.4);
+    float: left;
+    height: calc(100vh - 150px - 50px);
+    width: calc(100% - 150px - 50px); 
+}
+
+main aside nav div {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+main aside nav div:hover {
+    background-color: rgba(245, 243, 243, 0.3);
+    cursor: pointer;
+}
+
+
+main section article {
+    background-color: pink;
+    width: 40%;
+    box-sizing: border-box;
+    margin: 20px;
+    padding: 20px ;
+    border: 3px solid rgb(243, 79, 243);
+    border-radius: 20px;
+    float: left;
+}
+
+
+    </style>
+
+</head>
+
+<body>
+  
+    <div class="wrapper"> <!--div qui contient la totalité de ma page-->
+
+        <header> 
+            <div><img src="../img/Animal_singe_300x300.jpg"></div>
+            <div><h1>TITRE DE MON SITE</h1></div>
+            <div><img src="../img/Animal_singe_300x300.jpg"></div>
+        </header> 
+
+
+        <main>
+            <aside> 
+                <nav> 
+                    <div>Menu1</div>
+                    <div>Menu2</div>
+                    <div>Menu3</div>
+                    <div>Menu4</div>
+                </nav>
+            </aside>  
+            <section> 
+                <article> 
+                    <h2>ACTU 1</h2>
+                    <p>lorem ipsum</p>
+                </article> 
+                <article> 
+                    <h2>ACTU 2</h2>
+                    <p>lorem ipsum</p>
+                </article> 
+<!--normalement pour etre plus correct en html on aurait du mettre une section pour actu 1 actu 2 et une section pour a venir-->            
+                <article> 
+                    <h2>A venir</h2>
+                    <p>lorem ipsum</p>
+                </article> 
+            </section> 
+        </main> 
+
+
+        <footer>
+            <p>Mentions légales</p>
+        </footer> 
+         
+    </div>
+  
+    <pre>
+        header : en tete dʼune page web ou dʼune section ou dʼun article = logo titre texte dʼintro , recherche 
+        main : contenu principal dʼune page web | 1seule par page = tout le contenu 
+        footer : pied de page dʼune page ou dʼune section ou dʼun article = contacts droit dʼauteur liens
+        section : contenu dʼune meme thématique = contenu texte listes images 
+        article : contenu autonome et independant dʼune page web ou dʼune section qui a du sens individuellement = blog actu contacts calendrier 
+        aside : partie secondaire ou complémentaire dʼune page web ou dʼune section ou dʼun article = contenu texte liste images bandeau pub menu etc
+        nav : section navigation dʼune page ou dʼune section ou dʼun article : liens de navigation 
+    </pre>
+
+</body>
+
+</html>

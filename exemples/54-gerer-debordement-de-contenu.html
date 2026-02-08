@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gerer debordement de contenu</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+div {
+    float: left;
+    width: 300px;
+    height: 100px;
+}
+.div1 {
+    background-color: yellow;
+}
+.div2 {
+    background-color: pink;
+}
+
+.div2 {
+    overflow: auto; /*par defaut visible = jʼautorise mon texte a deborder de son conteneur | auto = géré automatiquement avec un ascenseur par exemple si debordement | 
+    hidden = je cache le contenu supplémentaire | scroll =en permanence ascenseur visible meme si jʼen ai pas besoin*/
+}
+.div3 {
+    clear: both;
+    height: 225px;
+}
+.div3 table {
+    width: 600px;
+    height: 200px;
+}
+.div3 {
+    overflow-x: scroll; /* x designe lʼaxe horizontal uniquement*/
+}
+
+.div4{
+    clear: both;
+    background-color: greenyellow;
+    height: inherit;
+}
+.p1 {
+    width: 100%; /*100% de ma div pere*/
+    white-space: nowrap; /*pour que la phrase ou yʼa le lien du site soit sur une seule ligne malgré un debordement conséquent*/
+    overflow: hidden;
+    text-overflow: ellipsis; /*pour rajouter des points de suspensions |valable sur une seule ligne*/
+}
+    </style>
+
+</head>
+
+<body>
+  
+    <div class="div1">&nbsp;</div>
+    <div class="div2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.
+    </div>
+    <div class="div3">
+        <table border="1">
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+            <tr><td>A</td><td>B</td><td>C</td></tr>
+        </table>
+    </div>
+    <div class="div4">
+        <p>
+           Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. 
+        </p>   
+        <p class="p1">Rendez vous sur le site : https//www.google.com/</p>
+    </div>
+  
+
+</body>
+
+</html>

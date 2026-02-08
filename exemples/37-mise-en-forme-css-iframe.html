@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>mise en forme css de mon iframe</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+iframe.if1 {
+    width: 50vw;
+    height: 150px;
+    background-color: yellow; /*ne fontionne quʼavec un padding*/
+    margin: 20px;
+    padding: 10px;
+}
+iframe.if2 {
+    border : 10px double blue;
+    border-radius: 20px;
+    box-shadow: 50px 20px 10px red;
+}
+
+
+    </style>
+
+</head>
+
+<body>
+  
+    <h1> mise en forme css de mon iframe</h1>
+
+    par defaut iframe:focus {outline:none;} = quand mon curseur est dessus , pas de bordure<br>
+    et iframe[seamless] {display:block;} = seamless : utilisé pour integrer liframe a la page parente en supprimant les bordures et marges par defaut<br><br>
+
+  <iframe class="if1" src="10-autres-attributs-balise-a.html"></iframe><br><br>
+
+  <iframe class="if2" src="10-autres-attributs-balise-a.html"></iframe><br>
+
+ 
+  
+
+</body>
+
+</html>

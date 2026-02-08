@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>améliorer sémantique tableau</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+.t1 {
+    width: 300px;
+    border: 1px solid black;
+    border-collapse: separate;
+    border-spacing: 10px;
+    background-color: pink;
+}
+.t1 thead tr th { /*pour cibler le th dans le thead*/
+    width: calc(100% / 3);
+}
+.t1 thead tr th, .t1 tfoot tr th{
+    padding:10px; 
+    background-color: #486375;
+    color:#eaeced;
+}
+
+.t1 tfoot tr td {
+    padding: 10px;
+    text-align: center;
+    background-color: #eaeced;
+    color: #486375;
+}
+.t1 tbody tr td {
+    background-color: #eaeced;
+    color: #486375;
+    padding:5px;
+}
+    </style>
+
+</head>
+
+<body>
+  
+  si on analyse la structure complete dʼun tableau on voit quʼen + ligne colones on a des entetes ou des pied de tableau (pour mettre des totaux par exemple) 
+  et on aura une partie contenant les données<br><br>
+  <b>tbody </b>= corps de mon tableau | zone de mon tableau qui contient mes données principales | elle se met automatiquement dans "inspecter"<br><br>
+  <b>head</b> = permet de regrouper les lignes qui contiennent les elements de lʼentete de mon tableau | obligatoirement avant t body | que des tr th mais pas de td<br><br>
+  <b>tfoot</b> = section de pied de tableau | permet de regrouper les lignes qui contiennent les infos de pied de tableaux comme les totaux ou des resumés <br>| attention le tfoot se place par convention avant le tbody : cʼest bizarre mais cʼest comme ca<br>
+  <br>
+<br>
+<br>  
+<table border="1">
+    <tbody>
+        <tr>
+            <td></td><th>C1</th><th>C2</th>
+        </tr>
+        <tr>
+            <th>C3</th><td>C4</td><td>C5</td>
+        </tr>
+        <tr>
+            <th>C6</th><td>C7</td><td>C8</td>
+        </tr>
+    </tbody>
+</table>
+  <br>
+<br>
+<br>  
+<table border="1">
+    <thead>
+        <tr>
+            <th>TH1</th><th>TH2</th><th>TH3</th>
+        </tr>
+    </thead>
+    <tfoot>
+        <tr>
+            <th>TF1</th><th>TF2</th><td>TF3</td>
+        </tr>
+    </tfoot>
+    <tbody>
+        <tr>
+            <td></td><td>C1</td><td>C2</td>
+        </tr>
+        <tr>
+            <td>C3</td><td>C4</td><td>C5</td>
+        </tr>
+        <tr>
+            <td>C6</td><td>C7</td><td>C8</td>
+        </tr>
+    </tbody>
+</table>
+  <br>
+<br>
+<br>  
+<table class="t1">
+    <thead>
+        <tr>
+            <th>NOM</th><th>AGE</th><th>NB</th>
+        </tr>
+    </thead>
+    <tfoot>
+        <tr>
+            <th>TOTAL</th><td colspan="2">123</td>
+        </tr>
+    </tfoot>
+    <tbody>
+        <tr>
+            <td>Lilia</td><td>31</td><td>100</td>
+        </tr>
+        <tr>
+            <td>Yassin</td><td>37</td><td>150</td>
+        </tr>
+        <tr>
+            <td>Julia</td><td>50</td><td>80</td>
+        </tr>
+    </tbody>
+</table>
+
+  
+
+</body>
+
+</html>

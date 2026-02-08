@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Selecteur de negation</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+.d1 * {
+    display: inline-block;
+}
+.d1 *:not(h1) { /*ne pas oublier lʼétoile qui signifie Toutes les balise de la d1*/
+    color: red;
+}
+
+
+.d2 .rouge {
+    color: red;
+}
+.d2 .vert {
+    color: green;
+}
+.d2 .bleu {
+    color: blue;
+}
+
+.d2 span:not(.vert) {
+    font-weight: bold;
+}
+
+
+.d3 li:not(:first-child) { /*ne pas oublier les : dans les parentheses*/
+    color: rgb(151, 232, 247);
+    background-color: cadetblue;
+}
+
+
+
+.d4 p:not(blockquote p) {
+    color: palevioletred;
+}/*ici je cible donc les paragraphe qui ne sont pas des paragraphes dans la balise blockquote*/
+
+
+.animal img {
+    width: 100px;
+}
+.animal img:not(.lion):not(.elephant) { /*ou :not(.lion, .elephant)*/
+    border: 5px red solid;
+}
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <p>le selecteur de negation "not" est un selecteur css qui va permettre de selectionner tous les elements (ou class) qui ne correspondent pas au selecteur spécifié entre parentheses </p>
+    <br>
+    synthaxe : element:not(selecteur exclus) </p>
+    <br>
+    <br>
+    <div class="d1">
+        <h1>Balise H1</h1>
+        <p>Balise p</p>
+        <a> Balise a</a>
+        <span> Balise span</span>
+    </div>
+    <br>
+    <br>
+    <div class="d2">
+        <span class="rouge">Lorem ipsum dolor sit amet consectetur adipisicing elit.</span>
+        <span class="vert">Lorem ipsum dolor sit amet consectetur adipisicing elit.</span>
+        <span class="bleu">Lorem ipsum dolor sit amet consectetur adipisicing elit.</span>
+    </div>
+    <br>
+    <br>
+    <div class="d3">
+        <ol>
+            <li>option1</li>
+            <li>option2</li>
+            <li>option3</li>
+            <li>option4</li>
+        </ol>
+    </div>
+    <br>
+    <br>
+    <div class="d4">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></div>
+        <blockquote><p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></blockquote>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></div>
+        <blockquote><p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></blockquote>
+    </div>
+    <br>
+    <br>
+    <div class="animal">
+        <img class="elephant" src="../img/Animal_elephant_300x300(1).jpg">    
+        <img class="singe" src="../img/Animal_singe_300x300.jpg">    
+        <img class="girafe" src="../img/girafe.jpg">    
+        <img class="lion" src="../img/lion.jpg">    
+    </div>
+    <br>
+    <br>
+    <style>
+        div.tabs {
+            z-index: 0;
+            line-height: 1em;
+            min-height: 150px;
+            position: relative; /* 1 - pour pas que lelement position absolute soit basé sur body mais sur cet element*/
+        }
+        div.tabs > div > a {
+            background: rgb(223, 221, 221);
+            color: black;
+            padding: 0.3em;
+            text-decoration: none;
+        }
+        div.tabs > div > div {
+            background: rgb(223, 221, 221);
+            color: black;
+            padding: 1em;
+            position: absolute; /* 2 - pour que tous les elements contenu se chevauches*/
+            left: 0; /* 3 - les position left right ... pour que le contenu fasse toute la largeur du container*/
+            right: 0;
+            bottom: 0;
+            top: 1.3em; /* 4- obligé sinon on ne verrait plus les onglet tab1 tab2*/
+            z-index: -2;  /*6 - par defaut toutes mes div dans les div sont en z index 2 sauf quand elles sont target par les liens ancré tab 1 tab 2 ...*/
+        }
+        div.tabs > div {
+            display: inline; /* 5 -pour que tab 1 tab 2 tab 3 (onglet) qui se mettent en ligne et en bloc saut de ligne*/
+        }
+        div.tabs > div:target > div { /* je cible les div dans les div a partir du moment ou cʼest target actif (avec les liens ancrés)*/
+            z-index: -1; /* 6 - elles passent devant le z index -2 des quelles sont target*/
+        }
+        div.tabs > div:not(:target) > a { /* celle qui sont pas target sont avec cette mise en forme*/
+            background-color: rgb(102, 100, 74);
+        }
+        
+    </style>
+    <div class="tabs">
+        <div id="tab1">
+            <a href="#tab1">Tab 1</a>
+            <div>Contenu de tab1</div>
+        </div>
+        <div id="tab2">
+            <a href="#tab2">Tab 2</a>
+            <div>Contenu de tab2</div>
+        </div>
+        <div id="tab3">
+            <a href="#tab3">Tab 3</a>
+            <div>Contenu de tab3</div>
+        </div>
+        <div id="tab4">
+            <a href="#tab4">Tab 4</a>
+            <div>Contenu de tab4</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

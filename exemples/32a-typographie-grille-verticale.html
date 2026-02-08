@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Grille verticale typographie</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+/* 
+
+--- FAIT AVEC Vertical Rhythm Tool - http://soqr.fr/vertical-rhythm/ --- 
+           Font-size : 16px  Line-height : 1.5
+
+*/
+
+html {
+    font-size: 62.5%;
+}
+body {
+    font-size: 1.6em;
+    line-height: 1.5;
+}
+p, pre {
+    font-size: 1em; /* equiv 16px */
+    line-height: 1.5;
+    margin: 1.5em 0;
+    text-align: justify;
+}
+h1 {
+    font-size:  1.75em; /* equiv 28px */
+    line-height: 1.7142;
+    margin:  1.7142em 0 .8571em 0;
+    text-align: center;
+}
+h2 {
+    font-size:  1.625em; /* equiv 26px */
+    line-height: 1.8462;
+    margin:  1.8462em 0 .9231em 0;
+    text-align: center;
+}
+
+/* avoid collapsing margins
+you might need this, depending on your design
+*/
+/*
+h1:first-child, 
+h2:first-child, 
+h3:first-child, 
+h4:first-child, 
+h5:first-child, 
+h6:first-child {
+    margin-top: 0;
+}
+*/
+/* avoid last-child bottom margin */
+p:last-child { 
+    margin-bottom: 0; 
+}
+pre:last-child {
+    margin-bottom: 0;
+}
+
+
+/* avoid supp margin on nested elements */
+li p,
+li ul {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+/* you shall not pass */
+ 
+div, 
+p {
+    
+    word-wrap: break-word;
+    -webkit-hyphens: auto;
+    -moz-hyphens: auto;
+    -ms-hyphens: auto;
+    -o-hyphens: auto;
+    hyphens: auto;
+}
+
+pre {
+    white-space: pre-wrap;
+    font-family: consolas, 'DejaVu Sans Mono', courier, monospace;
+}
+
+/*_____*/
+.colonne {
+  font-size: 16px;
+  line-height: 1.5em;   /* base = 24px */
+  font-family: Arial, sans-serif;
+  max-width: 250px;
+  /*border-right: 1px solid black;
+  border-left: 1px solid black;*/
+}
+
+.conteneur {
+  display: flex;        /* deux colonnes côte à côte */
+  gap: 40px;            /* espace entre colonnes */
+  margin: 40px;
+  background: linear-gradient(to bottom, #f3bf30 .1em, transparent .1em); /*pour avoir la grille , a mettre en commentaire*/
+  background-size: 100% 1.5em;  
+}
+figure {
+    display: block;
+    margin:0 auto;
+}
+.grilleimg {
+    
+  display: block;
+  width: 75%; /*pour garder une dimension dʼimage correcte*/   
+  height: 15em;  /*pour garder lʼalignement sur grille verticale attention cʼest du bricolage */
+  margin: 0 auto;
+  margin-top: 72px;
+      
+}
+
+.pcolor{
+    color: rgb(60, 95, 160);
+}
+figure figcaption {
+    margin-right: 32px;
+    text-align: right;
+    font-size: 0.5em;
+    color: gray;
+    font-style: italic;
+}
+
+.italic{
+    font-style: italic;
+    color: rgb(112, 112, 112)
+}
+
+    </style>
+
+</head>
+
+<body>
+  <h1>GRILLE VERTICALE</h1>
+<div class="conteneur">
+
+    <div class="colonne">
+        <h1>Voici un exemple</h1>
+            <p class="pcolor">Ceci est un premier paragraphe d'exemple. Grâce à la grille verticale, 
+            chaque ligne de texte et chaque bloc tombent sur la même base, comme si on écrivait 
+            sur les lignes d’un cahier.</p>
+
+        <h2>deuxieme para</h2>
+            <p class="pcolor">Un deuxième paragraphe dans la première colonne pour montrer 
+            que les marges et espacements respectent bien la grille verticale.<br><br></p>
+            <p class="italic">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Labore laboriosam, natus maxime dolor provident at ab ullam 
+            deserunt consequuntur repudiandae autem pariatur. 
+            Sit provident aperiam quasi recusandae blanditiis cum minus.<br>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Labore laboriosam, natus maxime dolor provident at ab ullam 
+            deserunt consequuntur repudiandae autem pariatur. 
+            Sit provident aperiam quasi recusandae blanditiis cum minus.</p>
+    </div>
+
+    <div class="colonne">
+      
+            <figure> 
+                <img src="../img/lion.jpg" alt="Image exemple" class="grilleimg"> 
+                <figcaption>un lion qui me chabbe de trav</figcaption> 
+            </figure>
+
+        <h2>troisieme para</h2>
+
+            <p class="pcolor">Ce texte est dans la deuxième colonne, placé juste après l’image. <br>
+            pour lʼimage cʼest complexe, là jʼai fais avec les px mais cʼest pas responsive je suppose.
+            L’ensemble reste aligné avec la grille verticale invisible.<br><br></p>
+            <p class="italic">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Exercitationem vero non ad at tempora magnam unde quam nisi, 
+            accusantium aliquam.</p>
+    </div>
+
+    <div class="colonne">
+        <h2 class="pcolor">Explication</h2>
+            <p class="pcolor">L’idée, c’est de donner un rythme régulier au texte d’une page web, un peu comme des lignes de cahier.<br><br>
+
+            Sans grille: chaque bloc (titres, paragraphes, images) crée des espaces différents: le texte ne tombe pas bien en face d’une colonne à l’autre.<br>
+            Avec grille: tout est calé sur la même “ligne de base”: le rendu est plus propre et harmonieux.<br>
+<br>
+            Comment ça marche ?
+<br><br>
+            On choisit une unité de base: c’est la line-height (hauteur de ligne).<br>
+            Exemple : si ton texte fait 16px et que tu mets line-height: 1.5, ça donne 24px.<br>
+            → 24px devient ton unité de grille.<br><br>
+
+            On aligne tout dessus :<br><br>
+
+            Les marges (margin/padding) doivent être des multiples de 24px (24, 48, etc.).<br>
+            Comme ça, chaque titre, paragraphe, image, etc. tombe sur la même ligne invisible.<br>
+<br>
+            Le résultat :<br>
+<br>
+            Les colonnes de texte s’alignent parfaitement.<br>
+            La lecture est plus agréable et “rythmée”.
+                    </p>
+    </div>
+
+</div>
+  
+
+</body>
+
+</html>
+

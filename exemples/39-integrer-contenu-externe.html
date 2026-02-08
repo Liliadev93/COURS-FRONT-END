@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>integrer contenu externe</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+iframe {
+    display: block;
+    border: 5px double blue;
+    margin: 50px;
+    width: 50vw;
+    height: 60vh;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+  <h1>integrer du contenu externe</h1>
+
+  iframe tres pratique pour ajouter du contenu externe a ma page mais precautions à prendre
+
+  <h2>securité</h2>
+  les iframes proviennent dʼune source externe et peuvent contenir du code malveillant<br>
+
+<h2>origine</h2>
+les iframes sont soumises a la politique de même origine,  elles ne peuvent pas acceder directement <br>
+au contenu dʼun autre domaine ni interagir avec le contenu parent si les domaines sont differents: cela peut restreindre certaines fonctionnalités; <br>
+
+<h2> performance</h2>
+peut augmenter le volument de chargement des ressources, affecte les perf globale du site
+
+
+<h2>indexation</h2>
+le contenu a lʼinterieur dʼune iframe ne peuvent pas etre indexé correctement | probleme indexation site
+
+
+<h2>compatibilité</h2>
+les iframes peuvent presenter des problemes de compatibilité avec certains nav ou appareils (rendu responsive)
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d23607.863266373944!2d8.103574403132145!3d33.8802207099092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13
+.1!3m2!1m1!2zMzPCsDUyJzQzLjgiTiA4wrAwNiczMS4wIkU!5e0!3m2!1sfr!2sfr!4v1756117525983!5m2!1sfr!2sfr"
+ allowfullscreen=""></iframe>
+
+  <iframe src="https://www.youtube.com/embed/tR4B5ZVWV4c?si=A_UQAXok8Hg3xOIi" title="YouTube video player" frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</body>
+
+</html>

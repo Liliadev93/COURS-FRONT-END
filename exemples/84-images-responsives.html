@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>IMAGES RESPONSIVES</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+<h1> IMAGE RESPONSIVE </h1>
+
+<h2> Image responsive </h2>
+
+<p>image responsive repond au besoin de sʼadapter aux differents appareils. Donner le choix entres differentes sources dʼimages suivant le profil des appareils.
+    si on utilise la balise img il nʼya pas le choix de sources. il faut egalement penser a differents criteres pour operer un choix entre celles ci.
+</p>
+
+<h3>Choix par la resolution</h3>
+
+<p>il faut definir des points de rupture pour nos pages dans la conception site responsive, il en va de meme pour lʼimage suivant les resolution cibles : <br>
+pour un tel : petite taille | pour une tablette : taille moyenne | pour un ecran : grande taille <br>
+plus l’écran est petit, plus l’image envoyée doit être légère, soit en l’affichant plus petite (même image mais réduite via CSS), soit en envoyant 
+directement un fichier image avec une résolution plus faible (versions multiples). <br>
+Dans les deux cas il faut que lʼimage la plus legere aille a lʼecran le plus petit.
+</p>
+
+<h3>Chois par la lisibilité de lʼimage (consideration esthetiques)</h3>
+
+<p>
+    Dans le passage d'un grand écran à un petit, si on a au départ une grande image, 
+    celle-ci peut se retrouver à ne plus avoir grand intérêt, une fois consultée sur un petit écran.
+    <br>Par exemple si on a un personnage dans un large paysage pour le grand ecran (ce qui est bien) pour un petit ecran tel quʼun telephone, lʼimage
+    ne rendra pas les details et le personnage sera noyé dans le large paysage.<br>
+    - <b>RECADRER</b> : on peut recadrer pour se concentrer sur le personnage en incluant peu de paysage <br>
+    - <b>CHANGER DE RATIO</b> : on peut faire un recadrage plus large en portrait, cʼest a dire on laisse du paysage en haut et en bas du personnage (portrait)
+</p>
+
+<h2>Lʼattribut srcset</h2>
+
+<p>Il permet de laisser le choix au navigateur de telecharger telle ou tell image = gain de temps pour affichage des pages sʼagissant des petits ecrans<br>
+Permet egalkement de choisir la taille de lʼimage mais ce nʼest pas forcement ce que lʼon souhaite ( on  prefere les pourcentages) et pas indiquer quoi que ce soit 
+dans le HTML.</p>
+
+<pre>
+    < img src="image.jpg" 
+    srcset ="
+    image-recadrée.jpg 456w, 
+    image-grande.jpg 960w"
+    alt="personnage" >
+
+    Dans l'attribut srcset, on indique dans l'ordre :
+
+    -le nom de l'image (img/mount-recadre.jpg) ;
+    -la largeur de celle-ci (499w, ici le w veut dire largeur ou width en anglais).
+
+    On fait de même pour la seconde image.
+</pre>
+
+<h3>Largeur des images</h3>
+
+<p>La largeur reelle de lʼimage en prixel est decrite par w <br> 
+dans srcset 1024w = 1024 x 768 px <br>
+C'est cette taille, celle que télécharge le navigateur, que l'on peut modifier par le CSS 
+(ce que l'on fait dans la majorité des cas lorsqu'on réalise des pages responsives). Ce n'est pas la taille d'affichage !
+<br>
+Le navigateur va choisir l'image qui lui semble la plus appropriée à la taille de l'écran.
+</p>
+
+<h3> La densité des images </h3>
+
+<p> La densité des images = autorise lʼappareil a choisir la resolution qui lui convient le mieux, avec x <br>
++ la densité de lʼécran est elevée plus il peut profiter dʼune image a haute densité  </p>
+
+<pre>
+    < img src="image.jpg" 
+    srcset ="
+    image-recadrée.jpg x1, 
+    image-grande.jpg x2"
+    alt="personnage" >
+</pre>
+
+<p>Ici, un écran à haute résolution (densité) peut profiter de l'image à haute densité (x2). 
+    Un écran à basse densité n'est pas obligé de télécharger cette image, le fichier étant beaucoup trop lourd, et peut se contenter de l'image à densité x1.
+</p>
+
+<h3>Lʼattribut sizes</h3>
+
+<p>Permet dʼindiquer la largeur de lʼimage par rapport au viewport ou des medias queries (mais existe meilleure solution): </p>
+
+<pre>
+    < img src="image.jpg" 
+    srcset ="
+    image-recadrée.jpg 456w, 
+    image-grande.jpg 960w"
+    sizes = "100vw"
+    alt="personnage" >
+
+    ou 
+
+    Ici, on bride l'image à partir d'une certaine largeur :
+    < img src="image.jpg" 
+    srcset ="
+    image-recadrée.jpg 456w, 
+    image-grande.jpg 960w"
+    sizes = "(min-width:600px) 50vw, 100vw"
+    alt="personnage" >
+</pre>
+
+<p>Avec ce code, sur un écran d'au moins 600 px, l'image fait la moitié du viewport ; en dessous de 600 px, elle fait toute la largeur. 
+    En effet, en plus de la media query, on indique une taille par défaut. <br>
+Avec sizes, les pourcentages se basent sur la largeur du viewport (pas du parent), 
+ce qui permet au navigateur de choisir automatiquement une version d’image différente selon la taille de l’écran. <br>
+Si tu dis sizes="50vw", ça veut dire « l’image occupe la moitié de l’écran ».
+👉 Et grâce à ça, le navigateur choisit directement le fichier image le plus adapté (plus léger sur petit écran, plus grand sur grand écran).
+
+</p>
+
+<h2>La balise picture </h2>
+
+<h3>Fonctionnement</h3>
+
+<p>Maitrise plus precise et pilotage plus fin de lʼaffichage des images en focntion de la largeur de lʼecran <br>
+doit obligatoirement contenir source et un enfant img :  pour permettre aux navigateurs qui ne comprennent pas de quoi on parle, d’afficher quelque chose.<br>
+balise source permet de réaliser une media query plus efficace que celles que nous avons vues plus haut dans l’attribut srcset. 
+En effet, ce n’est plus le navigateur qui choisit telle ou telle image selon des considérations qui restent assez opaques, 
+ c’est nous qui, pour une taille d’écran souhaitée, indiquons quelle image utiliser et ceci, très précisément.<br>
+egalement possibla dʼafficher une densité dans srcset avec x</p>
+
+<pre>
+    < picture > 
+        < source media="(max-width : 310 px)" srcset ="image-ratio.jpg">
+        < source media="(min-width : 311 px)" srcset ="image-grande.jpg">
+        < img src="image.jpg" alt = "perso" >
+    < / picture>
+
+    ou CSS : 
+    .fond {
+        background : image-set ( image-ratio.jpg 1x, image-grande.jpg 2x)
+    }
+
+</pre>
+
+<h3>Choix type ou format image</h3> 
+<pre>
+    Ce qui est également très intéressant avec la balise < picture>, c’est que l’on peut choisir le format que l’on veut utiliser. En effet, certains formats d’images ne sont pas toujours compris par tous les appareils.
+
+En plus de la triade GIF, JPEG et PNG, on a :
+
+    SVG : format d’image vectorielle pour le web, basé sur le XML. Le plus simple étant de le traiter comme une image et de le réaliser grâce à un logiciel de dessin vectoriel, dont les plus connus sont Illustrator d’Adobe ou Inkscape (logiciel gratuit et open source). Attention toutefois, il peut présenter des failles de sécurité, raison pour laquelle, par exemple, il n’est pas utilisable par défaut sur le CMS Wordpress ;
+    WEBP : format plus léger et de meilleure qualité que le jpeg, aux performances de téléchargement optimisées, lancé par Google. Supporté uniquement par Chrome et Opera à l’heure actuelle, même si les autres navigateurs semblent sur le point de l’adopter ;
+    HEIF : identique à webp, mais lancé par Apple. Encore peu de compatibilité ;
+    JPEG 2000 : peu supporté, sauf par Safari.
+
+Si l’on veut néanmoins utiliser ces formats sans mettre en péril l’affichage d’une image, cela est désormais possible avec l’attribut type.
+
+Quelques remarques quant à la balise <picture> :
+
+    elle doit toujours avoir comme enfant une balise <img>, celle-ci est à placer en dernier ;
+    attention à l’ordre des balises <source>, la première que peut afficher le navigateur sera choisie ;
+    l’attribut srcset fonctionne pour <source> et <img>, mais src fonctionne uniquement avec <img>.
+
+Styliser les images
+
+Quand on stylise les images, il vaut mieux piloter des largeurs d’affichage sur le parent de l’image responsive, soit très souvent sur <picture>. 
+    Il est aussi déconseillé de styliser <picture>.
+
+Ici, on le fait avec des media queries pour rendre la visualisation plus explicite :
+
+<img src="../img/code-cours1.jpeg">
+</pre>
+
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter un libellé sur un element</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  label sert a ssocié la legende avec le champ de saisie, le focus est donné directement sur le champ de saisie des quʼon clique sur le libellé
+<br>
+<br>
+    <form action="#" mathod="get">
+        <label>
+            identifiant : 
+            <input type="text">
+        </label>
+        <br>
+        <br>
+        <label for="mdp">Mot de passe :</label>
+        <input type="password" id="mdp">
+        <br>
+        <br>
+        <label for="description">Description</label> <br>
+        <textarea id="description" placeholder="description a indiquer"></textarea>
+        <br>
+        <br>
+        <label for="civilit">Civilité</label>
+        <select id="civilit">
+            <option>Monsieur</option>
+            <option>Madame</option>
+            <option>Mademoiselle</option>
+        </select>
+        <br>
+        <br>
+        <button type="submit">Envoyer</button>
+    </form>
+  
+
+</body>
+
+</html>

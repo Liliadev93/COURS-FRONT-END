@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Structure de base tableau et attributs table</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  <h1> les tableaux</h1>
+
+  <h2>structure de base table </h2>
+
+  <table>
+    <tr> <!--ligne-->
+        <td>C1</td> <!--colonne-->
+        <td>C2</td>
+    </tr>
+  </table>
+  <br>
+  <br>
+  <br>
+  <table> <!--ici 2 lignes avec tr et 2 colonnes avec td | evidement il faut que les td dans les lignes soient identiques-->
+    <tr> 
+        <td>C1</td> 
+        <td>C2</td>
+    </tr>
+    <tr> 
+        <td>C3</td> 
+        <td>C4</td>
+    </tr>
+  </table>
+  <br>
+  <br>
+  <br>
+  <table> 
+    <tr> 
+        <th>entête colonne 1</th>  <!--entete avec mise en forme par defaut en gras |entete de colonne-->
+        <th>entête colonne 2</th>
+    </tr>
+    <tr> 
+        <td>C1</td> 
+        <td>C2</td>
+    </tr>
+     <tr> 
+        <td>C3</td> 
+        <td>C4</td>
+    </tr>
+  </table>
+  <br>
+  <br>
+  <br>
+  <table>
+    <tr>
+        <td></td><th>entete colonne 1</th><th>entete colonne 2</th>
+    </tr>
+    <tr>
+        <th>entete ligne 1</th><td>C1</td><td>C2</td>
+    </tr>
+    <tr>
+        <th>entete ligne 2</th><td>C3</td><td>C4</td>
+    </tr>
+</table>
+
+<h2>les attributs de table</h2>
+
+<table border="1" width="300px" height="150px"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+<table border="1" align="center" bgcolor="yellow" cellpadding="10" cellspacing="10"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+
+<br>
+  <br>
+  <br>
+  border
+<table border="1" frame="border">  <!--frame permet de controler les bordure de mon tableau | par defaut je suis en frame = " border " ou box-->
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  void
+<table border="1" frame="void"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  above
+<table border="1" frame="above"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  below
+<table border="1" frame="below"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  hsides
+<table border="1" frame="hsides"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  lhs
+<table border="1" frame="lhs"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+rhs
+<table border="1" frame="rhs"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+  vsides
+<table border="1" frame="vsides"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+attribut rules = all
+<table border="1" bgcolor="green" rules="all"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+attribut rules = rows
+<table border="1" bgcolor="green" rules="rows"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+attribut rules = cols
+<table border="1" bgcolor="green" rules="cols"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+attribut rules = none
+<table border="1" bgcolor="green" rules="none"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+
+<br>
+  <br>
+  <br>
+frame + rules
+<table border="1" bgcolor="aqua" frame="vsides" rules="rows"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+<br>
+  <br>
+  <br>
+pour attacher elements a mon tableau pour referencement (ne se voient pas)
+<table border="1" bgcolor="pink" summary="texte assistance" caption="legende de tableau"> 
+  <tr><td></td><th>entete col 1</th><th>entete col 2</th></tr>
+  <tr><th>entete li 3</th><td>C4</td><td>C5</td></tr>
+  <tr><th>entete li 6</th><td>C7</td><td>C8</td></tr>
+</table>
+
+<h2> fusionner lignes et colonnes </h2>
+
+<table border="1" cellpadding="10" bgcolor="grey">
+  <tr>
+    <th colspan="2">H1</th><th>H3</th>
+  </tr>
+  <tr>
+    <td>C1</td><td>C2</td><td>C3</td>
+  </tr>
+  <tr>
+    <td colspan="2">C1</td><td>C3</td> <!--permet de def le nbr de col que la cellule doit occuper en fusionnant horizontalement | ici fusionne la colonne 1 et 2 et decale le reste du contenu ʼC2 et C3-->
+  </tr>
+  <tr>
+    <td colspan="3">C1</td>
+  </tr>
+    <tr>
+    <td rowspan="2">C1</td><td>C2</td><td>C3</td> <!-- permet de def le nbr de ligne que la cellule doit occuper en fusionnant verticalement-->
+  </tr>
+    <tr>
+    <td>C2</td><td>C3</td>
+  </tr>
+  <tr>
+    <td rowspan="2">C1</td><td>C2</td><td>C3</td>
+  </tr>
+  <tr>
+    <td rowspan="2">C2</td><td>C3</td>
+  </tr>
+  <tr>
+    <td>C1</td><td>C3</td>
+  </tr>
+</table>
+attention il faut enlever une balise td si on veut utiliser colspan pour pas decaler le contenu | ici sur 2eme ligne on a supprimé la C2 | 3eme ligne on a sup C2 et C3 
+
+</body>
+
+</html>

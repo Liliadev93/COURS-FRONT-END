@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Initiation aux flexbox | Les regles des flex-container</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+        hr{
+            width: 500px;
+            margin-left: 0;
+            margin-top: 20px;
+        }
+        /*________________________________*/
+        .flex-container{
+            display:flex; /*pour 2eme menu cʼétait display:inline-flex;*/
+            flex-wrap: wrap; /*ou wrap-reverse pour inverser lʼordre dʼapparition des rangées de retour a la ligne dʼitems */ /*nowrap pour forcer les flex items a tenir sur une ligne */
+            margin: 0 auto;
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+        .flex-item{
+            list-style-type:none;
+        }
+       
+
+        .flex-item a {
+            display:block;
+            border: 1px solid #625B48;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+        }
+        .flex-item a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+        }
+        /*__________________________________*/
+        .flex-container2 {
+            display:flex; 
+            flex-direction: column; /*pas besoin de flex wrap*/ /* on peut inverser lʼempilement avec column-reverse*/ /* par defaut flex direction : row ; on peut mettre row-reverse*/
+            margin: 0 auto;
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+          /*__________________________________*/
+        .flex-container3 { 
+            display:flex; 
+            flex-flow: row-reverse wrap; /*propriéré raccourcie de flex direction et flex wrap*/ /*ou column-reverse wrap;*/
+            margin: 0 auto;
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+         /*__________________________________*/
+        .flex-container4 { 
+            display:flex; 
+            flex-flow: row wrap;
+            justify-content: flex-end; /*placement des items a droite*/
+            margin: 0 auto;
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+         /*__________________________________*/
+        .flex-container5 { 
+            display:flex; 
+            flex-flow: row wrap;
+            justify-content: center;  /*placement des item au centre*/
+            margin: 0 auto;
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+          /*__________________________________*/
+        .flex-container6 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: center; 
+            margin: 0 auto;
+            height: 50vh; 
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+          /*__________________________________*/
+        .flex-container7 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: flex-end; 
+            margin: 0 auto;
+            height: 50vh; 
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+           /*__________________________________*/
+        .flex-container8 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: space-between; 
+            margin: 0 auto;
+            height: 50vh; 
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+           /*__________________________________*/
+        .flex-container9 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: space-around; 
+            margin: 0 auto;
+            height: 50vh; 
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+           /*__________________________________*/
+        .flex-container10 { 
+            display:flex; 
+            flex-flow: column nowrap;
+            justify-content: space-evenly; 
+            margin: 0 auto;
+            height: 50vh; 
+            width: 50vw;
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+        /*__________________________________*/
+        .flex-container11 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            margin: 0 auto;
+            width: 50vw;
+            height: 20vh; 
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+        .flex-container12 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: flex-end;
+            margin: 0 auto;
+            width: 50vw;
+            height: 20vh; 
+            background-color: #fff;
+            padding:15px;
+            border: 1px solid #d5f;
+        }
+        /*__________________________________*/
+        .flex-container13 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: flex-end;
+            margin: 0 auto;
+            width: 50vw;
+            height: 20vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+         .flex-item2{
+            list-style-type:none;
+            border:1px solid #625b48;
+            background-color: #ae8964;
+        }
+        .flex-item2 a {
+            display:block;
+            border: 1px solid #625B48;
+            padding: 5px 15px;
+            text-decoration: none;
+            color:#E1ce9a;
+            text-align: center;
+            background-color: #ae8964;
+        }
+        .flex-item2 a:hover {
+            color:#ae8964;
+            background-color: #e1ce9a;
+        }
+        .big {
+            padding:8px 20px;
+            height: 25px;
+        }
+        .bigger {
+            padding:32px 24px;
+            height: 50px;
+        }
+        /*__________________________________*/
+        .flex-container14 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: baseline;
+            margin: 0 auto;
+            width: 50vw;
+            height: 20vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        /*__________________________________*/
+        .flex-container15 { 
+            display:flex; 
+            flex-flow: row nowrap;
+            justify-content: space-between; 
+            align-items: stretch;
+            margin: 0 auto;
+            width: 50vw;
+            height: 20vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        /*__________________________________*/
+        .flex-container16 { 
+            display:flex; 
+            flex-flow: row wrap;
+            justify-content: flex-start; 
+            align-items: flex-end;
+            margin: 0 auto;
+            width: 30vw;
+            height: 80vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        .big1 {
+            width: 100px;
+        }
+        .bigger1{
+            width: 150px;
+        }
+        /*__________________________________*/
+        .flex-container17 { 
+            display:flex; 
+            flex-flow: row wrap;
+            justify-content: flex-start; 
+            align-items: flex-end;
+            align-content: flex-end;
+            margin: 0 auto;
+            width: 30vw;
+            height: 80vh; 
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #d5f;
+        }
+        
+    </style>
+
+</head>
+
+
+
+<body>
+  <h1>Les regles de flex-container</h1>
+  
+  <h2>Premiere approche</h2>
+
+  Modele flexbox = modif ordre dʼapparition simplifié grace a une propriété sur les parents des elements (nom parent : flex-container, enfants directs: flex-items)
+  exemple menu simple composé de 5 liens :
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+
+<h2>Inline flex</h2>
+
+Par defaut flex-container est un elmt bloc avec inline-flex on demande a flex-container de se comporter comme un elmt inline. 
+si on rajoute une span sans changer css (avec display:flex;) on a le menu qui se met en dessous de la span: mais si on change le css en display:inline-flex; 
+la span sʼaligne horizontalement avec le menu. Display:inline-flex rappelle display:inline-block et display:flex rappelle display:block;
+<br>
+<hr>
+<br>
+<b>Pour rappel : </b>
+<br>
+Pour les éléments normaux :<br>
+display: block → L'élément prend toute la largeur disponible et force un retour à la ligne
+display: inline-block → L'élément se comporte comme un bloc mais reste "en ligne" avec les autres éléments
+<br>
+Pour les conteneurs flexbox :<br>
+
+display: flex → Le conteneur flexbox se comporte comme un bloc (prend toute la largeur, force un retour à la ligne)
+display: inline-flex → Le conteneur flexbox se comporte comme un élément inline-block (reste sur la même ligne que les autres éléments)
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <span> Navigation ! </span>
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+
+<h2>Le container-flex et les flex-items</h2>
+
+Pour comprendre modele flexbox : faire distinction entre les regles css sur flex-container et flex-items. 
+Dans tous les cas cʼest le comportement de flex item qui sera modifié.
+Certaines regles css rentrent en conflits avec dʼautres ou les rendent inopérantes. On va donc etudier celles qui se placent dʼabbord sur le flex-container 
+
+
+<h2>Le flux : direction et comportement des lignes ou colonnes</h2>
+
+Par defaut :  les flex-items sont sur une seule rangée au point de depasser flex-container sʼils sont trop nbrx.
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+        <li class="flex-item"><a href="#"> Item 6 </a></li>
+        <li class="flex-item"><a href="#"> Item 7 </a></li>
+        <li class="flex-item"><a href="#"> Item 8 </a></li>
+        <li class="flex-item"><a href="#"> Item 9 </a></li>
+        <li class="flex-item"><a href="#"> Item 10 </a></li>
+        <li class="flex-item"><a href="#"> Item 11 </a></li>
+        <li class="flex-item"><a href="#"> Item 12 </a></li>
+        <li class="flex-item"><a href="#"> Item 13 </a></li>
+        <li class="flex-item"><a href="#"> Item 14 </a></li>
+        <li class="flex-item"><a href="#"> Item 15 </a></li>
+        <li class="flex-item"><a href="#"> Item 16 </a></li>
+        <li class="flex-item"><a href="#"> Item 17 </a></li>
+        <li class="flex-item"><a href="#"> Item 18 </a></li>
+        <li class="flex-item"><a href="#"> Item 19 </a></li>
+        <li class="flex-item"><a href="#"> Item 20 </a></li>
+    </ul>
+</nav>
+
+<br>
+Le flex-container nʼest pas assez large pour contenir tous les flex-items, bien que ceux ci soient reduits au max de leur possibilité. ,<br>
+Il nʼy a quʼune maniere de modif ce comportement : utiliser flex-wrap pour indiquer aux flex-item de passer sur une seconde rangée avec la valeur wrap : 
+<br>
+<hr>
+<br>
+On peut egalement demander a flex-items dʼapparaitre non pas de gauche a droite mais de bas vers le haut en utilisant flex-direction:column
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container2">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+        <li class="flex-item"><a href="#"> Item 6 </a></li>
+        <li class="flex-item"><a href="#"> Item 7 </a></li>
+        <li class="flex-item"><a href="#"> Item 8 </a></li>
+        <li class="flex-item"><a href="#"> Item 9 </a></li>
+        <li class="flex-item"><a href="#"> Item 10 </a></li>    
+    </ul>
+</nav>
+Par defaut la valeur flex-direction est row (cʼest a dire rangée, comme dans le 1er ou 2 eme menu)
+
+<br>
+<br>
+Propriété raccourcie css flex flow: row-reverse wrap; combine flex direction et flex wrap. <b> courant de nʼutiliser que le raccourci flex flow </b>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container3">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+        <li class="flex-item"><a href="#"> Item 6 </a></li>
+        <li class="flex-item"><a href="#"> Item 7 </a></li>
+        <li class="flex-item"><a href="#"> Item 8 </a></li>
+        <li class="flex-item"><a href="#"> Item 9 </a></li>
+        <li class="flex-item"><a href="#"> Item 10 </a></li>    
+    </ul>
+</nav>
+
+<h2>Distribution sur lʼaxe principal</h2>
+
+Axe principal p ê horizontal (cʼest le comportement de flex-direction : row ou row reverse) ou vertical ( flex direction: column ou column reverse)
+<br> Par defaut les flex items se collent a gauche du flex container, on peut leur demander de se placer a droite ou au centre
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container4">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container5">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+Egalement centrage vertical si notre axe principal est vertical : 
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container6">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container7">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+
+<br>
+<br>
+La distribution peut être plus complexe encore :
+
+Avec space-between, il est réparti équitablement entre les flex-items, sachant que les deux extrémités sont placées contre les bords du flex-container.
+
+Avec space-around, l’espace vacant est distribué autour de chaque flex-item de manière égale à droite et à gauche de l’élément, indépendamment de leur position.
+
+Enfin, avec space-evenly, tous les espaces entre les flex-items comme entre les flex-items et les extrémités sont égaux.
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container8">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container9">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container10">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<b>Récapitulatif :
+
+justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;</b>
+
+<h3>distribution sur lʼaxe secondaire avec axe principal unique</h3>
+
+Il peut lui aussi être horizontal (si l’axe principal est vertical) ou vertical (si l’axe principal est horizontal).
+
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container11">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+On peut modifier l’axe secondaire en demandant à nos flex-items de se retrouver à la fin de l’axe secondaire via la propriété align-items (c’est-à-dire, dans notre cas, en bas du bloc, puisque l’axe principal étant horizontal, le secondaire est vertical) :
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container12">
+        <li class="flex-item"><a href="#"> Item 1 </a></li>
+        <li class="flex-item"><a href="#"> Item 2 </a></li>
+        <li class="flex-item"><a href="#"> Item 3 </a></li>
+        <li class="flex-item"><a href="#"> Item 4 </a></li>
+        <li class="flex-item"><a href="#"> Item 5 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+On va voir deux valeurs que nous allons regarder de plus près : baseline et stretch. Mais avant cela, il nous faut intervenir sur nos flex-items pour comprendre ce qui se produit.
+on va rajouter deux classe big et bigger aux flex items du centre
+<br>
+<br>
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container13">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+avec align-items baseline : cʼest la première ligne du texte qui est utilisée comme repère de l’alignement vertical.
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container14">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+avec align-items stretch : Le premier et le dernier élément prennent toute la hauteur. Mais que se passe-t-il pour les deux autres ? Comme ils possèdent une hauteur, ils ne sont pas soumis à stretch. Si nous retirons ces indications de hauteur, toutes seront a la meme hauteur selon le container, juste les items vont etre a differentes hauteur vu quʼon a mis des padding
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container15">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+    </ul>
+</nav>
+<b>Récapitulatif :
+
+align-items: flex-start | flex-end | center | baseline | stretch;</b>
+
+<h2>Distribution sur l'axe secondaire avec axe principal multiple</h2>
+
+Lorsqu’on a plusieurs lignes, la propriété align-items n’est pas suffisante. Regardons en effet ce qu’il se produit avec 12 flex-items aux largeurs différentes :
+
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container16">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+        <li class="flex-item2"><a href="#"> Item 5 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 6 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 7 </a></li>
+        <li class="flex-item2"><a href="#"> Item 8 </a></li>
+        <li class="flex-item2"><a href="#"> Item 9 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 10 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 11 </a></li>
+        <li class="flex-item2"><a href="#"> Item 12 </a></li>
+    </ul>
+</nav>
+<br>
+<br>
+ Par défaut les trois rangées sont réparties sur toute la hauteur. Ici, align-items est peu concluant (elles ne sont d’aucune utilité dans cette situation précise. Cela ne serait pas le cas si l’axe principal était vertical). On va donc utiliser <b>align-content</b> pour piloter l’affichage des flex-items.
+<br>
+<br>
+<nav class="main-nav">
+    <ul class="flex-container17">
+        <li class="flex-item2"><a href="#"> Item 1 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 2 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 3 </a></li>
+        <li class="flex-item2"><a href="#"> Item 4 </a></li>
+        <li class="flex-item2"><a href="#"> Item 5 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 6 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 7 </a></li>
+        <li class="flex-item2"><a href="#"> Item 8 </a></li>
+        <li class="flex-item2"><a href="#"> Item 9 </a></li>
+        <li class="flex-item2 big1"><a href="#"> Item 10 </a></li>
+        <li class="flex-item2 bigger1"><a href="#"> Item 11 </a></li>
+        <li class="flex-item2"><a href="#"> Item 12 </a></li>
+    </ul>
+</nav>
+
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+/*Style par defaut qui se retrouve dans toutes les pages web de mon site,
+ pour passer au dessus du rendu html different selon le nav, 
+ https://www.w3schools.com/cssref/css_default_values.php
+ */
+
+ html {
+    display: block;
+ }
+html:focus{
+    outline: none;
+}
+head {
+    display: none; /*je ne fais pas apparraitre ma balise title dans le nav*/
+}
+title {
+    display: none; 
+}
+link {
+    display: none;
+}
+body {
+    display: block;
+    margin: 8px;
+}
+body:focus{
+    outline: none;
+}
+p{
+    display: block;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    margin-left: 0;
+    margin-right: 0;
+}
+div{
+    display: block;
+}
+span{
+    display: inline;
+}
+a:link 	{
+    color: (internal value);
+text-decoration: underline;
+cursor: auto; 
+}	
+a:visited 	{
+    color: (internal value);
+text-decoration: underline;
+cursor: auto; 
+}	
+a:link:active 	{
+    color: (internal value);
+}
+	
+a:visited:active 	{
+    color: (internal value);
+}

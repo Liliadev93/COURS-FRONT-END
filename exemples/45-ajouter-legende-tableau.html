@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ajouter une legende a un tableau</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+.t1 {
+    width: 300px;
+    border: 1px solid black;
+    border-collapse: collapse;
+    empty-cells: show;
+    background-color: #4c7d68;
+}
+.t1 thead tr th {
+    width: calc(100% / 3);
+}
+.t1 thead tr th, .t1 tfoot tr th, .t1 tr th {
+    padding: 10px; 
+    background-color: #486375 ;
+    color:  #eaeced;
+}
+.t1 tfoot tr td {
+    padding: 10px;
+    text-align: center;
+    background-color: #eaeced;
+    color: #486375;
+}
+.t1 tbody tr td {
+    background-color: #eaeced;
+    color: #486375;
+    padding: 5px;
+}
+.t1 caption {
+    text-align:left;
+    padding: 5px;
+    border: 5px double black;
+    margin: 10px;
+    
+}
+.t1 caption.titre {
+    caption-side: top; /*par defaut top*/
+}
+.t1 caption.legende {
+    caption-side: bottom; 
+}
+
+    </style>
+
+</head>
+
+<body>
+<table class="t1" border="1"> 
+    <caption>Titre de mon tableau </caption>
+    <tr><td>&nbsp;</td><th>C1</th><th>C2</th></tr>
+    <tr><th>C3</th><td>C4</td><td>C5</td></tr>
+    <tr><th>C6</th><td>C7</td><td>C8</td></tr>
+</table>
+  <br>
+  <br>
+<table class="t1" border="1">
+        <caption class="titre">Titre de mon tableau 2</caption> 
+        <caption class="legende">legende de mon tableau 2</caption>
+
+    <thead>
+        <tr><th>NOM</th><th>AGE</th><th>NB</th></tr>
+    </thead>
+    <tfoot>
+        <tr><th>TOTAL</th><td colspan="2">182</td></tr>
+    </tfoot>
+    <tbody>
+        <tr><td>AAAA</td><td>12</td><td>100</td></tr>
+        <tr><td>BBBB</td><td>18</td><td>80</td></tr>
+        <tr><td>CCCC</td><td>24</td><td>2</td></tr>
+    </tbody>
+</table>
+  
+
+</body>
+
+</html>

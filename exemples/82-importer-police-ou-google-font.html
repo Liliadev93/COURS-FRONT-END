@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Importer une pol de caractere ou une google font</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+    <!--google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap" rel="stylesheet">
+
+  <!--mes styles-->
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+@font-face {
+    src: url(../font/mochesa/Mochesa.ttf) format("truetype"), url(../font/mochesa/Mochesa.otf) format("opentype"); /*pour woff format woff , woff2 format woff2*/
+    font-family: "maPolice";
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    src: url(../font/troll-bait/Troll\ Bait.otf) format("opentype");
+    font-family: "maPolice2";
+    font-weight: normal;
+    font-style: normal;
+}
+
+/**********/
+table {
+    border-collapse: collapse;
+}
+tbody > tr td{
+    padding: 5px;
+}
+tbody tr:nth-child(even) {
+    background-color: aliceblue;
+}
+tbody tr:nth-child(odd) {
+    background-color: rgb(154, 201, 223);
+}
+
+thead tr {
+    background-color: rgb(0, 110, 255);
+    color: white; 
+    font-family: "maPolice";
+    font-size: 25px;   
+}
+
+/*-------*/
+
+p.police1 {
+    font-family: "maPolice";
+    font-size: 40px;
+}
+p.police2 {
+    font-family: "maPolice2";
+    font-size: 65px;
+}
+
+.a1 {
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 65px;
+}
+
+.a2 {
+    font-family: "Nosifer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 45px;
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Police</th><th>Extension</th><th>Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><th>Web Open Font Format</th><th>WOFF</th><td>Prise en charge par tous les nav modernes. Compressé et optimisé pour un chargement rapide, format priviligié pour dev web</td></tr>
+            <tr><th>Web Open Font Format 2</th><th>WOFF2</th><td>Prise en charge par tous les nav modernes mais pas par les anciens. version améliorée et +compressée de WOFF</td></tr>
+            <tr><th>True type Font</th><th>TTF</th><td>Moins optimisée pour web, bonne compatibilité nav anciens</td></tr>
+            <tr><th>Open Type Font</th><th>OTF</th><td>Prise en charge par la pluspart des nav modernes mais + volumineux en taille de fichier</td></tr>
+            <tr><th>Embedded Open Type</th><th>EOT</th><td>Principalement utilisé par les anciennes version dʼI.E. peu utilisé aujourdhui</td></tr>
+        </tbody>
+    </table>
+  
+  <br><br><br><br>
+    <p class="police1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. </p>
+    <BR><BR>
+    <p class="police2">Lorem ipsum dolor sit amet </p>
+    <br><br>
+
+    <article class="a1">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</article>
+
+    <article class="a2">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</article>
+</body>
+
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" id="acceuil">
+    <title>Atelier Utiliser une vidéo en fond de page</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+ /* body {
+  height: 1500px;
+
+ }  */
+/*____FOND VIDEO____*/
+.fondvideo {
+  position: fixed;
+  z-index: -1;
+}
+.fondvideo video {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+}
+/*____MENU____*/
+.main-menu {
+  position: fixed;
+  top: 30px;
+  left: 30px;
+  right: 30px;
+  background-color: rgba(0,0,0,0.5);
+  padding: 20px;
+}
+.main-menu:hover {
+  background-color: rgba(0,0,0,1);
+}
+.main-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.main-menu li {
+  background-color: rgba(255,255,255,0.3);
+  padding: 10px 40px;
+}
+.main-menu li:hover {
+   background-color: rgba(0,0,0,1);
+}
+.main-menu a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.2em;
+
+}
+
+/*____PANNEAU GAUCHE____*/
+.panneau-gauche {
+  position: absolute;
+  top: 200px;
+  left: 30px;
+  width: 500px;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  padding: 20px;
+}
+.panneau-gauche h2 {
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+/*____PANNEAU DROIT____*/
+.panneau-droit {
+  position: absolute;
+  top:200px;
+  right: 30px;
+  width: 500px;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  padding: 20px;
+}
+.panneau-droit h2 {
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+.panneau-droit .controls{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.panneau-droit .controls a {
+  background-color: rgba(255,255,255,0.3);
+  padding: 10px 90px;
+  text-decoration: none;
+  color: white;
+}
+.panneau-droit .controls a:hover {
+  background-color: rgba(0,0,0,0.5);
+}
+
+    </style>
+
+</head>
+
+<body>
+  
+<div class="fondvideo">
+  <video id=mavideo src="../videos/Video_piston_or_1920x1080.mp4" type="video/mp4" title="une belle vidéo" loop muted autoplay>Votre navigateur ne prend pas en charge la vidéo</video>
+</div>
+
+<nav class="main-menu">
+  <ul>
+    <li><a href="#acceuil"> Acceuil </a></li>
+    <li><a href="#menu1"> Menu 1 </a></li>
+    <li><a href="#menu2"> Menu 2 </a></li>
+    <li><a href="#menu3"> Menu 3 </a></li>
+    <li><a href="#menu4"> Menu 4 </a></li>
+  </ul>
+</nav>
+
+<div class="panneau-gauche">
+  <div id="menu1">
+      <h2>MENU 1</h2>
+      <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora
+          beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas
+          accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti
+          voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis
+          soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur
+          adipisicing elit.</p>
+    
+    </div>
+  <div id="menu2">
+    <h2>MENU 2</h2>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+    </div>
+  <div id="menu3">
+    <h2>MENU 3</h2>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+    </div>
+  <div id="menu4">
+    <h2>MENU 4</h2>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti 
+        voluptatibus molestiae tempora beatae sunt inventore eum possimus tenetur quia excepturi blanditiis 
+        soluta repellat consequatur voluptas accusamus doloremque enim. Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit.</p>
+    </div>
+</div>
+
+<div class="panneau-droit">
+    <h2>PISTONS OR</h2>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo, est corrupti voluptatibus molestiae tempora 
+        beatae sunt inventore eum possimus tenetur quia excepturi blanditiis soluta repellat consequatur voluptas 
+        accusamus doloremque enim. .</p>
+    <div class="controls">   
+      <a href="#" onclick="document.getElementById('mavideo').play()">PLAY</a> 
+      <a href="#" onclick="document.getElementById('mavideo').pause()">PAUSE</a>
+    </div> 
+</div>
+  
+
+</body>
+
+</html>

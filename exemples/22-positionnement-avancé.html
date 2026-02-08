@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Positionnement avancé avec display</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+p.cours {
+    font-size: 1.3em;
+    font-weight: 600;
+    font-style: italic;
+    background-color: khaki;
+}
+/**************/
+.menu1 li {
+    display: inline;
+}
+.menu1 a {
+    display: block;
+    text-decoration: none;
+    width: 240px;
+    padding: 5px;
+    border: 1px solid blue;
+}
+
+.vignettes-container1 .vignette1 {
+    display: inline; /*le p qui est par defaut block se transforme en ligne MAIS NE POSSEDE PLUS DE LARGEUR, le width juste apres est inutile*/
+    width:150px;
+    border: 1px solid red;
+}
+/********************/
+.menu2 {
+    
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.menu2 li {
+    display: inline-block;
+    margin: 0;
+   
+}
+.menu2 a {
+    display: block;
+    text-decoration: none;
+    padding: 5px 15px;
+    border: 1px solid blue;
+    color: purple;
+    text-align: center;
+    background-color: #ddd;
+}
+.menu2 a:hover {
+    color: #ddd;
+    background-color: purple;
+}
+.vignettes-container2 .vignette2 { /*ou alors .vignettes-container2 .vignette2:first-child UNIQUEMENT POUR BACKGROUND COLOR*/
+    display: inline-block; 
+    width:250px;
+    border: 1px solid red;
+    vertical-align: middle;
+    margin: 0;
+    padding: 0;
+}
+.vignettes-container2 .vignette2:first-child{
+    background-color: aqua;
+}
+.vignettes-container2 .vignette2:nth-child(2) {
+    background-color: cadetblue;
+} 
+.vignettes-container2 .vignette2:last-child {
+    background-color: cornflowerblue;
+}
+
+/*********************/
+.vignettes-container3 {
+    display: table; /* si on rajoute pas ca cʼest le contenu qui pilote la largeur des colonnes: en mettant display table + un width : peu importe le contenu la colonne sans width va prendre tout lʼespace dispo
+    en revanche si on ne met aucune indication de largeur des colonnes cʼest bien le contenu qui va piloter les largeur: il existe donc un table-layout : fixed pour donner la meme largeur aux 3 colonnes automatiquement*/
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 10px;
+    border-collapse: separate;
+}
+
+.vignettes-container3 .vignette3 { 
+    display: table-cell; 
+    /* width:250px; */
+    vertical-align: middle;
+    margin: 0;
+    padding: 20px;
+}
+.vignettes-container3 .vignette3:first-child{
+    background-color: aqua;
+    /* width: 250px; */
+}
+.vignettes-container3 .vignette3:nth-child(2) {
+    background-color: cadetblue;
+} 
+.vignettes-container3 .vignette3:nth-child(3) {
+    background-color: rgb(31, 80, 216);
+} 
+.vignettes-container3 .vignette3:last-child {
+    background-color: cornflowerblue;
+    /* width: 250px; */
+    border-left:25px solid antiquewhite;
+    border-width: 0px 0px 0px 25px; /*pour effacer la petite trainee bleue en haut et en bas*/
+}
+
+/******************/
+
+.vignettes-container4 {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 10px;
+    border-collapse: separate;
+}
+
+.vignettes-container4 .vignette4 { 
+    display: table-row; /*au lieu de table cell qui simule des cellule donc colonne table row simule des rangées*/
+    border: 1px solid #ddd;
+    vertical-align: middle;
+    margin: 0;
+    /* padding: 20px; le padding ne fonctionne plu ici tout comme le margin ne fonctionne pas pour les table-cell*/
+}
+.vignettes-container4 .vignette4:first-child{
+    background-color: aqua;
+    
+}
+.vignettes-container4 .vignette4:nth-child(2) {
+    background-color: cadetblue;
+} 
+.vignettes-container4 .vignette4:nth-child(3) {
+    background-color: rgb(31, 80, 216);
+} 
+.vignettes-container4 .vignette4:last-child {
+    background-color: cornflowerblue;
+    
+    border-left:25px solid antiquewhite;
+    border-width: 0px 0px 0px 25px; 
+}
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+    <p class="cours">A lʼinstinct on aurait tendance a ce dire que pour faire des items allignés horizontalement il faut mettre sur li un inline et sur a un block : <br>
+     
+    - d'une part, un élément peut passer indifféremment de bloc à en ligne;<br>
+     -d'autre part, on ne peut combiner un parent inline et un enfant block pour réaliser un colonnage. 
+    En effet, les éléments inline vont bien se placer de droite à gauche, mais leurs enfants, étant blocs, vont forcer l'empilement vertical.<br>
+    donc il faut faire inline block pour aligner les item et les vignettes horizontalement en leur donnant une largeur ! <br>
+    si on veut que les elements soient collés entre eux on rajoute un commentaire 
+</p>
+
+    <br><br>
+    <div id="wrapper1">
+        <ul class="menu1">
+            <li><a href="#">Item 1</a></li>
+            <li><a href="#">Item 2</a></li>
+            <li><a href="#">Item 3</a></li>
+        </ul>
+
+        <div class="vignettes-container1">
+            <p class="vignette1">
+                UN
+            </p>
+            <p class="vignette1">
+                DEUX
+            </p>
+            <p class="vignette1">
+                TROIS
+            </p>
+        </div>
+    </div>
+    <br><br><br>
+
+    <h2>Display : inline-block</h2>
+
+        <div id="wrapper2">
+            <ul class="menu2">
+                <li><a href="#">Item 1</a></li><!--
+                --><li><a href="#">Item 2</a></li><!--
+                --><li><a href="#">Item 3</a></li>
+            </ul>
+
+            <div class="vignettes-container2">
+                <p class="vignette2">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! 
+                </p><!--
+                --><p class="vignette2">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit!
+                </p><!--
+                --><p class="vignette2">
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                    voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                    temporibus illum, quaerat numquam.
+                </p>
+            </div>
+        </div>
+
+
+    <h2>Display : table-cell</h2>
+
+
+
+    <p class="cours">Avantages de table-cell : <br>
+    <u> Largeur flexible : </u>si deux cellules ont une largeur fixe, la troisième prend automatiquement l’espace restant. 
+    si on enleve du texte a la vignette n°2 elle va etre plus petite que les deux colonnes dont la largeur a été definie, 
+    donc la largeur est pilotée par la quantité de contenu quʼelle contient si pas de largeur definie<br>
+    <u> Hauteur uniforme :</u> toutes les cellules d’une ligne prennent la hauteur de la cellule la plus haute.<br>
+    <u> Alignement vertical :</u> on peut utiliser vertical-align pour positionner le contenu en haut, au milieu ou en bas. 
+<br><br> Donc ici pour donner la meme width aux colonnes sans les determiner a lʼinterieur meme des colonnes on fait : <br>
+dans le parent on met <u>display table + table-layout</u> : fixed et dans les colonnes enfants on met display table-cell <br>
+si on enleve ou on ajoute une colonne cʼest pareil .<br><br>
+si on veut aerer les colonnes on utilise <u>border-spacing : 10px;</u> si possible avec border-collapse separate  dans lʼelement parent<br>
+si je veux des marges differentes je peux utiliser toujours le border-spacing dans le parents + dans la colonne ou on veut une marge differente : border-left:25px solid #fff (couleur background)<br>
+cela simule des tailles de marges en utilisant la même couleur pour la bordure et le fond </p>
+
+
+
+    <div id="wrapper2">
+            <ul class="menu2">
+                <li><a href="#">Item 1</a></li><!--
+                --><li><a href="#">Item 2</a></li><!--
+                --><li><a href="#">Item 3</a></li>
+            </ul>
+        <div class="vignettes-container3">
+            <p class="vignette3">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! 
+            </p>
+            <p class="vignette3">
+                 Lorem ipsum dolor
+            </p>
+            <p class="vignette3">
+                HEY YA !!!
+            </p>
+            <p class="vignette3">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+            </p>
+        </div>
+    </div>
+
+    <h2>display : table-row</h2>
+
+    <p class="cours">
+        Au lieu de simuler des cellules de tableau  (table-cell), on va simuler des rangées (table-row).<br>
+        inconvénient : le positionnement absolu n'est pas géré correctement avec display:table-row ou display:table-cell.<br>
+        mais cette facilité de passer dʼune presentation verticale a horizontale est un outil interessant pour mise en page responsive
+
+    </p>
+
+    <div id="wrapper2">
+            <ul class="menu2">
+                <li><a href="#">Item 1</a></li><!--
+                --><li><a href="#">Item 2</a></li><!--
+                --><li><a href="#">Item 3</a></li>
+            </ul>
+        <div class="vignettes-container4">
+            <p class="vignette4">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! 
+            </p>
+            <p class="vignette4">
+                 Lorem ipsum dolor
+            </p>
+            <p class="vignette4">
+                HEY YA !!!
+            </p>
+            <p class="vignette4">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores a culpa officia nihil recusandae, 
+                voluptatum dolores doloremque aut dolorem voluptatem sit! Eos voluptatem voluptate fugit eius 
+                temporibus illum, quaerat numquam.
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>taille min et max</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+        .sommaire{
+            width: 300px;
+            margin: 20px auto;
+            border: double purple 10px;
+            border-radius: 15px ;
+            padding-bottom: 20px;
+            padding-top: 20px;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .ligne{
+            width: 100%;
+            padding: 0px;
+        }
+
+        .listeol{
+            list-style-type: upper-roman;
+            padding-bottom: 10px;
+            padding-top: 10px;
+        }
+
+        .listealpha{
+            list-style-type: lower-alpha;
+        }
+
+        h1{
+            text-align: center;
+            color: white;
+            letter-spacing: 5px;
+            text-shadow: 1px 1px 2px black, 5px 5px 0.2em red, -3px -3px 0.2em rgb(98, 0, 255);
+        }
+
+        .listechiffreromain{
+            padding-left: 0px;
+            list-style-position: inside; /*ne pas oublier !!!!!*/
+        }
+        ul{
+            margin: 1em;
+        }
+         ol{
+            margin: 1em;
+        }
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+  
+  <div class="sommaire">
+    <h1>SOMMAIRE</h1>
+
+    <ol class="listechiffreromain">
+        <li class="listeol">Géographie
+            <ul>
+                <li>Belgique</li>
+                <li>France</li>
+                <li>Italie</li>
+            </ul>
+        </li>
+    
+<hr class="ligne">
+    
+        <li class="listeol">Toponymie
+            <ul>
+                <li>Belgique</li>
+                <li>France</li>
+                <li>Italie</li>
+            </ul>
+        </li>
+    
+<hr class="ligne">
+    
+        <li class="listeol">Histoire
+            <ul>
+                <li>Belgique</li>
+                <li>France
+                    <ol>
+                        <li class="listealpha">Préhistoire</li>
+                        <li class="listealpha">Moyen-age</li>
+                        <li class="listealpha">Renaissance</li>
+                    </ol>
+                </li>
+                <li>Italie</li>
+            </ul>
+        </li>
+    </ol>
+
+  </div>
+  
+
+</body>
+
+</html>

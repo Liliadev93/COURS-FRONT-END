@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Regrouper plusieurs elements</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+.f1 {
+    border: 2px solid #0099cc;
+    border-radius: 10px;
+    padding: 25px;
+    padding-top: 40px;
+
+    position: relative;
+}
+.f1 legend {
+    font-size: 20px;
+    background-color: #0099cc;
+    border-radius: 10px;
+    padding: 5px;
+    color: aliceblue;
+
+    position: absolute;
+    left: 50px;
+    top: -10px;
+}
+
+    </style>
+
+</head>
+
+<body>
+  fieldset = encadrer et regrouper plusieurs champs ou element de formulaire | a par defaut des bordures qui entoure ce regroupement<br>
+  legend = permet de mettre un titre a ce regroupement | on peut ne pas mettre ce legend mais la bordure sera toujours la
+<br>
+<br>
+
+<form action="#" method="get">
+    <fieldset class="f1">
+        <legend>Informations personnelles</legend>
+        <label for="nom">Nom : </label><input type="text" id="nom" name="nom">
+        <br>
+        <label for="prenom">Prenom : </label><input type="text" id="prenom" name="prenom">
+    </fieldset>
+
+
+    <br>
+    <button type="submit">Envoyer</button>
+</form>
+  
+
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Organiser page a lʼaide dʼun tableau</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+table {
+    width: 100%;
+    height: calc(100vh - 16px); /*16 px = marge par defaut du body qui est de 8 px en haut et 8 px en bas*/
+    background-image: url(../img/Live-your-dreams.png);
+    background-size: cover;
+    color: aliceblue;
+    border-collapse: collapse;
+}
+
+tr.entete{
+    height: 150px;
+    background-color: black;
+    text-align: center;
+}
+tr.pied{
+    height: 50px;
+    text-align: right;
+    background-color: black;
+    color: antiquewhite;
+    
+}
+tr.pied td.texte {
+    padding-right: 20px;
+}
+
+
+img {
+    width: 150px;
+}
+
+.titre {
+    font-family: cursive;
+    color: antiquewhite;
+    font-size:2em ;
+    text-align: right;
+    padding-right: 20px;
+}
+
+tr.corps {
+    text-align: left;
+    vertical-align: top;
+    
+}
+tr.corps td.nav {
+    background-color: rgba(255,255,255,0.3);
+}
+tr.corps td.contenu {
+    padding: 20px;
+}
+
+
+    </style>
+
+</head>
+
+<body>
+  
+    <table border="0">
+        <colgroup>
+            <col style="width: 200px;">
+            <col>
+            <col style="width: 200px;">
+        </colgroup>
+        <tr class="entete">
+            <td><img src="../img/Animal_singe_300x300.jpg"></td>
+            <td colspan="2" class="titre">Le Royaume des singes</td>
+            
+        </tr>
+        <tr class="corps">
+            <td class="nav">
+                <ul>
+                    <li>Menu1</li>
+                    <li>Menu2</li>
+                    <li>Menu3</li>
+                    <li>Menu4</li>
+                </ul>
+            </td>
+            <td colspan="2" class="contenu">
+                Contenu principal de mon site
+            </td>
+        </tr>
+        <tr class="pied">
+            <td colspan="3" class="texte">Mentions légales</td>
+        </tr>
+    </table>
+  
+  
+
+</body>
+
+</html>

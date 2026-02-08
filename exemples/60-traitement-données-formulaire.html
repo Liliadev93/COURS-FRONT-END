@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Traitement des données des formulaires</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+
+
+    </style>
+
+</head>
+
+<body>
+  
+  <h1> Traitement des données des formulaires</h1>
+
+  <p>Les formulaires = element essentiels pour pouvoir collecter des infos aupres des utilisateurs. ces données utilisée pour pouvoir faire commande, inscription site web ... </p>
+
+  <h2> Processus dʼéchange via formulaire</h2>
+  
+    <p>
+        le serveur web va envoyer au client une page web contenant le formulaire qui va sʼafficher sur le navigateur.<br>
+        lʼutilisateur va remplir le formulaire et le soumettre en cliquant sur le boutton submit.<br><br>
+
+        les données sont alors envoyées au serveur a une adresse spécifique sous la forme dʼune requete http ou https<br>
+        a la reception des données, les infos vont etre traitées en utilisant un script écrit dans un langage de prog dependant du serveur web (php c# python node.js java)<br>
+        ce script peut realiser differente tache en fonction de la logique metier de lʼapplication . il peut enregistrer les donnes dans une base de donnée , envoyer un email, generer un document...<br><br>
+
+        une reponse html css javascript est egalement construite pour valider le bon traitement des données coté serveurs<br>
+        cette rep est alors renvoyé coté client sous la forme dʼune reponse http<br>
+        le nav peut alors afficher la reponse serveur sur le bon traitement des données envoyées<br>
+    </p>
+    <img src="../img/formulaire1.png" width="70%">
+
+    <h2>Formulaire HTML</h2>
+
+    <p>
+        tous les elements html permettant de renseigner des données a envoyer a mon serveur doivent etre contenu a lʼinterieur dʼune balise form<br>
+        lʼattribut action permet de determiner lʼurl vers laquelle les données du formumlaire seront envoyées.<br>
+        Rien ne mʼempeche dʼavoir plusieurs balise form sur une meme page qui auront des attribut action differents =<br><br>
+        method determine comment les données sont envoyées<br>
+    </p>
+
+<pre>method="get" : données sont ajoutées a lʼurl (visibles)
+ex https : // monserveur.com / traitementformulaire.php?nom=doe&prenom=john
+
+method="post" : données sont transmises et incluses dans corps de la requete (non visible) + securisé</pre>
+
+<p>il faut obligatoirement un bouton de soumission du formulaire avec par exemple button ou input de type submit | en cliquant sur ce bouton jʼenvoie les données vers mon serveur web</p>
+
+<img src="../img/formulaire2.png">
+
+</body>
+
+</html>

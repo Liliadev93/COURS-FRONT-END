@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>les listes</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+        /* style par defaut des listes
+
+        ul{
+            display: block;
+            list-style-type: disc; forme de ma puce ici petit rond noir
+            margin-top: 1em; 
+            margin-bottom: 1em;
+            margin-left: 0;
+            margin-right: 0;
+            padding-left: 40px; indentation
+        }
+
+        ol{
+            display: block;
+            list-style-type: decimal;  ici numéro
+            margin-top: 1em; 
+            margin-bottom: 1em;
+            margin-left: 0;
+            margin-right: 0;
+            padding-left: 40px; indentation
+        }
+
+        li{
+            display: list-item;
+        }
+            
+        dl{
+            display: block;
+            margin-top: 1em; 
+            margin-bottom: 1em;
+            margin-left: 0;
+            margin-right: 0;
+        }
+
+        dt{
+            display: block;
+        }
+
+        dd{
+            display: block; 
+            margin-left: 40px;
+        }
+
+        */
+
+        .liste1{
+            list-style-type: ; /*par defaut disc mais : circle, square*/ /*on peut aussi mettre decimal ...*/
+        }
+
+        .liste2{
+            list-style-type: ; /*par defaut decimal : decimal-leading-zero, upper-latin ou alpha, lower-latin ou alpha, upper-roman, lower-roman, lower-greek-, armenian, georgian*/ /* on peut mettre aussi circle disc square*/
+        }
+
+        .liste3{
+
+            list-style-image: linear-gradient(to left bottom, red, blue);
+        }
+
+        .outside{
+            list-style-position: outside ; /* par defaut outside = ma puce nʼest pas considérée comme appartenant au texte, situé dans le pagging cʼest a dire que du debut de la fenetre jusquʼau texte = 40 px et dans ces 40px sont compris la puce*/
+        }
+
+        .inside{
+            list-style-position: inside; /* veut dire que la puce nʼest pas comprise dans le padding*/
+        }
+
+        .liste4{
+            list-style: georgian inside; /* propriété raccourcie de type et position*/
+            line-height: 50px; /*hauteur de ma liste dans la liste*/
+        }
+
+        .liste{
+            display: list-item;
+            list-style-position: inside; /*obligé pour faire apparaitre la puce juste apres*/
+            list-style-type: square;
+        }
+
+        a:hover{  /* pour la decoration du lien dans le display : list-item*/
+            text-decoration: underline solid red 2px;
+        }
+
+        .puceimage{
+            
+            width: 15px;
+            padding-right: 10px;
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+  
+ <p> ul = liste a puces non ordonnée  
+<br>
+  li = permet dʼinserer un element dans la liste
+<br> 
+ol = liste ordonnée avec numéro 
+<br>
+Les listes de definitions : 
+<br> dl= inserer liste de definitions 
+<br> dt= inserer le mot a definir
+<br> dd= inserer la description du mot</p>
+
+  <ul>
+    <li>item un </li>
+    <li>item deux</li>
+    <li>item trois</li>
+  </ul> 
+
+  <ol>
+    <li>item un </li>
+    <li>item deux</li>
+    <li>item trois</li>
+  </ol>
+
+  <p>imbrication des listes :</p>
+
+  <ul>
+    <li> item un</li>
+    <li>item deux
+        <ul>
+            <li>2.1</li> <!--rendu par defaut puce rond vide-->
+            <li>2.2
+                <ul>
+                    <li>2.2.1</li> <!--rendu par defaut puce carré-->
+                    <li>2.2.2</li>
+                </ul>
+            </li> <!--attention cette ligne est importante cʼest la fermeture liste 2.2-->
+            <li>2.3</li>
+        </ul>
+    </li> <!--attention cette ligne est importante cʼest la fermeture liste item2-->
+    <li>item3</li>
+  </ul>
+
+  <ol>
+    <li>item1</li>
+    <li>item2
+        <ul>
+            <li>2.1</li>
+            <li>2.2
+                <ol>
+                    <li>2.2.1</li>
+                    <li>2.2.2</li>
+                </ol>
+            </li> <!--attention cette ligne est importante cʼest la fermeture liste 2.2-->
+        </ul>
+    </li> <!--attention cette ligne est importante cʼest la fermeture liste item2-->
+  </ol>
+
+  <dl>
+    <dt> Terme à définir</dt><dd> definition du terme</dd>
+    <dt> Hypotypose</dt><dd>figure de style consistant à décrire une scène de manière si frappante, qu'on croit la vivre.</dd>
+</dl>
+
+<p>Les attributs sur les listes ordonnée:
+    <br>
+    start : valeur de depart de la numérotation . nombre entier position ou negartif ( 5 ou -5)
+    <br> reserved: numérotation en descendant
+    <br> type : quelle numérotation chiffre lettre ou chiffre romain
+    <br> value : sur la balise li 
+</p>
+  
+<ol start="5">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+</ol>
+
+<ol start="5" reversed>
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+</ol>
+
+<ol start="1" type="I" > <!--on peut mettre valeur 1 valeur a valeur A valeur i valeur I-->
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ol>
+
+<ol>
+    <li value="2">item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li value="1">item4</li>
+    <li value="5">item5</li>
+    <li>item6</li>
+</ol>
+
+<p>les styles sur les listes: </p>
+
+<ul class="liste1">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ul>
+
+<ol class="liste2"> 
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ol>
+
+<ul class="liste3">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ul>
+
+<ul class="outside">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ul>
+
+<ul class="inside">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ul>
+
+<ul class="liste4">
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li>
+    <li>item4</li>
+    <li>item5</li>
+</ul>
+
+<p> rendu sous forme de liste de nʼimporte quelle balise html:<br>
+on peut leur appliquer les styles list style type ... </p>
+
+<div>
+    <a href="#" class="liste">tunisie</a>
+    <a href="#" class="liste">algerie</a>
+    <a href="#" class="liste">maroc</a>
+    <a href="#" class="liste">lybie</a>
+    <a href="#" class="liste">egypte</a>
+</div>
+
+<p> pour mettre une image a la place de la puce : 
+</p>
+
+
+<ul>
+    <li style="list-style: none;"><img src="../img/puce.webp" class="puceimage">item1</li> 
+    <li style="list-style: none;"><img src="../img/puce.webp" class="puceimage">item2</li>
+    <li style="list-style: none;"><img src="../img/puce.webp" class="puceimage">item3</li>
+    <li style="list-style: none;"><img src="../img/puce.webp" class="puceimage">item4</li>
+    <li style="list-style: none;"><img src="../img/puce.webp" class="puceimage">item5</li>
+</ul>
+
+<p> ou alors on peut mettre simplement dans css : .class {list-style-image: url(../img/img.png) } a condition que la photo soit deja dimensionnée exemple 30x15 px </p>
+
+
+</body>
+
+</html>

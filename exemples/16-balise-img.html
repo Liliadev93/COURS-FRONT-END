@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>la balise image</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+p{
+    margin: 20px;
+    font-size: 30px;
+}
+h1{
+    margin: 30px;
+    font-size: 60px;
+}
+h2{
+    margin: 30px;
+    font-size: 40px;
+}
+
+.image1{
+    width: 200px; /* on peut lui donner un width car la propriété display est en inline block*/
+    border: 5px double red;
+    margin:20px;
+    padding: 30px;
+}
+
+.div1 {
+    border: 5px double green;
+    width: 50px; /* ici si on met que ca lʼimage va depasser du conteneur donc on doit faire une .div1 img avec un width a 100% (du conteneur) pour avoir une image qui rentre dans le conteneur*/
+}
+.div1 img{
+    width: 100%; /*voici lʼexemple de lʼexplication ci dessus*/
+    border: 5px double red; /* ici ca redepasse du conteneur*/
+    padding: 10px; /*pareil ca depasse*/
+    box-sizing: border-box; /*NE PAS OUBLIER POUR QUE TOUT RERENTRE DANS LA DIV car par defaut cʼest box sizing content box*/
+}
+
+.div2 {
+    border: 5px solid green;
+    width: 30%;
+    height: 40px; /*debordement de mon image*/
+    background-color: brown;
+}
+
+.div2 img {
+    width:100%;
+    height:100%; /* deformation de mon image qui sʼimbrique dans ma div */
+    object-fit: scale-down; /* fill valeur par defaut pour que ca fasse toute la taille de la div ou du containeur , 
+    cover element dimentionné pour remplir toute la div mais sans deformation de lʼimage donc dans ce cas il nʼy aura quʼune partie de lʼimage 
+    contain permet de mettre limage dimensionnée pour etre contenu entierement dans la div
+    none permet de faire aucun ajustement : image apparait dans sa taille par defaut 
+    scale-down permet de diminuer dabbord le witdh puis le height dans mon container */
+}
+
+.div3 {
+    border: 5px solid rgb(70, 0, 128);
+    width: 300px;
+    height: 200px; /*debordement de mon image*/
+    background-color: rgb(165, 163, 42);
+}
+
+.div3 img {
+    width:200px;
+    height:100px;
+    /*object-fit: cover; /*image reniée puisquelle garde ses dimention de base mais on lui a rajouté width et height*/
+    /*object-position: top; /*où mon image doit etre reniée, position de mon image , il y a top, bottom*/
+    object-fit:contain; /* la lʼimage est venue se mettre aux dimention width et height mais en entier*/
+    background-color: blue;
+    object-position: top right; /*depend donc de object fit / on peut lui mettre des % ex : 10% top*/
+}
+
+.paragraphe {
+    font-size: inherit;
+    margin: inherit;
+    background-color: red;
+   
+}
+
+.div4 {
+    background-color: yellow;
+}
+
+.image1 {
+    border: inherit;
+    /*visibility: hidden; /*par defaut elle est sur visible, hidden permet de retirer lʼimage mais laisse la place de lʼimage il est juste masqué mais quand meme present ,   alors que display: none; retire lʼimage et sa place*/
+    opacity: 0.5; /* valeur numérique entre 0 et 1 */
+}
+
+.div5 {
+    background-color: yellow;
+}
+
+.paragraphe2 {
+    font-size: inherit;
+    margin: inherit;
+    background-color: red;
+    display: inline-block;
+    width: 150px;
+    margin : 0;
+}
+
+p, img {
+    vertical-align: middle; /*par defaut baseline : base de mon element va venir sʼaligner avec celle du parent / top, bottom, middle */
+}
+
+figure{
+    display:block;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    margin-left: 40px;
+    margin-right: 40px; /*rendu par defaut*/
+}
+figcaption {
+    display: block; /*rendu par defaut*/
+}
+    
+.ombre1 {
+    box-shadow: 50px 20px red; /* 3 arguments minimum: 1 = distance horizontale au coin haut a gauche , 2 = distance vertticale vers le bas , 3 = couleur de lʼombre*/
+    margin: 40px ;
+} 
+    
+.ombre2 {
+    margin: 40px;
+    box-shadow: -20px -20px blue;
+}
+
+.ombre3 {
+    margin: 40px;
+    box-shadow: 50px 20px 20px green; /* 4 eme argument avant la couleur : leffet de flou en px ou en em par exemple 0.5em : 0px cʼest tres net et plus on augmente + cʼest flou*/
+}
+   
+.ombre4{
+    margin: 40px;
+    box-shadow: 0px 0px 40px yellow inset; /*inset veut dire que lʼombre sera placée a lʼinterieur de mon image si elle est transparente */
+    width: 200px;
+}
+
+.ombre5{
+    margin: 40px;
+    box-shadow: 50px 10px 20px yellow inset; 
+    width: 200px;
+}
+
+.ombre6{
+    margin: 40px;
+    box-shadow: 10px 10px 20px yellow inset, 5px 5px 10px purple; 
+    width: 200px;
+}
+    
+    </style>
+
+</head>
+
+
+
+<body>
+
+<h1>les images</h1>
+<h2>balise img</h2>
+  <p>la balise a un display inline block par defaut : on peut lui donner une taille et mes elements vont se mettre a la suite , si je veux remettre a la ligne je fais  br </p>
+  <img src="../img/JPEG_example_flower.jpg"><br>
+  <img src="../img/PNG_transparency_demonstration_1.png"><br>
+  <img src="../img/Rotating_earth_(large).gif"><br>
+  <img src="../img/2056977.svg"><br>
+  <img src="../img/webplogo.webp"><br><br>
+<p>ici on a utilisé un chemin relatif mais on peut faire aussi chemin absolu : </p><br>
+
+<img src="https://www.google.fr/intl/en_ALL/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png"> 
+
+<p>attribut width et height pour modifier taille image</p>
+  <img src="../img/JPEG_example_flower.jpg"><br>
+  <img src="../img/JPEG_example_flower.jpg" width="150px"><br> <!--ici si jindique que width la height va se definir automatiquemrnt-->
+  <img src="../img/JPEG_example_flower.jpg" height="50px"><br> <!--ici le width va se definir automatiquement-->
+  <img src="../img/JPEG_example_flower.jpg" width="150px" height="50px"><br> <!--img déformée mais si je met bon width et bon height cʼest bon-->
+
+<p>attribut alt texte alternatif pour referencement synthese vocale ou quand lʼimage fichier est cassé : </p>
+  <img src="../img/JPEG_example_flow.jpg" alt="texte alternatif en cas dʼabscence ressource ou synthese vocale"><br>
+
+<p>attribut title pour une infobulle au survol</p>
+<img src="../img/JPEG_example_flower.jpg" title="infobulle au survol dʼimg"><br> 
+
+<h2>mise en forme ajustement et position de lʼimage dans un container</h2>
+
+
+    <img class="image1" src="../img/icones/icone.png" alt="logo" title="le logo">
+
+    <div class="div1">
+        <img src="../img/icones/icone.png">
+    </div>
+
+<p> maintenant propriété object fit : permet de donner le comportement de mon image par / au conteneur principal , gere la deformation de mon image quand elle estg redimentionnée</p>
+
+<div class="div2">
+        <img src="../img/icones/icone.png">
+    </div>
+<br><br>
+
+<div class="div3">
+        <img src="../img/icones/icone.png">
+    </div>
+
+
+<h2>visibilité et opacité</h2>
+
+<p class="paragraphe">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+<div class="div4">
+   Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    <img class="image1" src="../img/webplogo.webp">
+   Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+</div>
+<p class="paragraphe">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+
+
+<h2> determiner lʼalignement vertical dʼun element par rapport a son parent</h2>
+
+<div class="div5">
+    <p class="paragraphe2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <img src="../img/webplogo.webp">
+    <p class="paragraphe2">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+<h2> les balises pour faire une illustration legendée</h2>
+
+<p> avec la balise figure qui me permet de regrouper un element ou un ensemble de multimédia avec sa description ou légende </p>
+
+<figure> 
+    <figcaption> le logo de la société</figcaption>
+    <img src="../img/webplogo.webp">
+</figure> 
+
+<p> je vais pouvoir mettre plusieurs images a lʼinterieur dema balise figure , je peux mettre une vidéo ....</p>
+
+<h2> ajouter un effet dʼombre autour dʼun element - box-shadow</h2>
+
+<img class="ombre1" src="../img/webplogo.webp" alt="logo">
+
+
+<img class="ombre2" src="../img/webplogo.webp" alt="logo">
+
+
+<img class="ombre3" src="../img/webplogo.webp" alt="logo">
+
+
+<img class="ombre4" src="../img/PNG_transparency_demonstration_1.png" alt="logo">
+
+
+<img class="ombre5" src="../img/PNG_transparency_demonstration_1.png" alt="logo">
+
+
+<img class="ombre6" src="../img/PNG_transparency_demonstration_1.png" alt="logo">
+
+<div class="ombre6"> Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
+
+</body>
+
+</html>

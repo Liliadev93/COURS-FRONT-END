@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive</title>
+
+  <!--mes metas-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de la page">
+    <meta name="keywords" content="mot-clé,">
+    <meta name="author" content="nom">
+    <meta name="robots" content="index, follow">
+  
+  <!--mes relations css, icon-->
+    <link rel="stylesheet" type="text/css" href="../CSS/default.css">
+    <link rel="stylesheet" type="text/css" href="../CSS/global.css">
+    <link rel="icon" type="image/x-icon" href="img/icones/icone.png">
+
+  <!--mes styles-->
+    <style>
+
+        body {
+            background-color: #b9b8b8;
+        }
+        @media screen and (min-width:255px){
+            body {
+                background-color: #ff0;
+            }
+        }
+        @media screen and (min-width:555px){
+            body {
+                background-color: rgb(162, 0, 255);
+            }
+        }
+        @media screen and (min-width:755px){
+            body {
+                background-color: rgb(255, 0, 179);
+            }
+        }
+        @media screen and (min-width:955px){
+            body {
+                background-color: rgb(0, 255, 128);
+            }
+        }
+
+code {
+    display: block;
+}
+/*_____________________________*/
+#wrapper {
+    width: 1020px;
+    border : 2px solid rgb(34, 204, 91);
+}
+
+.main-menu {
+    display: block; /*occupe toute la largeur disponible de son parent et crée un saut a la ligne avant et apres*/
+    width: 100%; /*100% de wrapper mon parent*/
+    box-sizing: border-box;
+    border : 2px solid rgb(204, 34, 34);
+}
+
+.main-menu ul{
+    list-style: none;
+    border : 1px solid rgb(204, 136, 34);
+}
+
+.main-menu li{
+    display: inline-block; /*apporte un leger espace entre bloc : si on veut pas faut mettre des commentaire entre les item*/
+    width : calc((120 / 1020) * 100%);/*width : 11.76470588235294;*/
+}
+.main-menu a {
+    display: block;
+    padding : 10px;
+    text-decoration: none;
+    background: #ccc;
+    text-align: center;
+    border: 1px solid #aaa;
+    color: #111;
+}
+/*___________*/
+#wrapper1 {
+    width: 1020px;
+    border: 2px solid rgb(34, 204, 91);
+}
+
+.main-menu1{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid rgb(204, 34, 34);
+}
+
+.main-menu1 ul {
+    list-style: none;
+    padding: 0; /* Suppression du padding par défaut pour un centrage parfait */
+    margin: 0; /* Suppression de la marge par défaut */
+    text-align: center; /* Centre le contenu en ligne, y compris les li */
+    border: 1px solid rgb(204, 136, 34);
+}
+
+.main-menu1 li {
+    display: inline-block; /* Traite les li comme des blocs dans une ligne */
+    width: calc((120 / 1020) * 100%);
+}
+
+.main-menu1 a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    background: #ccc;
+    text-align: center;
+    border: 1px solid #aaa;
+    color: #111;
+}
+/*______________*/
+#wrapper2 {
+    width: 1020px;
+    border: 2px solid rgb(34, 204, 91);
+}
+
+.main-menu2 {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid rgb(204, 34, 34);
+}
+
+.main-menu2 ul {
+    list-style: none;
+    padding: 0; /* Important: supprime le padding par défaut */
+    margin: 0; /* Important: supprime la marge par défaut */
+    display: flex; /* Active Flexbox pour le conteneur de la liste */
+    justify-content: center; /* Centre les éléments de menu horizontalement */
+    gap: 10px;
+    border: 1px solid rgb(204, 136, 34);
+}
+
+.main-menu2 li {
+    width: calc((120 / 1020) * 100%); /* La largeur est maintenant sur les li */
+}
+
+.main-menu2 a {
+    display: block;
+  
+    padding: 10px;
+    text-decoration: none;
+    background: #ccc;
+    text-align: center;
+    border: 1px solid #aaa;
+    color: #111;
+}
+/*________________________________________________________*/
+.wrapper {
+    width: 1120px;
+    border : 1px solid rgb(34, 102, 204);
+    box-sizing: border-box;
+}
+.row {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex; /*pour faire que les col sʼalignent horizontalement dans mon element row*/
+    flex-wrap: wrap;
+    margin: 10px 0;
+    border : 2px solid rgb(255, 38, 0);
+}
+.col {
+background-color: coral;
+ border : 1px solid rgb(34, 102, 204);
+box-sizing: border-box;
+padding : 10px 0px;
+text-align: center;
+color: white;
+font-weight: bold ;
+}
+.col-1 {
+    width: calc((100% / 14) * 1);
+    
+}
+.col-2 {
+    width: calc((100% / 14) * 2);
+}
+.col-3 {
+    width: calc((100% / 14) * 3);
+}
+.col-4 {
+    width: calc((100% / 14) * 4);
+}
+.col-5 {
+    width: calc((100% / 14) * 5);
+}
+.col-6 {
+    width: calc((100% / 14) * 6);
+}
+.col-7 {
+    width: calc((100% / 14) * 7);
+}
+.col-8 {
+    width: calc((100% / 14) * 8);
+}
+.col-9 {
+    width: calc((100% / 14) * 9);
+}
+.col-10 {
+    width: calc((100% / 14) * 10);
+}
+.col-11 {
+    width: calc((100% / 14) * 11);
+}
+.col-12 {
+    width: calc((100% / 14) * 12);
+}
+.col-13 {
+    width: calc((100% / 14) * 13);
+}
+.col-14 {
+    width: calc((100% / 14) * 14);
+}
+/*--------------------------------------*/
+.wrapper2 {
+    width: 1120px;
+    border : 1px solid rgb(34, 102, 204);
+    box-sizing: border-box;
+}
+.row2 {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex; /*pour faire que les col sʼalignent horizontalement dans mon element row*/
+    flex-wrap: wrap;
+    margin: 20px 0px;
+    border : 2px solid rgb(255, 38, 0);
+}
+.col2 {
+background-color: coral;
+ border : 1px solid rgb(34, 102, 204);
+box-sizing: border-box;
+padding : 10px 0px;
+text-align: center;
+color: white;
+font-weight: bold ;
+}
+.has-gutter3 {
+    margin-left: calc((10% / 1120) * 100);
+    margin-right: calc((10% / 1120) * 100);
+}
+.col-21 {
+    width: calc(((100% / 14) * 2) - ((10% / 1120) * 200));
+}
+.col-31 {
+    width: calc(((100% / 14) * 3) - ((10% / 1120) * 200));
+}
+.col-41 {
+    width: calc(((100% / 14) * 4) - ((10% / 1120) * 200));
+}
+.col-51 {
+    width: calc(((100% / 14) * 5) - ((10% / 1120) * 200));
+}
+.col-71 {
+    width: calc(((100% / 14) * 7) - ((10% / 1120) * 200));
+}
+.col-141 {
+    width: calc(((100% / 14) * 14) - ((10% / 1120) * 200));
+}
+/*-----------------------------*/
+.wrapper2 {
+    width: 1120px;
+    border : 1px solid rgb(34, 102, 204);
+    box-sizing: border-box;
+}
+.row2 {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex; /*pour faire que les col sʼalignent horizontalement dans mon element row*/
+    flex-wrap: wrap;
+    margin: 20px 0px;
+    border : 2px solid rgb(255, 38, 0);
+}
+.col2 {
+background-color: coral;
+ border : 1px solid rgb(34, 102, 204);
+box-sizing: border-box;
+padding : 10px 0px;
+text-align: center;
+color: white;
+font-weight: bold ;
+}
+.has-gutter {
+    margin-left: 1%;
+    margin-right: 1%;
+}
+.col-20 {
+    width: calc(((100% / 14) * 2) - 2%);
+}
+.col-30 {
+    width: calc(((100% / 14) * 3) - 2%);
+}
+.col-40 {
+    width: calc(((100% / 14) * 4) - 2%);
+}
+.col-50 {
+    width: calc(((100% / 14) * 5) - 2%);
+}
+.col-70 {
+    width: calc(((100% / 14) * 7) - 2%);
+}
+.col-140 {
+    width: calc(((100% / 14) * 14) - 2%);
+}
+
+/*------------------*/
+
+
+    </style>
+
+</head>
+
+<body>
+  <h1>responsive</h1>
+  <h2> presentation du responsive design</h2>
+  <h3> strategies face aux differents supports</h3>
+  Face à la diversité des appareils (téléphones, tablettes, ordinateurs), deux approches existent :<br>
+
+    Développer une application ou un site web distinct pour chaque type d'appareil. C'est une solution coûteuse et difficile à maintenir.<br>
+
+    Adopter le responsive web design, qui consiste à créer un site unique dont le contenu s'adapte à toutes les tailles d'écran. 
+    Cette approche est apparue avec CSS3 et les Media Queries.
+
+<h3> les principes du responsive design</h3>
+Le responsive design repose sur trois techniques principales : <br>
+
+    Media Queries : Règle CSS qui permet d'appliquer des styles en fonction de la taille de l'écran.<br>
+
+    Grilles fluides : Utilisation de pourcentages plutôt que de pixels pour les largeurs, assurant que la mise en page s'ajuste.<br>
+
+    Médias fluides : Images et vidéos qui redimensionnent automatiquement pour s'adapter à leur conteneur.<br>
+
+<h3> la notion de point de rupture</h3>
+
+Les points de rupture sont des seuils de taille d'écran (ex. : téléphone, tablette, bureau) où la mise en page change. <br>
+On peut les définir à partir de résolutions standard ou, plus pratiquement, 
+en observant où la mise en page "casse" lors du redimensionnement de la fenêtre du navigateur.
+
+  <h3>viewport</h3>
+
+  <code>
+   < meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  </code>
+  
+  <ul>
+    <li>name=« viewport » : c'est le nom de la balise méta.</li>
+    <li>content=width=device-width : indique que le contenu correspond à la largeur du viewport.
+     On pourrait donner ici une largeur en pixels mais ce n'est pas vraiment indiqué. 
+     En effet, nous voulons que ce soit la largeur de l'appareil qui détermine le viewport. 
+     On indique donc ici « media-width ».</li>
+    <li>user-scalable=yes : cela autorise les utilisateurs de téléphones à utiliser le zoom (« yes ») ou leur interdit d'utiliser cette commande (« no »).</li>
+<li>initial-scale=1.0 définit le niveau de zoom initial à 100%, de sorte que la page ne soit ni agrandie ni réduite au chargement</li>
+  </ul>
+
+  <h2>grilles fluides</h2>
+
+  <h3>principes des grilles fluides</h3>
+
+<p>Dans le cadre du responsive design, le travail en pourcentage va être un peu différent. Pour concevoir ce type d'une grille fluide, on part donc de nos mesures en pixels (unité absolue) pour ensuite les transformer en pourcentage (unité relative).<br>
+avec la formule suivante : <br>
+<em>cible / contexte = résultat</em></p>
+
+<ul>
+    <li>Cible : la valeur cible est la valeur en pixels d'où l'on part (par exemple div.bloc fait 240 px de large sur Photoshop).</li>
+    <li>Contexte : le contexte correspond au parent de référence permettant de calculer la taille de l'enfant (le parent de div.bloc fait 800 px de large sur Photoshop).</li>
+    <li>Résultat : le résultat est la valeur que l'on recherche, en pourcentage donc.</li>
+</ul>
+
+<p>Appliquons la formule :<br>
+240 / 800 = 0,3<br><br>
+
+Pour connaître la largeur en pourcentage de div.bloc, il suffit de multiplier par 100 :<br>
+0,3 x 100 = 30<br>
+Soit 30 %.<br><br>
+
+<code>
+    .bloc {
+        width: 30%;
+    }
+</code>
+
+Mais si on veut un resultat precis (par exemple si parent div.bloc fait 888px ca donnera un resultat 28.1531531531531% : chiant donc) <br>
+
+il faut juste mettre : <br>
+
+<code>
+    .bloc {
+        width: calc((250 / 800) * 100% );
+    }
+</code>
+
+attention les opérateurs + et - toujours entourés dʼespace mais les * et / nʼen necessitent pas<br>
+
+attention : si .bloc possede une marge de 10px : <br>
+
+<code>
+    .bloc {
+        width : calc(((250 / 800) * 100% ) - 10px);
+    }
+</code>
+
+</p>
+
+<h3>le contexte : ne pas se tromper</h3>
+
+<p>
+
+attention au contexte : 
+<code>
+    <div id="wrapper">
+        <nav class="main-menu">
+            <ul>
+                <li><a href="#">Menu 1</a></li><!--
+                --><li><a href="#">Menu 2</a></li>
+                <li><a href="#">Menu 3</a></li>
+                <li><a href="#">Menu 4</a></li>
+                <li><a href="#">Menu 5</a></li>
+                <li><a href="#">Menu 6</a></li>
+            </ul>
+        </nav>
+    </div>
+</code>
+
+autre exemple pour centrer les item : 
+<div id="wrapper1">
+        <nav class="main-menu1">
+            <ul>
+                <li><a href="#">Menu 1</a></li>
+                <li><a href="#">Menu 2</a></li>
+                <li><a href="#">Menu 3</a></li>
+                <li><a href="#">Menu 4</a></li>
+                <li><a href="#">Menu 5</a></li>
+                <li><a href="#">Menu 6</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    ou avec flexbox : 
+<div id="wrapper2">
+        <nav class="main-menu2">
+            <ul>
+                <li><a href="#">Menu 1</a></li>
+                <li><a href="#">Menu 2</a></li>
+                <li><a href="#">Menu 3</a></li>
+                <li><a href="#">Menu 4</a></li>
+                <li><a href="#">Menu 5</a></li>
+                <li><a href="#">Menu 6</a></li>
+            </ul>
+        </nav>
+    </div>
+
+si on veut styliser les items on utilise la taille du parent comme contexte.<br>
+il vaut mieux directement styliser padding sur &lt;a&gt;, donc on cible " . main - menu  a " <br>
+le contexte ici est balise nav : celle ci a la largeur de son propre parent #wrapper qui fait 1020px - 20 px de padding dans la mise en page fixe de photoshop<br>
+la cible pourrait etre une largeur dʼitem de 120px.<br>
+ce qui nous donne : 
+
+120 (cible) / 1020 (contexte) = 0.1176470588235294 (resultat). multiplié par 100 pour avoir % = 11.76470588235294% <br>
+la fonction calc ( ) nous epargne ce calcul : voir dans le css<br>
+
+la largeur est calculé dans &lt;li&gt; avec fonction calc
+
+<h3>calcul simplifié dʼune grille fluide</h3>
+pour ce code : on a deux maniere de calculer: 
+<div class="wrapper"> <p style="color: blue;">wrapper</p>
+    <div class="row">
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+        <div class="col col-1"> col 1 </div>
+    </div>
+    <div class="row">
+        <div class="col col-2"> col 2 </div>
+        <div class="col col-5"> col 5 </div>
+        <div class="col col-7"> col 7 </div>
+    </div>
+    <div class="row">
+        <div class="col col-8"> col 8 </div>
+        <div class="col col-6"> col 6 </div>
+    </div>
+    <div class="row">
+        <div class="col col-14"> col 14 </div>
+    </div>
+</div>
+
+soit la methode fixe qui conciste a utiliser des valeurs en px . elle calcule la largeur dʼune unité de grille 
+en divisant la largeur totale du conteneur par le nombre de colonnes, soit : <br>
+<ul>
+    <li>largeur totale 1120px</li>
+    <li>nombre de colonnes : 14 </li>
+    <li>calcul de lʼunité de la grille : 1120px/14=80px</li>
+</ul>
+puis pour obtenir % : on fait (valeur cible / valeur de contexte) * 100 = (80px / 1120px) * 100 = 7.142857...%<br>
+donc pour nous epargner ca on utilise la methode proportionnelle avec la fonction calc en css : voir css <br>
+il est plus facile de diviser 100 % par le nombre de colonnes pour obtenir la largeur en pourcentage, plutôt que de faire des conversions complexes avec des pixels. <br>
+Les deux méthodes donnent le même résultat, mais la deuxième est la plus pratique pour le code.<br>
+
+evidement si on veut des marges ca se calcule comme ca : 
+<ul>
+    <li>margin : si on veut une gouttiere de 10px a gauche et a droite des colonnes on crée une classe .has-gutter quʼon rajoute a toutes les div col et on fait calcul <br>
+    margin right : calc((10 (cible gouttiere) / 1120 (contexte) * 100%))
+    margin left : calc((10 (cible gouttiere) / 1120 (contexte) * 100%) )
+mais il faut enlever cette marge au calc des col exemple col-5 = calc ( ( ( 100% / 14 ) * 5) - (( 10 % / 1120) * 200 ) )
+on multiplie par 200pour retirer marge gauche et droite</li>
+</ul>
+<div class="wrapper2"> <p style="color: blue;">wrapper</p>
+    <div class="row2">
+        <div class="col2 col-71 has-gutter3"> col 7 </div>
+        <div class="col2 col-71 has-gutter3"> col 7 </div>
+    </div>
+    <div class="row2">
+        <div class="col2 col-51 has-gutter3"> col 5 </div>
+        <div class="col2 col-21 has-gutter3"> col 2 </div>
+        <div class="col2 col-31 has-gutter3"> col 3 </div>
+        <div class="col2 col-41 has-gutter3"> col 4 </div>
+    </div>
+    <div class="row2">
+        <div class="col2 col-141 has-gutter3"> col 14</div>
+    </div>
+</div>
+on peut aussi utiliser des margin non precis avec des % = margin left : 1% margin right : 1 % | il faut evidement retirer ces marges au calc des col en mettant - 2 % 
+
+<div class="wrapper2"> <p style="color: blue;">wrapper</p>
+    <div class="row2">
+        <div class="col2 col-70 has-gutter"> col 7 </div>
+        <div class="col2 col-70 has-gutter"> col 7 </div>
+    </div>
+    <div class="row2">
+        <div class="col2 col-50 has-gutter"> col 5 </div>
+        <div class="col2 col-20 has-gutter"> col 2 </div>
+        <div class="col2 col-30 has-gutter"> col 3 </div>
+        <div class="col2 col-40 has-gutter"> col 4 </div>
+    </div>
+    <div class="row2">
+        <div class="col2 col-140 has-gutter"> col 14</div>
+    </div> 
+</div>
+
+<ul>
+    <li>pour le padding on doit mettre un reset * { margin : 0; padding : 0; box-sizing : border-box;} pour supprimer marge et padd par defaut  </li>
+</ul>
+
+<h2> principe des media queries</h2>
+
+<h3>quʼest ce quʼune media query ?</h3>
+    on confond habituellement media query et responsive design. <br>
+    Voyons de quoi il est question lorsqu’on évoque les media queries. Il s’agit de la règle « @media », apparue avec le CSS3.<br> 
+    Elle permet de sélectionner tel type de média sur lequel les règles CSS vont être appliquées. C’est une alternative à la méthode consistant à créer une feuille de style par type de média.<br>
+    On l’utilisait couramment pour créer une feuille de style permettant d’imprimer des pages web.<br>
+    exemple <br>
+    <code>
+    @ media screen {
+        body{ background-color: yellow}
+    } <br>
+    @ media print{
+        body{ background-color: white}
+    }
+    
+</code>
+veut dire que ecran est jaune mais a lʼimpression blanc <br>
+
+autre maniere de lʼécrire dans le head : <br>
+<code>
+    < link media="screen" type="text/css" href="styles.css" rel="stylesheet" >
+    < link media="print" type="text/css" href="styles-print.css" rel="stylesheet" >
+</code>
+On peut dès lors spécifier différents médias : <br>
+all (tous les médias) ;<br> 
+aural et speech (synthèses vocales) ;<br>
+ handheld (mobiles) ; <br>
+ print (imprimantes) ; <br>
+ projection (projecteurs) ; <br>
+ screen (écrans d’ordinateurs).<br>
+  Mais on peut aller plus loin et indiquer une résolution d’écran. C’est cela qui autorise à cibler et à différencier les smartphones des écrans de bureau.<br>
+
+Il est également possible d’agir sur un seul ou plusieurs médias ou d’en exclure certains. <br>
+ Pour cela, on va utiliser : and (on ajoute un type de média à un autre), only (on réserve l’application à un seul média) ou not (on exclut un média)
+
+ <pre> @media screen and (min-width: 768px) and (max-width: 1024px) {
+    /* Ce style s'applique uniquement aux écrans
+       dont la largeur est comprise entre 768px et 1024px,
+       inclus. */
+ }
+ ou 
+ < link rel="stylesheet" media="screen and (min-width: 768px) and (max-width: 1024px)" href="styles_tablette.css" type="text/css">
+
+ Dans cet exemple, le navigateur doit remplir deux conditions : il doit être un screen et sa largeur doit être entre 768px et 1024px.</pre>
+
+    <pre>
+        @media only screen and (min-width: 450px) {
+    /* Le mot-clé `only` masque la règle aux navigateurs qui ne le reconnaissent pas. */
+}
+Aujourd'hui, avec la prise en charge généralisée des Media Queries par les navigateurs modernes, l'opérateur only est devenu moins pertinent et est souvent omis.
+    </pre>
+
+    <pre>@media not screen and (color) {
+    /* Ce style s'applique à tous les médias qui ne sont PAS des écrans couleur. */
+    }
+    Cet exemple peut être utile si vous voulez cibler les imprimantes ou les lecteurs d'écran sans avoir à écrire des règles spécifiques pour chacun.
+    Il est cependant moins courant que and ou only.
+</pre>
+
+
+<h3> les applications des media queries</h3>
+
+voir css <br>
+ attention à la multiplication des media queries, plus on en a plus on risque de provoquer des interférences. Il faut donc les limiter au maximum. <br>
+
+Le principe étant posé, on va, à l’intérieur des media queries, travailler tous les aspects de la mise en page et non plus seulement l’arrière-plan, <br>
+chaque media query devenant un moment de basculement entre une résolution et l’autre, c’est-à-dire un point de rupture.
+
+<h3>methodologie de travail : mobile first</h3>
+
+<pre>
+    Beaucoup de styles sont identiques, peu importe si on est sur téléphone, tablette ou ordinateur (par exemple : la couleur de fond du site, la police utilisée).
+👉 Ces styles n’ont pas besoin d’être répétés dans des media queries.
+
+Les styles spécifiques (qui changent selon la taille d’écran) eux, doivent être placés dans une media query (par exemple : à partir de 720px, les articles passent en colonnes au lieu d’être les uns en dessous des autres).
+
+Mobile first :
+
+On commence par écrire les styles de base (pour smartphone) sans media query.
+
+Ensuite, on ajoute seulement les adaptations pour les écrans plus larges avec @media (min-width: …).
+Résultat :
+
+Sur mobile : les articles s’empilent naturellement.
+
+Sur tablette ou PC : les articles se mettent côte à côte
+</pre>
+
+
+
+
+</body>
+
+</html>
